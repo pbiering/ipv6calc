@@ -28,16 +28,19 @@ int ipv6calcoptions_has_feature_query = 0;
 /* parse value */
 static long int parse_dec_hex_val(const char *string) {
 	long int value;
+	int retval;
 
 	if ((strlen(string) > 2) && ((strncmp(string, "0x", 2) == 0) || (strncmp(string, "0X", 2)) == 0)) {
 		// convert hex
-		if (sscanf(string + 2, "%lx", &value) == 0) {
+		retval = sscanf(string + 2, "%lx", &value);
+		if ((retval == 0) || (retval == EOF)) {
 			ipv6calc_debug = 0; // ipv6calc_debug usage ok
 			ERRORPRINT_WA("can't parse value for debug option: %s", string);
 		};
 	} else {
 		// convert dec
-		if (sscanf(string, "%ld", &value) == 0) {
+		retval = sscanf(string, "%ld", &value);
+		if ((retval == 0) || (retval == EOF)) {
 			ipv6calc_debug = 0; // ipv6calc_debug usage ok
 			ERRORPRINT_WA("can't parse value for debug option: %s", string);
 		};

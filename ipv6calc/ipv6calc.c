@@ -1220,7 +1220,7 @@ PIPE_input:
 
 		case FORMAT_asn:
 			retval = sscanf(input1, "%d", &asn);
-			if (retval == 0) {
+			if ((retval == 0) || (retval == EOF)) {
 				retval = -1;
 				snprintf(resultstring, sizeof(resultstring), "error parsing ASN");
 			} else {
