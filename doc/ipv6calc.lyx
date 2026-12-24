@@ -136,7 +136,7 @@ status open
 status open
 
 \begin_layout Plain Layout
-<revision> <revnumber>13.0</revnumber> <date>2026-11-14</date> <authorinitials>PB</authorinitials></revision>
+<revision> <revnumber>13.1</revnumber> <date>2026-12-24</date> <authorinitials>PB</authorinitials></revision>
 \end_layout
 
 \end_inset
@@ -627,16 +627,7 @@ literal "false"
 
 \end_inset
 
- via FTP 
-\begin_inset CommandInset href
-LatexCommand href
-name "DeepSpace6 / anonymous FTP"
-target "ftp://ftp.deepspace6.net/pub/ds6/sources/ipv6calc/"
-literal "false"
-
-\end_inset
-
- or HTTP 
+ via HTTP 
 \begin_inset CommandInset href
 LatexCommand href
 name "www.deepspace6.net mapped FTP"
@@ -645,24 +636,33 @@ literal "false"
 
 \end_inset
 
-
-\end_layout
-
-\begin_layout Itemize
-via 
+ or HTTPS 
 \begin_inset CommandInset href
 LatexCommand href
-name "ftp.bieringer.de / anonymous FTP"
-target "ftp://ftp.bieringer.de/pub/linux/IPv6/ipv6calc/"
+name "www.deepspace6.net mapped FTP via HTTPS"
+target "https://www.deepspace6.net/ftp/pub/ds6/sources/ipv6calc/"
 literal "false"
 
 \end_inset
 
- or HTTP at 
+
+\end_layout
+
+\begin_layout Itemize
+via HTTP at 
 \begin_inset CommandInset href
 LatexCommand href
 name "www.bieringer.de mapped FTP"
 target "http://www.bieringer.de/ftp/pub/linux/IPv6/ipv6calc/"
+literal "false"
+
+\end_inset
+
+ or HTTPS at 
+\begin_inset CommandInset href
+LatexCommand href
+name "www.bieringer.de mapped FTP via HTTPS"
+target "https://www.bieringer.de/ftp/pub/linux/IPv6/ipv6calc/"
 literal "false"
 
 \end_inset

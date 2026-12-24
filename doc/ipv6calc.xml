@@ -4,7 +4,7 @@
 <article xml:lang="en-US" xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" version="5.2">
 <title>The ipv6calc Homepage</title>
 <address role='right-address'>pb at bieringer dot de</address>
-<info><author><firstname>Peter</firstname><surname>Bieringer</surname><affiliation><address>pb at bieringer dot de</address></affiliation></author><revhistory> <revision> <revnumber>13.0</revnumber> <date>2026-11-14</date> <authorinitials>PB</authorinitials></revision></revhistory></info> <section>
+<info><author><firstname>Peter</firstname><surname>Bieringer</surname><affiliation><address>pb at bieringer dot de</address></affiliation></author><revhistory> <revision> <revnumber>13.1</revnumber> <date>2026-12-24</date> <authorinitials>PB</authorinitials></revision></revhistory></info> <section>
 <title>General</title>
 <para>ipv6calc is a small utility written in programming language C to manipulate (not only) IPv6 addresses and is able to do other tricky things. Intentions were convering a given IPv6 address into compressed format, convering a given IPv6 address into the same format like shown in <emphasis>/proc/net/if_inet6 and (because it was not difficulty) migrating the Perl program <emphasis>ip6_int into. Now only one utility is needed to do a lot.</emphasis></emphasis></para>
 <para>This utility was also used in the past to extend features on network-functions-ipv6 library, used by initscripts-ipv6.</para>
@@ -171,10 +171,10 @@
 <title>as tar.gz (signed)</title>
 <itemizedlist>
 <listitem>
-<para>from <link xlink:href="http://www.deepspace6.net/">DeepSpace6</link> via FTP <link xlink:href="ftp://ftp.deepspace6.net/pub/ds6/sources/ipv6calc/">DeepSpace6 / anonymous FTP</link> or HTTP <link xlink:href="http://www.deepspace6.net/ftp/pub/ds6/sources/ipv6calc/">www.deepspace6.net mapped FTP</link></para>
+<para>from <link xlink:href="http://www.deepspace6.net/">DeepSpace6</link> via HTTP <link xlink:href="http://www.deepspace6.net/ftp/pub/ds6/sources/ipv6calc/">www.deepspace6.net mapped FTP</link> or HTTPS <link xlink:href="https://www.deepspace6.net/ftp/pub/ds6/sources/ipv6calc/">www.deepspace6.net mapped FTP via HTTPS</link></para>
 </listitem>
 <listitem>
-<para>via <link xlink:href="ftp://ftp.bieringer.de/pub/linux/IPv6/ipv6calc/">ftp.bieringer.de / anonymous FTP</link> or HTTP at <link xlink:href="http://www.bieringer.de/ftp/pub/linux/IPv6/ipv6calc/">www.bieringer.de mapped FTP</link></para>
+<para>via HTTP at <link xlink:href="http://www.bieringer.de/ftp/pub/linux/IPv6/ipv6calc/">www.bieringer.de mapped FTP</link> or HTTPS at <link xlink:href="https://www.bieringer.de/ftp/pub/linux/IPv6/ipv6calc/">www.bieringer.de mapped FTP via HTTPS</link></para>
 </listitem>
 </itemizedlist>
 <para>Since version 0.95.0 packages are signed with new GPG key, also available here: <link xlink:href="ftp://ftp.bieringer.de/pub/linux/IPv6/ipv6calc/CODE-GPG-KEY-bieringer.de-2013">CODE-GPG-KEY-bieringer.de-2013 @ftp.bieringer.de</link> or <link xlink:href="ftp://ftp.deepspace6.net/pub/ds6/sources/ipv6calc/CODE-GPG-KEY-bieringer.de-2013">CODE-GPG-KEY-bieringer.de-2013 @ftp.deepspace6.net</link></para>
