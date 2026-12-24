@@ -11,6 +11,9 @@ Info:
 	BL = Boris Lytochkin https://github.com/lytboris/
 
 --------------------------------------------------------------------
+20261224/PB:
+	fix: Incorrect return-value check for a 'scanf'-like function
+
 20261003/PB:
 	internal databases: update
 	minor fixes found by clang
