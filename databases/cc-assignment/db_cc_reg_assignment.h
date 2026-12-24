@@ -2,14 +2,14 @@
  * Project       : ipv6calc
  * File          : db_cc_reg_assignment.h
  * Version       : $Id$
- * Generated     : Sat Oct  3 09:49:09 2026
+ * Generated     : Thu Dec 24 08:43:47 2026
  * Data copyright: RIPE NCC, APNIC, ARIN, LACNIC, AFRINIC
  *
  * Information:
  *  Additional header file for databases/lib/libipv6calc_db_wrapper_BuiltIn.c
  */
 
-static const char *db_cc_registry_status = "AFRINIC/20261003 APNIC/20261002 ARIN/20261002 LACNIC/20261002 RIPENCC/20261002";
+static const char *db_cc_registry_status = "AFRINIC/20261224 APNIC/20261223 ARIN/20261223 LACNIC/20261223 RIPENCC/20261223";
 
 static const s_cc_reg_assignment cc_reg_assignment[] = {
 	{ "", REGISTRY_ARIN     },

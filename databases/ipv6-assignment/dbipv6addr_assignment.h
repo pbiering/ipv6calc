@@ -2,7 +2,7 @@
  * Project       : ipv6calc
  * File          : dbipv6_assignment.h
  * Version       : $Id$
- * Generated     : 20261003-094908+0200 CEST
+ * Generated     : 20261224-084346+0100 CET
  * Data copyright: IANA ARIN RIPENCC APNIC LACNIC AFRINIC
  *
  * Information:
@@ -11,8 +11,8 @@
 
 #include "databases/lib/libipv6calc_db_wrapper_BuiltIn.h"
 
-static const char* dbipv6addr_registry_status __attribute__ ((__unused__)) = "AFRINIC/20261003 APNIC/20261002 ARIN/20261002 IANA/20251010 LACNIC/20261002 LISP/20200318 RIPENCC/20261002";
-static const time_t dbipv6addr_registry_unixtime __attribute__ ((__unused__)) = 1791013748;
+static const char* dbipv6addr_registry_status __attribute__ ((__unused__)) = "AFRINIC/20261224 APNIC/20261223 ARIN/20261223 IANA/20251010 LACNIC/20261223 LISP/20200318 RIPENCC/20261223";
+static const time_t dbipv6addr_registry_unixtime __attribute__ ((__unused__)) = 1798098226;
 
 static const s_ipv6addr_assignment dbipv6addr_assignment[] = {
 	//ipv6_00_31, ipv6_32_63, mask_00_31, mask_32_63, mask_length, registry  

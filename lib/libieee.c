@@ -530,6 +530,17 @@ static const s_ieee_mapping ieee_mapping[] = {
 	{ 0xF040AF,	IEEE_OUI28, 0x01c3 },
 	{ 0xF87528,	IEEE_OUI28, 0x01c4 },
 	{ 0xF8C9D6,	IEEE_OUI28, 0x01c5 },
+
+	// OUI28 (2026-12-24)
+	{ 0x047B43,	IEEE_OUI28, 0x01c6 },
+	{ 0x0C45C6,	IEEE_OUI28, 0x01c7 },
+	{ 0x44754C,	IEEE_OUI28, 0x01c8 },
+	{ 0x5C6CBB,	IEEE_OUI28, 0x01c9 },
+	{ 0x5CAB22,	IEEE_OUI28, 0x01ca },
+	{ 0xB0C593,	IEEE_OUI28, 0x01cb },
+	{ 0xB8F453,	IEEE_OUI28, 0x01cc },
+	{ 0xCCF722,	IEEE_OUI28, 0x01cd },
+	{ 0xDC3918,	IEEE_OUI28, 0x01ce },
 };
 
 

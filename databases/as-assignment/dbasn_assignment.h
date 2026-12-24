@@ -2,7 +2,7 @@
  * Project       : ipv6calc
  * File          : dbasn_assignment.h
  * Version       : $Id$
- * Generated     : Sat Oct  3 09:49:09 2026
+ * Generated     : Thu Dec 24 08:43:46 2026
  * Data copyright: IANA
  *
  * Information:

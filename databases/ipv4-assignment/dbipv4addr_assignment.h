@@ -2,7 +2,7 @@
  * Project       : ipv6calc
  * File          : dbipv4_assignment.h
  * Version       : $Id$
- * Generated     : 20261003-094409+0200 CEST
+ * Generated     : 20261224-083916+0100 CET
  * Data copyright: RIPE NCC, APNIC, ARIN, LACNIC, AFRINIC, LISP
  *
  * Information:
@@ -11,8 +11,8 @@
 
 #include "databases/lib/libipv6calc_db_wrapper_BuiltIn.h"
 
-static const char* dbipv4addr_registry_status __attribute__ ((__unused__)) = "AFRINIC/20261003 APNIC/20261002 ARIN/20261002 IANA/20251010 LACNIC/20261002 LISP/20200318 RIPENCC/20261002";
-static const time_t dbipv4addr_registry_unixtime __attribute__ ((__unused__)) = 1791013449;
+static const char* dbipv4addr_registry_status __attribute__ ((__unused__)) = "AFRINIC/20261224 APNIC/20261223 ARIN/20261223 IANA/20251010 LACNIC/20261223 LISP/20200318 RIPENCC/20261223";
+static const time_t dbipv4addr_registry_unixtime __attribute__ ((__unused__)) = 1798097956;
 
 static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	//first     , last      , registry  
@@ -66,17 +66,23 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x023af400, 0x0297ffff, REGISTRY_RIPENCC    }, // 2.58.244.0      - 2.151.255.255
 	{ 0x02980000, 0x02980fff, REGISTRY_LACNIC     }, // 2.152.0.0       - 2.152.15.255
 	{ 0x02981000, 0x02981fff, REGISTRY_RIPENCC    }, // 2.152.16.0      - 2.152.31.255
-	{ 0x02982000, 0x029821ff, REGISTRY_LACNIC     }, // 2.152.32.0      - 2.152.33.255
-	{ 0x02982200, 0x029823ff, REGISTRY_RIPENCC    }, // 2.152.34.0      - 2.152.35.255
-	{ 0x02982400, 0x029829ff, REGISTRY_LACNIC     }, // 2.152.36.0      - 2.152.41.255
-	{ 0x02982a00, 0x029839ff, REGISTRY_RIPENCC    }, // 2.152.42.0      - 2.152.57.255
+	{ 0x02982000, 0x029829ff, REGISTRY_LACNIC     }, // 2.152.32.0      - 2.152.41.255
+	{ 0x02982a00, 0x02982bff, REGISTRY_RIPENCC    }, // 2.152.42.0      - 2.152.43.255
+	{ 0x02982c00, 0x02982eff, REGISTRY_LACNIC     }, // 2.152.44.0      - 2.152.46.255
+	{ 0x02982f00, 0x029839ff, REGISTRY_RIPENCC    }, // 2.152.47.0      - 2.152.57.255
 	{ 0x02983a00, 0x02983fff, REGISTRY_LACNIC     }, // 2.152.58.0      - 2.152.63.255
-	{ 0x02984000, 0x0298f5ff, REGISTRY_RIPENCC    }, // 2.152.64.0      - 2.152.245.255
-	{ 0x0298f600, 0x0298f6ff, REGISTRY_LACNIC     }, // 2.152.246.0     - 2.152.246.255
+	{ 0x02984000, 0x02984cff, REGISTRY_RIPENCC    }, // 2.152.64.0      - 2.152.76.255
+	{ 0x02984d00, 0x02984dff, REGISTRY_LACNIC     }, // 2.152.77.0      - 2.152.77.255
+	{ 0x02984e00, 0x02987fff, REGISTRY_RIPENCC    }, // 2.152.78.0      - 2.152.127.255
+	{ 0x02988000, 0x02989fff, REGISTRY_LACNIC     }, // 2.152.128.0     - 2.152.159.255
+	{ 0x0298a000, 0x0298c7ff, REGISTRY_RIPENCC    }, // 2.152.160.0     - 2.152.199.255
+	{ 0x0298c800, 0x0298cbff, REGISTRY_LACNIC     }, // 2.152.200.0     - 2.152.203.255
+	{ 0x0298cc00, 0x0298d0ff, REGISTRY_RIPENCC    }, // 2.152.204.0     - 2.152.208.255
+	{ 0x0298d100, 0x0298d1ff, REGISTRY_LACNIC     }, // 2.152.209.0     - 2.152.209.255
+	{ 0x0298d200, 0x0298dfff, REGISTRY_RIPENCC    }, // 2.152.210.0     - 2.152.223.255
+	{ 0x0298e000, 0x0298f6ff, REGISTRY_LACNIC     }, // 2.152.224.0     - 2.152.246.255
 	{ 0x0298f700, 0x0298f7ff, REGISTRY_RIPENCC    }, // 2.152.247.0     - 2.152.247.255
-	{ 0x0298f800, 0x0298f9ff, REGISTRY_LACNIC     }, // 2.152.248.0     - 2.152.249.255
-	{ 0x0298fa00, 0x0298faff, REGISTRY_RIPENCC    }, // 2.152.250.0     - 2.152.250.255
-	{ 0x0298fb00, 0x0298ffff, REGISTRY_LACNIC     }, // 2.152.251.0     - 2.152.255.255
+	{ 0x0298f800, 0x0298ffff, REGISTRY_LACNIC     }, // 2.152.248.0     - 2.152.255.255
 	{ 0x02990000, 0x02ffffff, REGISTRY_RIPENCC    }, // 2.153.0.0       - 2.255.255.255
 	{ 0x03000000, 0x04ffffff, REGISTRY_ARIN       }, // 3.0.0.0         - 4.255.255.255
 	{ 0x05000000, 0x05169aff, REGISTRY_RIPENCC    }, // 5.0.0.0         - 5.22.154.255
@@ -94,7 +100,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x05b59000, 0x05b74fff, REGISTRY_RIPENCC    }, // 5.181.144.0     - 5.183.79.255
 	{ 0x05b75000, 0x05b753ff, REGISTRY_LACNIC     }, // 5.183.80.0      - 5.183.83.255
 	{ 0x05b75400, 0x05f9a7ff, REGISTRY_RIPENCC    }, // 5.183.84.0      - 5.249.167.255
-	{ 0x05f9b000, 0x05fe7fff, REGISTRY_RIPENCC    }, // 5.249.176.0     - 5.254.127.255
+	{ 0x05f9b000, 0x05fccfff, REGISTRY_RIPENCC    }, // 5.249.176.0     - 5.252.207.255
+	{ 0x05fcd400, 0x05fe7fff, REGISTRY_RIPENCC    }, // 5.252.212.0     - 5.254.127.255
 	{ 0x05fe8000, 0x05fe9fff, REGISTRY_APNIC      }, // 5.254.128.0     - 5.254.159.255
 	{ 0x05fea000, 0x05ffffff, REGISTRY_RIPENCC    }, // 5.254.160.0     - 5.255.255.255
 	{ 0x06000000, 0x087fffff, REGISTRY_ARIN       }, // 6.0.0.0         - 8.127.255.255
@@ -159,8 +166,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x09ea0000, 0x09ebffff, REGISTRY_RIPENCC    }, // 9.234.0.0       - 9.235.255.255
 	{ 0x09ec0000, 0x09edffff, REGISTRY_RIPENCC    }, // 9.236.0.0       - 9.237.255.255
 	{ 0x09ee0000, 0x09efffff, REGISTRY_ARIN       }, // 9.238.0.0       - 9.239.255.255
-	{ 0x09f00000, 0x09f1ffff, REGISTRY_RIPENCC    }, // 9.240.0.0       - 9.241.255.255
-	{ 0x09f20000, 0x09f5ffff, REGISTRY_ARIN       }, // 9.242.0.0       - 9.245.255.255
+	{ 0x09f00000, 0x09f3ffff, REGISTRY_RIPENCC    }, // 9.240.0.0       - 9.243.255.255
+	{ 0x09f40000, 0x09f5ffff, REGISTRY_ARIN       }, // 9.244.0.0       - 9.245.255.255
 	{ 0x09f60000, 0x09f6ffff, REGISTRY_RIPENCC    }, // 9.246.0.0       - 9.246.255.255
 	{ 0x09f70000, 0x09f7ffff, REGISTRY_RIPENCC    }, // 9.247.0.0       - 9.247.255.255
 	{ 0x09f80000, 0x09f8ffff, REGISTRY_RIPENCC    }, // 9.248.0.0       - 9.248.255.255
@@ -301,7 +308,15 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x18840000, 0x1887ffff, REGISTRY_RIPENCC    }, // 24.132.0.0      - 24.135.255.255
 	{ 0x18880000, 0x1897ffff, REGISTRY_ARIN       }, // 24.136.0.0      - 24.151.255.255
 	{ 0x18980000, 0x18987fff, REGISTRY_LACNIC     }, // 24.152.0.0      - 24.152.127.255
-	{ 0x18988000, 0x18e5ffff, REGISTRY_ARIN       }, // 24.152.128.0    - 24.229.255.255
+	{ 0x18988000, 0x18ce5fff, REGISTRY_ARIN       }, // 24.152.128.0    - 24.206.95.255
+	{ 0x18ce6000, 0x18ce60ff, REGISTRY_RIPENCC    }, // 24.206.96.0     - 24.206.96.255
+	{ 0x18ce6100, 0x18ce65ff, REGISTRY_ARIN       }, // 24.206.97.0     - 24.206.101.255
+	{ 0x18ce6600, 0x18ce66ff, REGISTRY_RIPENCC    }, // 24.206.102.0    - 24.206.102.255
+	{ 0x18ce6700, 0x18ce74ff, REGISTRY_ARIN       }, // 24.206.103.0    - 24.206.116.255
+	{ 0x18ce7500, 0x18ce75ff, REGISTRY_RIPENCC    }, // 24.206.117.0    - 24.206.117.255
+	{ 0x18ce7600, 0x18ce76ff, REGISTRY_ARIN       }, // 24.206.118.0    - 24.206.118.255
+	{ 0x18ce7700, 0x18ce77ff, REGISTRY_RIPENCC    }, // 24.206.119.0    - 24.206.119.255
+	{ 0x18ce7800, 0x18e5ffff, REGISTRY_ARIN       }, // 24.206.120.0    - 24.229.255.255
 	{ 0x18e60000, 0x18e61fff, REGISTRY_APNIC      }, // 24.230.0.0      - 24.230.31.255
 	{ 0x18e62000, 0x18e7ffff, REGISTRY_ARIN       }, // 24.230.32.0     - 24.231.255.255
 	{ 0x18e80000, 0x18e8ffff, REGISTRY_LACNIC     }, // 24.232.0.0      - 24.232.255.255
@@ -310,11 +325,15 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x18e99000, 0x18eb15ff, REGISTRY_ARIN       }, // 24.233.144.0    - 24.235.21.255
 	{ 0x18eb1600, 0x18eb17ff, REGISTRY_RIPENCC    }, // 24.235.22.0     - 24.235.23.255
 	{ 0x18eb1800, 0x18eb1fff, REGISTRY_APNIC      }, // 24.235.24.0     - 24.235.31.255
-	{ 0x18eb2000, 0x18ffffff, REGISTRY_ARIN       }, // 24.235.32.0     - 24.255.255.255
+	{ 0x18eb2000, 0x18efb8ff, REGISTRY_ARIN       }, // 24.235.32.0     - 24.239.184.255
+	{ 0x18efb900, 0x18efb9ff, REGISTRY_RIPENCC    }, // 24.239.185.0    - 24.239.185.255
+	{ 0x18efba00, 0x18ffffff, REGISTRY_ARIN       }, // 24.239.186.0    - 24.255.255.255
 	{ 0x19000000, 0x19ffffff, REGISTRY_RIPENCC    }, // 25.0.0.0        - 25.255.255.255
 	{ 0x1a000000, 0x1affffff, REGISTRY_ARIN       }, // 26.0.0.0        - 26.255.255.255
 	{ 0x1b000000, 0x1b0007ff, REGISTRY_APNIC      }, // 27.0.0.0        - 27.0.7.255
-	{ 0x1b000c00, 0x1b00abff, REGISTRY_APNIC      }, // 27.0.12.0       - 27.0.171.255
+	{ 0x1b000c00, 0x1b004fff, REGISTRY_APNIC      }, // 27.0.12.0       - 27.0.79.255
+	{ 0x1b005000, 0x1b0057ff, REGISTRY_RIPENCC    }, // 27.0.80.0       - 27.0.87.255
+	{ 0x1b005800, 0x1b00abff, REGISTRY_APNIC      }, // 27.0.88.0       - 27.0.171.255
 	{ 0x1b00ac00, 0x1b00afff, REGISTRY_RIPENCC    }, // 27.0.172.0      - 27.0.175.255
 	{ 0x1b00b000, 0x1b00dfff, REGISTRY_APNIC      }, // 27.0.176.0      - 27.0.223.255
 	{ 0x1b00e000, 0x1b00e3ff, REGISTRY_ARIN       }, // 27.0.224.0      - 27.0.227.255
@@ -323,15 +342,16 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x1b00ec00, 0x1b22afff, REGISTRY_APNIC      }, // 27.0.236.0      - 27.34.175.255
 	{ 0x1b22c000, 0x1b320bff, REGISTRY_APNIC      }, // 27.34.192.0     - 27.50.11.255
 	{ 0x1b320c00, 0x1b320fff, REGISTRY_LACNIC     }, // 27.50.12.0      - 27.50.15.255
-	{ 0x1b321000, 0x1b62bfff, REGISTRY_APNIC      }, // 27.50.16.0      - 27.98.191.255
-	{ 0x1b62d000, 0x1b6403ff, REGISTRY_APNIC      }, // 27.98.208.0     - 27.100.3.255
+	{ 0x1b321000, 0x1b6403ff, REGISTRY_APNIC      }, // 27.50.16.0      - 27.100.3.255
 	{ 0x1b640800, 0x1b7437ff, REGISTRY_APNIC      }, // 27.100.8.0      - 27.116.55.255
 	{ 0x1b743c00, 0x1b7967ff, REGISTRY_APNIC      }, // 27.116.60.0     - 27.121.103.255
 	{ 0x1b796800, 0x1b796bff, REGISTRY_RIPENCC    }, // 27.121.104.0    - 27.121.107.255
 	{ 0x1b796c00, 0x1b7971ff, REGISTRY_APNIC      }, // 27.121.108.0    - 27.121.113.255
 	{ 0x1b797200, 0x1b7977ff, REGISTRY_ARIN       }, // 27.121.114.0    - 27.121.119.255
 	{ 0x1b797800, 0x1b7be3ff, REGISTRY_APNIC      }, // 27.121.120.0    - 27.123.227.255
-	{ 0x1b7be800, 0x1b7bf3ff, REGISTRY_APNIC      }, // 27.123.232.0    - 27.123.243.255
+	{ 0x1b7be800, 0x1b7bebff, REGISTRY_APNIC      }, // 27.123.232.0    - 27.123.235.255
+	{ 0x1b7bec00, 0x1b7befff, REGISTRY_RIPENCC    }, // 27.123.236.0    - 27.123.239.255
+	{ 0x1b7bf000, 0x1b7bf3ff, REGISTRY_APNIC      }, // 27.123.240.0    - 27.123.243.255
 	{ 0x1b7bf400, 0x1b7bf7ff, REGISTRY_RIPENCC    }, // 27.123.244.0    - 27.123.247.255
 	{ 0x1b7bf800, 0x1b83fbff, REGISTRY_APNIC      }, // 27.123.248.0    - 27.131.251.255
 	{ 0x1b83fc00, 0x1b83ffff, REGISTRY_ARIN       }, // 27.131.252.0    - 27.131.255.255
@@ -339,8 +359,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x1c000000, 0x1effffff, REGISTRY_ARIN       }, // 28.0.0.0        - 30.255.255.255
 	{ 0x1f000000, 0x1f00ffff, REGISTRY_RIPENCC    }, // 31.0.0.0        - 31.0.255.255
 	{ 0x1f010000, 0x1f027fff, REGISTRY_ARIN       }, // 31.1.0.0        - 31.2.127.255
-	{ 0x1f028000, 0x1f193bff, REGISTRY_RIPENCC    }, // 31.2.128.0      - 31.25.59.255
-	{ 0x1f194000, 0x1f2807ff, REGISTRY_RIPENCC    }, // 31.25.64.0      - 31.40.7.255
+	{ 0x1f028000, 0x1f2807ff, REGISTRY_RIPENCC    }, // 31.2.128.0      - 31.40.7.255
 	{ 0x1f280800, 0x1f286fff, REGISTRY_RIPENCC    }, // 31.40.8.0       - 31.40.111.255
 	{ 0x1f287000, 0x1f287fff, REGISTRY_RIPENCC    }, // 31.40.112.0     - 31.40.127.255
 	{ 0x1f288000, 0x1f28bfff, REGISTRY_RIPENCC    }, // 31.40.128.0     - 31.40.191.255
@@ -449,7 +468,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x24325c00, 0x2432c5ff, REGISTRY_APNIC      }, // 36.50.92.0      - 36.50.197.255
 	{ 0x2432c800, 0x24ff5bff, REGISTRY_APNIC      }, // 36.50.200.0     - 36.255.91.255
 	{ 0x24ff5c00, 0x24ff5fff, REGISTRY_RIPENCC    }, // 36.255.92.0     - 36.255.95.255
-	{ 0x24ff6000, 0x24ff87ff, REGISTRY_APNIC      }, // 36.255.96.0     - 36.255.135.255
+	{ 0x24ff6000, 0x24ff77ff, REGISTRY_APNIC      }, // 36.255.96.0     - 36.255.119.255
+	{ 0x24ff7800, 0x24ff7bff, REGISTRY_RIPENCC    }, // 36.255.120.0    - 36.255.123.255
+	{ 0x24ff7c00, 0x24ff87ff, REGISTRY_APNIC      }, // 36.255.124.0    - 36.255.135.255
 	{ 0x24ff8c00, 0x24ff93ff, REGISTRY_APNIC      }, // 36.255.140.0    - 36.255.147.255
 	{ 0x24ff9400, 0x24ff97ff, REGISTRY_RIPENCC    }, // 36.255.148.0    - 36.255.151.255
 	{ 0x24ff9800, 0x24ffbbff, REGISTRY_APNIC      }, // 36.255.152.0    - 36.255.187.255
@@ -538,13 +559,16 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x294e2c00, 0x294e3bff, REGISTRY_AFRINIC    }, // 41.78.44.0      - 41.78.59.255
 	{ 0x294e4000, 0x294e5fff, REGISTRY_AFRINIC    }, // 41.78.64.0      - 41.78.95.255
 	{ 0x294e6400, 0x294e6fff, REGISTRY_AFRINIC    }, // 41.78.100.0     - 41.78.111.255
-	{ 0x294e7400, 0x294ea3ff, REGISTRY_AFRINIC    }, // 41.78.116.0     - 41.78.163.255
+	{ 0x294e7400, 0x294e93ff, REGISTRY_AFRINIC    }, // 41.78.116.0     - 41.78.147.255
+	{ 0x294e9800, 0x294ea3ff, REGISTRY_AFRINIC    }, // 41.78.152.0     - 41.78.163.255
 	{ 0x294ea800, 0x294ecbff, REGISTRY_AFRINIC    }, // 41.78.168.0     - 41.78.203.255
 	{ 0x294ed000, 0x294f27ff, REGISTRY_AFRINIC    }, // 41.78.208.0     - 41.79.39.255
 	{ 0x294f2c00, 0x294f33ff, REGISTRY_AFRINIC    }, // 41.79.44.0      - 41.79.51.255
-	{ 0x294f3800, 0x294f7fff, REGISTRY_AFRINIC    }, // 41.79.56.0      - 41.79.127.255
+	{ 0x294f3800, 0x294f73ff, REGISTRY_AFRINIC    }, // 41.79.56.0      - 41.79.115.255
+	{ 0x294f7800, 0x294f7fff, REGISTRY_AFRINIC    }, // 41.79.120.0     - 41.79.127.255
 	{ 0x294f8400, 0x294f8fff, REGISTRY_AFRINIC    }, // 41.79.132.0     - 41.79.143.255
-	{ 0x294f9400, 0x294fa3ff, REGISTRY_AFRINIC    }, // 41.79.148.0     - 41.79.163.255
+	{ 0x294f9400, 0x294f97ff, REGISTRY_AFRINIC    }, // 41.79.148.0     - 41.79.151.255
+	{ 0x294f9c00, 0x294fa3ff, REGISTRY_AFRINIC    }, // 41.79.156.0     - 41.79.163.255
 	{ 0x294fa800, 0x294fafff, REGISTRY_AFRINIC    }, // 41.79.168.0     - 41.79.175.255
 	{ 0x294fb400, 0x29563fff, REGISTRY_AFRINIC    }, // 41.79.180.0     - 41.86.63.255
 	{ 0x29566000, 0x2956bfff, REGISTRY_AFRINIC    }, // 41.86.96.0      - 41.86.191.255
@@ -608,8 +632,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x2be21c00, 0x2be2dfff, REGISTRY_APNIC      }, // 43.226.28.0     - 43.226.223.255
 	{ 0x2be2e000, 0x2be2e3ff, REGISTRY_RIPENCC    }, // 43.226.224.0    - 43.226.227.255
 	{ 0x2be2e400, 0x2be3e5ff, REGISTRY_APNIC      }, // 43.226.228.0    - 43.227.229.255
-	{ 0x2be3e700, 0x2be4fbff, REGISTRY_APNIC      }, // 43.227.231.0    - 43.228.251.255
-	{ 0x2be50000, 0x2be507ff, REGISTRY_APNIC      }, // 43.229.0.0      - 43.229.7.255
+	{ 0x2be3e700, 0x2be4c3ff, REGISTRY_APNIC      }, // 43.227.231.0    - 43.228.195.255
+	{ 0x2be4c800, 0x2be507ff, REGISTRY_APNIC      }, // 43.228.200.0    - 43.229.7.255
 	{ 0x2be50800, 0x2be50bff, REGISTRY_RIPENCC    }, // 43.229.8.0      - 43.229.11.255
 	{ 0x2be50c00, 0x2be55bff, REGISTRY_APNIC      }, // 43.229.12.0     - 43.229.91.255
 	{ 0x2be55c00, 0x2be55fff, REGISTRY_RIPENCC    }, // 43.229.92.0     - 43.229.95.255
@@ -623,15 +647,13 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x2be65400, 0x2be657ff, REGISTRY_RIPENCC    }, // 43.230.84.0     - 43.230.87.255
 	{ 0x2be65800, 0x2be68bff, REGISTRY_APNIC      }, // 43.230.88.0     - 43.230.139.255
 	{ 0x2be68c00, 0x2be68fff, REGISTRY_RIPENCC    }, // 43.230.140.0    - 43.230.143.255
-	{ 0x2be69000, 0x2be6abff, REGISTRY_APNIC      }, // 43.230.144.0    - 43.230.171.255
-	{ 0x2be6b000, 0x2be6b7ff, REGISTRY_APNIC      }, // 43.230.176.0    - 43.230.183.255
+	{ 0x2be69000, 0x2be6b7ff, REGISTRY_APNIC      }, // 43.230.144.0    - 43.230.183.255
 	{ 0x2be6b800, 0x2be6bbff, REGISTRY_RIPENCC    }, // 43.230.184.0    - 43.230.187.255
 	{ 0x2be6bc00, 0x2be70bff, REGISTRY_APNIC      }, // 43.230.188.0    - 43.231.11.255
 	{ 0x2be70c00, 0x2be70fff, REGISTRY_ARIN       }, // 43.231.12.0     - 43.231.15.255
 	{ 0x2be71000, 0x2be7e7ff, REGISTRY_APNIC      }, // 43.231.16.0     - 43.231.231.255
 	{ 0x2be7e800, 0x2be7ebff, REGISTRY_ARIN       }, // 43.231.232.0    - 43.231.235.255
-	{ 0x2be7ec00, 0x2bedc3ff, REGISTRY_APNIC      }, // 43.231.236.0    - 43.237.195.255
-	{ 0x2bedc800, 0x2bef57ff, REGISTRY_APNIC      }, // 43.237.200.0    - 43.239.87.255
+	{ 0x2be7ec00, 0x2bef57ff, REGISTRY_APNIC      }, // 43.231.236.0    - 43.239.87.255
 	{ 0x2bef5800, 0x2bef5bff, REGISTRY_RIPENCC    }, // 43.239.88.0     - 43.239.91.255
 	{ 0x2bef5c00, 0x2beffbff, REGISTRY_APNIC      }, // 43.239.92.0     - 43.239.251.255
 	{ 0x2bf00000, 0x2bf036ff, REGISTRY_APNIC      }, // 43.240.0.0      - 43.240.54.255
@@ -644,8 +666,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x2bf0ec00, 0x2bf0efff, REGISTRY_ARIN       }, // 43.240.236.0    - 43.240.239.255
 	{ 0x2bf0f000, 0x2bf19bff, REGISTRY_APNIC      }, // 43.240.240.0    - 43.241.155.255
 	{ 0x2bf19c00, 0x2bf19fff, REGISTRY_RIPENCC    }, // 43.241.156.0    - 43.241.159.255
-	{ 0x2bf1a000, 0x2bf1c3ff, REGISTRY_APNIC      }, // 43.241.160.0    - 43.241.195.255
-	{ 0x2bf1c800, 0x2bf287ff, REGISTRY_APNIC      }, // 43.241.200.0    - 43.242.135.255
+	{ 0x2bf1a000, 0x2bf287ff, REGISTRY_APNIC      }, // 43.241.160.0    - 43.242.135.255
 	{ 0x2bf28800, 0x2bf28bff, REGISTRY_RIPENCC    }, // 43.242.136.0    - 43.242.139.255
 	{ 0x2bf28c00, 0x2bf313ff, REGISTRY_APNIC      }, // 43.242.140.0    - 43.243.19.255
 	{ 0x2bf31500, 0x2bf317ff, REGISTRY_APNIC      }, // 43.243.21.0     - 43.243.23.255
@@ -663,8 +684,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x2bf36c00, 0x2bf36fff, REGISTRY_APNIC      }, // 43.243.108.0    - 43.243.111.255
 	{ 0x2bf37400, 0x2bf3bbff, REGISTRY_APNIC      }, // 43.243.116.0    - 43.243.187.255
 	{ 0x2bf3bc00, 0x2bf3bfff, REGISTRY_ARIN       }, // 43.243.188.0    - 43.243.191.255
-	{ 0x2bf3c000, 0x2bf3f7ff, REGISTRY_APNIC      }, // 43.243.192.0    - 43.243.247.255
-	{ 0x2bf3fc00, 0x2bf53fff, REGISTRY_APNIC      }, // 43.243.252.0    - 43.245.63.255
+	{ 0x2bf3c000, 0x2bf53fff, REGISTRY_APNIC      }, // 43.243.192.0    - 43.245.63.255
 	{ 0x2bf54400, 0x2bf573ff, REGISTRY_APNIC      }, // 43.245.68.0     - 43.245.115.255
 	{ 0x2bf57400, 0x2bf575ff, REGISTRY_RIPENCC    }, // 43.245.116.0    - 43.245.117.255
 	{ 0x2bf57600, 0x2bf576ff, REGISTRY_APNIC      }, // 43.245.118.0    - 43.245.118.255
@@ -683,10 +703,11 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x2bf6d800, 0x2bf907ff, REGISTRY_APNIC      }, // 43.246.216.0    - 43.249.7.255
 	{ 0x2bf90800, 0x2bf90bff, REGISTRY_RIPENCC    }, // 43.249.8.0      - 43.249.11.255
 	{ 0x2bf90c00, 0x2bf90fff, REGISTRY_APNIC      }, // 43.249.12.0     - 43.249.15.255
-	{ 0x2bf91800, 0x2bf927ff, REGISTRY_APNIC      }, // 43.249.24.0     - 43.249.39.255
+	{ 0x2bf91400, 0x2bf927ff, REGISTRY_APNIC      }, // 43.249.20.0     - 43.249.39.255
 	{ 0x2bf92c00, 0x2bf957ff, REGISTRY_APNIC      }, // 43.249.44.0     - 43.249.87.255
-	{ 0x2bf95c00, 0x2bf97bff, REGISTRY_APNIC      }, // 43.249.92.0     - 43.249.123.255
-	{ 0x2bf98000, 0x2bfaeaff, REGISTRY_APNIC      }, // 43.249.128.0    - 43.250.234.255
+	{ 0x2bf95c00, 0x2bf9abff, REGISTRY_APNIC      }, // 43.249.92.0     - 43.249.171.255
+	{ 0x2bf9ac00, 0x2bf9afff, REGISTRY_ARIN       }, // 43.249.172.0    - 43.249.175.255
+	{ 0x2bf9b000, 0x2bfaeaff, REGISTRY_APNIC      }, // 43.249.176.0    - 43.250.234.255
 	{ 0x2bfaec00, 0x2bfaffff, REGISTRY_APNIC      }, // 43.250.236.0    - 43.250.255.255
 	{ 0x2bfb0000, 0x2bfb03ff, REGISTRY_RIPENCC    }, // 43.251.0.0      - 43.251.3.255
 	{ 0x2bfb0400, 0x2bfb9fff, REGISTRY_APNIC      }, // 43.251.4.0      - 43.251.159.255
@@ -718,7 +739,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x2d0a3a00, 0x2d0b8bff, REGISTRY_RIPENCC    }, // 45.10.58.0      - 45.11.139.255
 	{ 0x2d0b8c00, 0x2d0b8fff, REGISTRY_ARIN       }, // 45.11.140.0     - 45.11.143.255
 	{ 0x2d0b9000, 0x2d0d27ff, REGISTRY_RIPENCC    }, // 45.11.144.0     - 45.13.39.255
-	{ 0x2d0d2c00, 0x2d0d4bff, REGISTRY_RIPENCC    }, // 45.13.44.0      - 45.13.75.255
+	{ 0x2d0d2c00, 0x2d0d4dff, REGISTRY_RIPENCC    }, // 45.13.44.0      - 45.13.77.255
 	{ 0x2d0d5000, 0x2d0fffff, REGISTRY_RIPENCC    }, // 45.13.80.0      - 45.15.255.255
 	{ 0x2d100000, 0x2d21dfff, REGISTRY_ARIN       }, // 45.16.0.0       - 45.33.223.255
 	{ 0x2d21e000, 0x2d21efff, REGISTRY_RIPENCC    }, // 45.33.224.0     - 45.33.239.255
@@ -732,7 +753,13 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x2d2b8000, 0x2d2bbfff, REGISTRY_RIPENCC    }, // 45.43.128.0     - 45.43.191.255
 	{ 0x2d2bc000, 0x2d38dfff, REGISTRY_ARIN       }, // 45.43.192.0     - 45.56.223.255
 	{ 0x2d38e000, 0x2d38ffff, REGISTRY_RIPENCC    }, // 45.56.224.0     - 45.56.255.255
-	{ 0x2d390000, 0x2d3fffff, REGISTRY_ARIN       }, // 45.57.0.0       - 45.63.255.255
+	{ 0x2d390000, 0x2d3d27ff, REGISTRY_ARIN       }, // 45.57.0.0       - 45.61.39.255
+	{ 0x2d3d2800, 0x2d3d2fff, REGISTRY_RIPENCC    }, // 45.61.40.0      - 45.61.47.255
+	{ 0x2d3d3000, 0x2d3e1fff, REGISTRY_ARIN       }, // 45.61.48.0      - 45.62.31.255
+	{ 0x2d3e2000, 0x2d3e2fff, REGISTRY_RIPENCC    }, // 45.62.32.0      - 45.62.47.255
+	{ 0x2d3e3000, 0x2d3e37ff, REGISTRY_ARIN       }, // 45.62.48.0      - 45.62.55.255
+	{ 0x2d3e3800, 0x2d3e3fff, REGISTRY_RIPENCC    }, // 45.62.56.0      - 45.62.63.255
+	{ 0x2d3e4000, 0x2d3fffff, REGISTRY_ARIN       }, // 45.62.64.0      - 45.63.255.255
 	{ 0x2d400000, 0x2d4107ff, REGISTRY_APNIC      }, // 45.64.0.0       - 45.65.7.255
 	{ 0x2d410800, 0x2d410bff, REGISTRY_RIPENCC    }, // 45.65.8.0       - 45.65.11.255
 	{ 0x2d410c00, 0x2d412bff, REGISTRY_APNIC      }, // 45.65.12.0      - 45.65.43.255
@@ -744,7 +771,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x2d440000, 0x2d4468ff, REGISTRY_LACNIC     }, // 45.68.0.0       - 45.68.104.255
 	{ 0x2d446a00, 0x2d4470ff, REGISTRY_LACNIC     }, // 45.68.106.0     - 45.68.112.255
 	{ 0x2d447200, 0x2d4488ff, REGISTRY_LACNIC     }, // 45.68.114.0     - 45.68.136.255
-	{ 0x2d448c00, 0x2d448fff, REGISTRY_LACNIC     }, // 45.68.140.0     - 45.68.143.255
+	{ 0x2d448c00, 0x2d449bff, REGISTRY_LACNIC     }, // 45.68.140.0     - 45.68.155.255
 	{ 0x2d460000, 0x2d47ffff, REGISTRY_LACNIC     }, // 45.70.0.0       - 45.71.255.255
 	{ 0x2d480000, 0x2d4a7fff, REGISTRY_ARIN       }, // 45.72.0.0       - 45.74.127.255
 	{ 0x2d4a8000, 0x2d4a8fff, REGISTRY_APNIC      }, // 45.74.128.0     - 45.74.143.255
@@ -771,7 +798,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x2d4e6000, 0x2d4ebfff, REGISTRY_ARIN       }, // 45.78.96.0      - 45.78.191.255
 	{ 0x2d4ec000, 0x2d4effff, REGISTRY_APNIC      }, // 45.78.192.0     - 45.78.255.255
 	{ 0x2d4f0000, 0x2d4fffff, REGISTRY_ARIN       }, // 45.79.0.0       - 45.79.255.255
-	{ 0x2d500000, 0x2d58d7ff, REGISTRY_RIPENCC    }, // 45.80.0.0       - 45.88.215.255
+	{ 0x2d500000, 0x2d55c3ff, REGISTRY_RIPENCC    }, // 45.80.0.0       - 45.85.195.255
+	{ 0x2d55c800, 0x2d58d7ff, REGISTRY_RIPENCC    }, // 45.85.200.0     - 45.88.215.255
 	{ 0x2d58d800, 0x2d58dbff, REGISTRY_ARIN       }, // 45.88.216.0     - 45.88.219.255
 	{ 0x2d58dc00, 0x2d592fff, REGISTRY_RIPENCC    }, // 45.88.220.0     - 45.89.47.255
 	{ 0x2d593000, 0x2d5933ff, REGISTRY_ARIN       }, // 45.89.48.0      - 45.89.51.255
@@ -786,7 +814,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x2d5fd100, 0x2d5fd1ff, REGISTRY_ARIN       }, // 45.95.209.0     - 45.95.209.255
 	{ 0x2d5fd200, 0x2d5fffff, REGISTRY_RIPENCC    }, // 45.95.210.0     - 45.95.255.255
 	{ 0x2d600000, 0x2d6fffff, REGISTRY_AFRINIC    }, // 45.96.0.0       - 45.111.255.255
-	{ 0x2d700000, 0x2d7051ff, REGISTRY_APNIC      }, // 45.112.0.0      - 45.112.81.255
+	{ 0x2d700000, 0x2d700fff, REGISTRY_APNIC      }, // 45.112.0.0      - 45.112.15.255
+	{ 0x2d701400, 0x2d7051ff, REGISTRY_APNIC      }, // 45.112.20.0     - 45.112.81.255
 	{ 0x2d705400, 0x2d7077ff, REGISTRY_APNIC      }, // 45.112.84.0     - 45.112.119.255
 	{ 0x2d707800, 0x2d707bff, REGISTRY_RIPENCC    }, // 45.112.120.0    - 45.112.123.255
 	{ 0x2d707c00, 0x2d70abff, REGISTRY_APNIC      }, // 45.112.124.0    - 45.112.171.255
@@ -856,8 +885,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x2d76b800, 0x2d76bbff, REGISTRY_RIPENCC    }, // 45.118.184.0    - 45.118.187.255
 	{ 0x2d76bc00, 0x2d76f7ff, REGISTRY_APNIC      }, // 45.118.188.0    - 45.118.247.255
 	{ 0x2d76f800, 0x2d76fbff, REGISTRY_RIPENCC    }, // 45.118.248.0    - 45.118.251.255
-	{ 0x2d770000, 0x2d7727ff, REGISTRY_APNIC      }, // 45.119.0.0      - 45.119.39.255
-	{ 0x2d772c00, 0x2d777bff, REGISTRY_APNIC      }, // 45.119.44.0     - 45.119.123.255
+	{ 0x2d76fc00, 0x2d777bff, REGISTRY_APNIC      }, // 45.118.252.0    - 45.119.123.255
 	{ 0x2d777c00, 0x2d777fff, REGISTRY_RIPENCC    }, // 45.119.124.0    - 45.119.127.255
 	{ 0x2d778000, 0x2d77cfff, REGISTRY_APNIC      }, // 45.119.128.0    - 45.119.207.255
 	{ 0x2d77d000, 0x2d77d3ff, REGISTRY_ARIN       }, // 45.119.208.0    - 45.119.211.255
@@ -881,13 +909,14 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x2d7c6000, 0x2d7c61ff, REGISTRY_RIPENCC    }, // 45.124.96.0     - 45.124.97.255
 	{ 0x2d7c6200, 0x2d7c6dff, REGISTRY_APNIC      }, // 45.124.98.0     - 45.124.109.255
 	{ 0x2d7c7000, 0x2d7c83ff, REGISTRY_APNIC      }, // 45.124.112.0    - 45.124.131.255
-	{ 0x2d7c8800, 0x2d7d1bff, REGISTRY_APNIC      }, // 45.124.136.0    - 45.125.27.255
-	{ 0x2d7d2000, 0x2d7d67ff, REGISTRY_APNIC      }, // 45.125.32.0     - 45.125.103.255
-	{ 0x2d7d6c00, 0x2d7ddfff, REGISTRY_APNIC      }, // 45.125.108.0    - 45.125.223.255
-	{ 0x2d7de400, 0x2d7e23ff, REGISTRY_APNIC      }, // 45.125.228.0    - 45.126.35.255
+	{ 0x2d7c8800, 0x2d7d67ff, REGISTRY_APNIC      }, // 45.124.136.0    - 45.125.103.255
+	{ 0x2d7d6c00, 0x2d7e23ff, REGISTRY_APNIC      }, // 45.125.108.0    - 45.126.35.255
 	{ 0x2d7e2400, 0x2d7e27ff, REGISTRY_ARIN       }, // 45.126.36.0     - 45.126.39.255
 	{ 0x2d7e2800, 0x2d7e29ff, REGISTRY_APNIC      }, // 45.126.40.0     - 45.126.41.255
-	{ 0x2d7e2b00, 0x2d7f5fff, REGISTRY_APNIC      }, // 45.126.43.0     - 45.127.95.255
+	{ 0x2d7e2b00, 0x2d7edfff, REGISTRY_APNIC      }, // 45.126.43.0     - 45.126.223.255
+	{ 0x2d7ee400, 0x2d7f1bff, REGISTRY_APNIC      }, // 45.126.228.0    - 45.127.27.255
+	{ 0x2d7f1c00, 0x2d7f1fff, REGISTRY_RIPENCC    }, // 45.127.28.0     - 45.127.31.255
+	{ 0x2d7f2000, 0x2d7f5fff, REGISTRY_APNIC      }, // 45.127.32.0     - 45.127.95.255
 	{ 0x2d7f6400, 0x2d7fafff, REGISTRY_APNIC      }, // 45.127.100.0    - 45.127.175.255
 	{ 0x2d7fb000, 0x2d7fb3ff, REGISTRY_RIPENCC    }, // 45.127.176.0    - 45.127.179.255
 	{ 0x2d7fb400, 0x2d7fbfff, REGISTRY_APNIC      }, // 45.127.180.0    - 45.127.191.255
@@ -936,8 +965,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x2d9eb800, 0x2d9f6bff, REGISTRY_RIPENCC    }, // 45.158.184.0    - 45.159.107.255
 	{ 0x2d9f6c00, 0x2d9f6cff, REGISTRY_ARIN       }, // 45.159.108.0    - 45.159.108.255
 	{ 0x2d9f6d00, 0x2d9fffff, REGISTRY_RIPENCC    }, // 45.159.109.0    - 45.159.255.255
-	{ 0x2da00000, 0x2da597ff, REGISTRY_LACNIC     }, // 45.160.0.0      - 45.165.151.255
-	{ 0x2da59900, 0x2dae67ff, REGISTRY_LACNIC     }, // 45.165.153.0    - 45.174.103.255
+	{ 0x2da00000, 0x2dae67ff, REGISTRY_LACNIC     }, // 45.160.0.0      - 45.174.103.255
 	{ 0x2dae6c00, 0x2db1ebff, REGISTRY_LACNIC     }, // 45.174.108.0    - 45.177.235.255
 	{ 0x2db1ec00, 0x2db1efff, REGISTRY_RIPENCC    }, // 45.177.236.0    - 45.177.239.255
 	{ 0x2db1f000, 0x2db54dff, REGISTRY_LACNIC     }, // 45.177.240.0    - 45.181.77.255
@@ -946,8 +974,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x2db6bc00, 0x2db6bcff, REGISTRY_RIPENCC    }, // 45.182.188.0    - 45.182.188.255
 	{ 0x2db6bd00, 0x2db703ff, REGISTRY_LACNIC     }, // 45.182.189.0    - 45.183.3.255
 	{ 0x2db70400, 0x2db707ff, REGISTRY_RIPENCC    }, // 45.183.4.0      - 45.183.7.255
-	{ 0x2db70800, 0x2db70bff, REGISTRY_LACNIC     }, // 45.183.8.0      - 45.183.11.255
-	{ 0x2db71000, 0x2dbfa3ff, REGISTRY_LACNIC     }, // 45.183.16.0     - 45.191.163.255
+	{ 0x2db70800, 0x2dbfa3ff, REGISTRY_LACNIC     }, // 45.183.8.0      - 45.191.163.255
 	{ 0x2dbfa400, 0x2dbfa7ff, REGISTRY_RIPENCC    }, // 45.191.164.0    - 45.191.167.255
 	{ 0x2dbfa800, 0x2dbfffff, REGISTRY_LACNIC     }, // 45.191.168.0    - 45.191.255.255
 	{ 0x2dc00000, 0x2ddc1fff, REGISTRY_AFRINIC    }, // 45.192.0.0      - 45.220.31.255
@@ -957,8 +984,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x2ddd1800, 0x2ddd1bff, REGISTRY_AFRINIC    }, // 45.221.24.0     - 45.221.27.255
 	{ 0x2ddd2000, 0x2ddeffff, REGISTRY_AFRINIC    }, // 45.221.32.0     - 45.222.255.255
 	{ 0x2ddf0000, 0x2ddfffff, REGISTRY_ARIN       }, // 45.223.0.0      - 45.223.255.255
-	{ 0x2de00000, 0x2de357ff, REGISTRY_LACNIC     }, // 45.224.0.0      - 45.227.87.255
-	{ 0x2de35c00, 0x2de60bff, REGISTRY_LACNIC     }, // 45.227.92.0     - 45.230.11.255
+	{ 0x2de00000, 0x2de60bff, REGISTRY_LACNIC     }, // 45.224.0.0      - 45.230.11.255
 	{ 0x2de60c00, 0x2de60fff, REGISTRY_RIPENCC    }, // 45.230.12.0     - 45.230.15.255
 	{ 0x2de61000, 0x2de655ff, REGISTRY_LACNIC     }, // 45.230.16.0     - 45.230.85.255
 	{ 0x2de65700, 0x2de7cdff, REGISTRY_LACNIC     }, // 45.230.87.0     - 45.231.205.255
@@ -969,19 +995,16 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x2df82400, 0x2df825ff, REGISTRY_RIPENCC    }, // 45.248.36.0     - 45.248.37.255
 	{ 0x2df82800, 0x2df833ff, REGISTRY_APNIC      }, // 45.248.40.0     - 45.248.51.255
 	{ 0x2df83400, 0x2df837ff, REGISTRY_RIPENCC    }, // 45.248.52.0     - 45.248.55.255
-	{ 0x2df83800, 0x2df86fff, REGISTRY_APNIC      }, // 45.248.56.0     - 45.248.111.255
-	{ 0x2df87800, 0x2df87bff, REGISTRY_APNIC      }, // 45.248.120.0    - 45.248.123.255
+	{ 0x2df83800, 0x2df874ff, REGISTRY_APNIC      }, // 45.248.56.0     - 45.248.116.255
+	{ 0x2df87600, 0x2df87bff, REGISTRY_APNIC      }, // 45.248.118.0    - 45.248.123.255
 	{ 0x2df87c00, 0x2df87fff, REGISTRY_ARIN       }, // 45.248.124.0    - 45.248.127.255
 	{ 0x2df88000, 0x2df88fff, REGISTRY_APNIC      }, // 45.248.128.0    - 45.248.143.255
 	{ 0x2df89000, 0x2df893ff, REGISTRY_RIPENCC    }, // 45.248.144.0    - 45.248.147.255
 	{ 0x2df89400, 0x2df8a3ff, REGISTRY_APNIC      }, // 45.248.148.0    - 45.248.163.255
 	{ 0x2df8a400, 0x2df8a7ff, REGISTRY_RIPENCC    }, // 45.248.164.0    - 45.248.167.255
-	{ 0x2df8a800, 0x2df8afff, REGISTRY_APNIC      }, // 45.248.168.0    - 45.248.175.255
-	{ 0x2df8b400, 0x2df8b7ff, REGISTRY_APNIC      }, // 45.248.180.0    - 45.248.183.255
-	{ 0x2df8bc00, 0x2df937ff, REGISTRY_APNIC      }, // 45.248.188.0    - 45.249.55.255
+	{ 0x2df8a800, 0x2df937ff, REGISTRY_APNIC      }, // 45.248.168.0    - 45.249.55.255
 	{ 0x2df93800, 0x2df93bff, REGISTRY_ARIN       }, // 45.249.56.0     - 45.249.59.255
-	{ 0x2df93c00, 0x2df963ff, REGISTRY_APNIC      }, // 45.249.60.0     - 45.249.99.255
-	{ 0x2df96800, 0x2df97fff, REGISTRY_APNIC      }, // 45.249.104.0    - 45.249.127.255
+	{ 0x2df93c00, 0x2df97fff, REGISTRY_APNIC      }, // 45.249.60.0     - 45.249.127.255
 	{ 0x2df98400, 0x2df98bff, REGISTRY_APNIC      }, // 45.249.132.0    - 45.249.139.255
 	{ 0x2df99000, 0x2df9abff, REGISTRY_APNIC      }, // 45.249.144.0    - 45.249.171.255
 	{ 0x2df9b400, 0x2df9e2ff, REGISTRY_APNIC      }, // 45.249.180.0    - 45.249.226.255
@@ -997,8 +1020,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x2dfafc00, 0x2dfaffff, REGISTRY_ARIN       }, // 45.250.252.0    - 45.250.255.255
 	{ 0x2dfb0000, 0x2dfb3bff, REGISTRY_APNIC      }, // 45.251.0.0      - 45.251.59.255
 	{ 0x2dfb3c00, 0x2dfb3fff, REGISTRY_RIPENCC    }, // 45.251.60.0     - 45.251.63.255
-	{ 0x2dfb4000, 0x2dfbf7ff, REGISTRY_APNIC      }, // 45.251.64.0     - 45.251.247.255
-	{ 0x2dfbfc00, 0x2dfc3bff, REGISTRY_APNIC      }, // 45.251.252.0    - 45.252.59.255
+	{ 0x2dfb4000, 0x2dfc3bff, REGISTRY_APNIC      }, // 45.251.64.0     - 45.252.59.255
 	{ 0x2dfc4000, 0x2dfc4fff, REGISTRY_APNIC      }, // 45.252.64.0     - 45.252.79.255
 	{ 0x2dfc5000, 0x2dfc53ff, REGISTRY_ARIN       }, // 45.252.80.0     - 45.252.83.255
 	{ 0x2dfc5400, 0x2dfcb3ff, REGISTRY_APNIC      }, // 45.252.84.0     - 45.252.179.255
@@ -1105,7 +1127,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x2f5c0000, 0x2f7fffff, REGISTRY_APNIC      }, // 47.92.0.0       - 47.127.255.255
 	{ 0x2f800000, 0x2ff6ffff, REGISTRY_ARIN       }, // 47.128.0.0      - 47.246.255.255
 	{ 0x2ff70000, 0x2ff7ffff, REGISTRY_APNIC      }, // 47.247.0.0      - 47.247.255.255
-	{ 0x2ff80000, 0x309fffff, REGISTRY_ARIN       }, // 47.248.0.0      - 48.159.255.255
+	{ 0x2ff80000, 0x3065ffff, REGISTRY_ARIN       }, // 47.248.0.0      - 48.101.255.255
+	{ 0x30660000, 0x3067ffff, REGISTRY_RIPENCC    }, // 48.102.0.0      - 48.103.255.255
+	{ 0x30680000, 0x309fffff, REGISTRY_ARIN       }, // 48.104.0.0      - 48.159.255.255
 	{ 0x30a00000, 0x30ffffff, REGISTRY_RIPENCC    }, // 48.160.0.0      - 48.255.255.255
 	{ 0x31000000, 0x3100b7ff, REGISTRY_APNIC      }, // 49.0.0.0        - 49.0.183.255
 	{ 0x3100b800, 0x3100bfff, REGISTRY_RIPENCC    }, // 49.0.184.0      - 49.0.191.255
@@ -1133,7 +1157,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x323c0000, 0x323dffff, REGISTRY_RIPENCC    }, // 50.60.0.0       - 50.61.255.255
 	{ 0x323e0000, 0x3254ffff, REGISTRY_ARIN       }, // 50.62.0.0       - 50.84.255.255
 	{ 0x32550000, 0x3255ffff, REGISTRY_RIPENCC    }, // 50.85.0.0       - 50.85.255.255
-	{ 0x32560000, 0x3276ffff, REGISTRY_ARIN       }, // 50.86.0.0       - 50.118.255.255
+	{ 0x32560000, 0x325dbfff, REGISTRY_ARIN       }, // 50.86.0.0       - 50.93.191.255
+	{ 0x325dc000, 0x325dcfff, REGISTRY_RIPENCC    }, // 50.93.192.0     - 50.93.207.255
+	{ 0x325dd000, 0x3276ffff, REGISTRY_ARIN       }, // 50.93.208.0     - 50.118.255.255
 	{ 0x32770000, 0x3277ffff, REGISTRY_RIPENCC    }, // 50.119.0.0      - 50.119.255.255
 	{ 0x32780000, 0x32ffffff, REGISTRY_ARIN       }, // 50.120.0.0      - 50.255.255.255
 	{ 0x33000000, 0x3300ffff, REGISTRY_RIPENCC    }, // 51.0.0.0        - 51.0.255.255
@@ -1368,7 +1394,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x3a618000, 0x3a6187ff, REGISTRY_RIPENCC    }, // 58.97.128.0     - 58.97.135.255
 	{ 0x3a618800, 0x3a61e7ff, REGISTRY_APNIC      }, // 58.97.136.0     - 58.97.231.255
 	{ 0x3a61e800, 0x3a61ffff, REGISTRY_RIPENCC    }, // 58.97.232.0     - 58.97.255.255
-	{ 0x3a620000, 0x3b9857ff, REGISTRY_APNIC      }, // 58.98.0.0       - 59.152.87.255
+	{ 0x3a620000, 0x3a92ffff, REGISTRY_APNIC      }, // 58.98.0.0       - 58.146.255.255
+	{ 0x3a938000, 0x3b9857ff, REGISTRY_APNIC      }, // 58.147.128.0    - 59.152.87.255
 	{ 0x3b985800, 0x3b985fff, REGISTRY_RIPENCC    }, // 59.152.88.0     - 59.152.95.255
 	{ 0x3b986000, 0x3b987bff, REGISTRY_APNIC      }, // 59.152.96.0     - 59.152.123.255
 	{ 0x3b987c00, 0x3b987fff, REGISTRY_RIPENCC    }, // 59.152.124.0    - 59.152.127.255
@@ -1470,7 +1497,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x3ef52000, 0x3efb7fff, REGISTRY_RIPENCC    }, // 62.245.32.0     - 62.251.127.255
 	{ 0x3efb8000, 0x3efbffff, REGISTRY_AFRINIC    }, // 62.251.128.0    - 62.251.255.255
 	{ 0x3efc0000, 0x3effffff, REGISTRY_RIPENCC    }, // 62.252.0.0      - 62.255.255.255
-	{ 0x3f000000, 0x3f8747ff, REGISTRY_ARIN       }, // 63.0.0.0        - 63.135.71.255
+	{ 0x3f000000, 0x3f81ffff, REGISTRY_ARIN       }, // 63.0.0.0        - 63.129.255.255
+	{ 0x3f820000, 0x3f82ffff, REGISTRY_RIPENCC    }, // 63.130.0.0      - 63.130.255.255
+	{ 0x3f830000, 0x3f8747ff, REGISTRY_ARIN       }, // 63.131.0.0      - 63.135.71.255
 	{ 0x3f874800, 0x3f874fff, REGISTRY_RIPENCC    }, // 63.135.72.0     - 63.135.79.255
 	{ 0x3f875000, 0x3f8bffff, REGISTRY_ARIN       }, // 63.135.80.0     - 63.139.255.255
 	{ 0x3f8c0000, 0x3f8c0fff, REGISTRY_APNIC      }, // 63.140.0.0      - 63.140.15.255
@@ -1560,7 +1589,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x4031a000, 0x4031bfff, REGISTRY_RIPENCC    }, // 64.49.160.0     - 64.49.191.255
 	{ 0x4031c000, 0x403412ff, REGISTRY_ARIN       }, // 64.49.192.0     - 64.52.18.255
 	{ 0x40341300, 0x403413ff, REGISTRY_RIPENCC    }, // 64.52.19.0      - 64.52.19.255
-	{ 0x40341400, 0x4034a3ff, REGISTRY_ARIN       }, // 64.52.20.0      - 64.52.163.255
+	{ 0x40341400, 0x403450ff, REGISTRY_ARIN       }, // 64.52.20.0      - 64.52.80.255
+	{ 0x40345100, 0x403451ff, REGISTRY_RIPENCC    }, // 64.52.81.0      - 64.52.81.255
+	{ 0x40345200, 0x4034a3ff, REGISTRY_ARIN       }, // 64.52.82.0      - 64.52.163.255
 	{ 0x4034a400, 0x4034a7ff, REGISTRY_RIPENCC    }, // 64.52.164.0     - 64.52.167.255
 	{ 0x4034a800, 0x40389fff, REGISTRY_ARIN       }, // 64.52.168.0     - 64.56.159.255
 	{ 0x4038a000, 0x4038bfff, REGISTRY_APNIC      }, // 64.56.160.0     - 64.56.191.255
@@ -1574,7 +1605,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x40412200, 0x404123ff, REGISTRY_RIPENCC    }, // 64.65.34.0      - 64.65.35.255
 	{ 0x40412400, 0x40413fff, REGISTRY_ARIN       }, // 64.65.36.0      - 64.65.63.255
 	{ 0x40414000, 0x40417fff, REGISTRY_RIPENCC    }, // 64.65.64.0      - 64.65.127.255
-	{ 0x40418000, 0x4046dfff, REGISTRY_ARIN       }, // 64.65.128.0     - 64.70.223.255
+	{ 0x40418000, 0x40459fff, REGISTRY_ARIN       }, // 64.65.128.0     - 64.69.159.255
+	{ 0x4045a000, 0x4045bfff, REGISTRY_RIPENCC    }, // 64.69.160.0     - 64.69.191.255
+	{ 0x4045c000, 0x4046dfff, REGISTRY_ARIN       }, // 64.69.192.0     - 64.70.223.255
 	{ 0x4046e000, 0x4046ffff, REGISTRY_APNIC      }, // 64.70.224.0     - 64.70.255.255
 	{ 0x40470000, 0x404e9fff, REGISTRY_ARIN       }, // 64.71.0.0       - 64.78.159.255
 	{ 0x404ea000, 0x404eafff, REGISTRY_APNIC      }, // 64.78.160.0     - 64.78.175.255
@@ -1703,7 +1736,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x40fbc000, 0x40fbcfff, REGISTRY_APNIC      }, // 64.251.192.0    - 64.251.207.255
 	{ 0x40fbd000, 0x40fd1fff, REGISTRY_ARIN       }, // 64.251.208.0    - 64.253.31.255
 	{ 0x40fd2000, 0x40fd3fff, REGISTRY_RIPENCC    }, // 64.253.32.0     - 64.253.63.255
-	{ 0x40fd4000, 0x40fe9fff, REGISTRY_ARIN       }, // 64.253.64.0     - 64.254.159.255
+	{ 0x40fd4000, 0x40fe57ff, REGISTRY_ARIN       }, // 64.253.64.0     - 64.254.87.255
+	{ 0x40fe5800, 0x40fe5fff, REGISTRY_RIPENCC    }, // 64.254.88.0     - 64.254.95.255
+	{ 0x40fe6000, 0x40fe9fff, REGISTRY_ARIN       }, // 64.254.96.0     - 64.254.159.255
 	{ 0x40fea000, 0x40feafff, REGISTRY_RIPENCC    }, // 64.254.160.0    - 64.254.175.255
 	{ 0x40feb000, 0x40feffff, REGISTRY_ARIN       }, // 64.254.176.0    - 64.254.255.255
 	{ 0x40ff0000, 0x40ff07ff, REGISTRY_RIPENCC    }, // 64.255.0.0      - 64.255.7.255
@@ -1869,7 +1904,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x42620000, 0x42625fff, REGISTRY_LACNIC     }, // 66.98.0.0       - 66.98.95.255
 	{ 0x42626000, 0x426e57ff, REGISTRY_ARIN       }, // 66.98.96.0      - 66.110.87.255
 	{ 0x426e5800, 0x426e5fff, REGISTRY_RIPENCC    }, // 66.110.88.0     - 66.110.95.255
-	{ 0x426e6000, 0x42747fff, REGISTRY_ARIN       }, // 66.110.96.0     - 66.116.127.255
+	{ 0x426e6000, 0x426f5fff, REGISTRY_ARIN       }, // 66.110.96.0     - 66.111.95.255
+	{ 0x426f6000, 0x426f6fff, REGISTRY_RIPENCC    }, // 66.111.96.0     - 66.111.111.255
+	{ 0x426f7000, 0x42747fff, REGISTRY_ARIN       }, // 66.111.112.0    - 66.116.127.255
 	{ 0x42748000, 0x4274ffff, REGISTRY_APNIC      }, // 66.116.128.0    - 66.116.255.255
 	{ 0x42750000, 0x427507ff, REGISTRY_ARIN       }, // 66.117.0.0      - 66.117.7.255
 	{ 0x42750800, 0x42750bff, REGISTRY_RIPENCC    }, // 66.117.8.0      - 66.117.11.255
@@ -1936,8 +1973,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x42b3a100, 0x42b3a1ff, REGISTRY_RIPENCC    }, // 66.179.161.0    - 66.179.161.255
 	{ 0x42b3a200, 0x42b3a8ff, REGISTRY_ARIN       }, // 66.179.162.0    - 66.179.168.255
 	{ 0x42b3a900, 0x42b3a9ff, REGISTRY_RIPENCC    }, // 66.179.169.0    - 66.179.169.255
-	{ 0x42b3aa00, 0x42b3adff, REGISTRY_ARIN       }, // 66.179.170.0    - 66.179.173.255
-	{ 0x42b3ae00, 0x42b3aeff, REGISTRY_RIPENCC    }, // 66.179.174.0    - 66.179.174.255
+	{ 0x42b3aa00, 0x42b3abff, REGISTRY_ARIN       }, // 66.179.170.0    - 66.179.171.255
+	{ 0x42b3ac00, 0x42b3aeff, REGISTRY_RIPENCC    }, // 66.179.172.0    - 66.179.174.255
 	{ 0x42b3af00, 0x42b3afff, REGISTRY_ARIN       }, // 66.179.175.0    - 66.179.175.255
 	{ 0x42b3b000, 0x42b3b0ff, REGISTRY_RIPENCC    }, // 66.179.176.0    - 66.179.176.255
 	{ 0x42b3b100, 0x42b3cbff, REGISTRY_ARIN       }, // 66.179.177.0    - 66.179.203.255
@@ -2061,6 +2098,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x4505b900, 0x4505b9ff, REGISTRY_ARIN       }, // 69.5.185.0      - 69.5.185.255
 	{ 0x4505ba00, 0x4505baff, REGISTRY_RIPENCC    }, // 69.5.186.0      - 69.5.186.255
 	{ 0x4505bb00, 0x4505bcff, REGISTRY_ARIN       }, // 69.5.187.0      - 69.5.188.255
+	{ 0x4505bd00, 0x4505bdff, REGISTRY_RIPENCC    }, // 69.5.189.0      - 69.5.189.255
 	{ 0x4505be00, 0x4505ffff, REGISTRY_ARIN       }, // 69.5.190.0      - 69.5.255.255
 	{ 0x45060000, 0x45063fff, REGISTRY_RIPENCC    }, // 69.6.0.0        - 69.6.63.255
 	{ 0x45064000, 0x45064fff, REGISTRY_APNIC      }, // 69.6.64.0       - 69.6.79.255
@@ -2112,7 +2150,15 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x4548f400, 0x4548f4ff, REGISTRY_RIPENCC    }, // 69.72.244.0     - 69.72.244.255
 	{ 0x4548f500, 0x4548f7ff, REGISTRY_ARIN       }, // 69.72.245.0     - 69.72.247.255
 	{ 0x4548f800, 0x4548f9ff, REGISTRY_RIPENCC    }, // 69.72.248.0     - 69.72.249.255
-	{ 0x4548fa00, 0x455a1fff, REGISTRY_ARIN       }, // 69.72.250.0     - 69.90.31.255
+	{ 0x4548fa00, 0x454cffff, REGISTRY_ARIN       }, // 69.72.250.0     - 69.76.255.255
+	{ 0x454d0000, 0x454d0fff, REGISTRY_RIPENCC    }, // 69.77.0.0       - 69.77.15.255
+	{ 0x454d1000, 0x454d10ff, REGISTRY_ARIN       }, // 69.77.16.0      - 69.77.16.255
+	{ 0x454d1100, 0x454d13ff, REGISTRY_RIPENCC    }, // 69.77.17.0      - 69.77.19.255
+	{ 0x454d1400, 0x454d14ff, REGISTRY_ARIN       }, // 69.77.20.0      - 69.77.20.255
+	{ 0x454d1500, 0x454d1fff, REGISTRY_RIPENCC    }, // 69.77.21.0      - 69.77.31.255
+	{ 0x454d2000, 0x454d3fff, REGISTRY_ARIN       }, // 69.77.32.0      - 69.77.63.255
+	{ 0x454d4000, 0x454d7fff, REGISTRY_RIPENCC    }, // 69.77.64.0      - 69.77.127.255
+	{ 0x454d8000, 0x455a1fff, REGISTRY_ARIN       }, // 69.77.128.0     - 69.90.31.255
 	{ 0x455a2000, 0x455a23ff, REGISTRY_RIPENCC    }, // 69.90.32.0      - 69.90.35.255
 	{ 0x455a2400, 0x455a73ff, REGISTRY_ARIN       }, // 69.90.36.0      - 69.90.115.255
 	{ 0x455a7400, 0x455a77ff, REGISTRY_RIPENCC    }, // 69.90.116.0     - 69.90.119.255
@@ -2251,7 +2297,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x4a774000, 0x4a7747ff, REGISTRY_APNIC      }, // 74.119.64.0     - 74.119.71.255
 	{ 0x4a774800, 0x4a77bfff, REGISTRY_ARIN       }, // 74.119.72.0     - 74.119.191.255
 	{ 0x4a77c000, 0x4a77c3ff, REGISTRY_RIPENCC    }, // 74.119.192.0    - 74.119.195.255
-	{ 0x4a77c400, 0x4a7997ff, REGISTRY_ARIN       }, // 74.119.196.0    - 74.121.151.255
+	{ 0x4a77c400, 0x4a78bfff, REGISTRY_ARIN       }, // 74.119.196.0    - 74.120.191.255
+	{ 0x4a78c000, 0x4a78c7ff, REGISTRY_LACNIC     }, // 74.120.192.0    - 74.120.199.255
+	{ 0x4a78c800, 0x4a7997ff, REGISTRY_ARIN       }, // 74.120.200.0    - 74.121.151.255
 	{ 0x4a799800, 0x4a799fff, REGISTRY_APNIC      }, // 74.121.152.0    - 74.121.159.255
 	{ 0x4a79a000, 0x4a7a17ff, REGISTRY_ARIN       }, // 74.121.160.0    - 74.122.23.255
 	{ 0x4a7a1800, 0x4a7a19ff, REGISTRY_RIPENCC    }, // 74.122.24.0     - 74.122.25.255
@@ -2385,8 +2433,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x4fae6000, 0x4fae7fff, REGISTRY_RIPENCC    }, // 79.174.96.0     - 79.174.127.255
 	{ 0x4fae8000, 0x502affff, REGISTRY_RIPENCC    }, // 79.174.128.0    - 80.42.255.255
 	{ 0x502b0000, 0x502b3fff, REGISTRY_APNIC      }, // 80.43.0.0       - 80.43.63.255
-	{ 0x502b4000, 0x502bffff, REGISTRY_ARIN       }, // 80.43.64.0      - 80.43.255.255
-	{ 0x502c0000, 0x502e9fff, REGISTRY_RIPENCC    }, // 80.44.0.0       - 80.46.159.255
+	{ 0x502b4000, 0x502cffff, REGISTRY_ARIN       }, // 80.43.64.0      - 80.44.255.255
+	{ 0x502d0000, 0x502e9fff, REGISTRY_RIPENCC    }, // 80.45.0.0       - 80.46.159.255
 	{ 0x502ea000, 0x502ebfff, REGISTRY_ARIN       }, // 80.46.160.0     - 80.46.191.255
 	{ 0x502ec000, 0x502f3fff, REGISTRY_RIPENCC    }, // 80.46.192.0     - 80.47.63.255
 	{ 0x502f4000, 0x502f5fff, REGISTRY_APNIC      }, // 80.47.64.0      - 80.47.95.255
@@ -2754,8 +2802,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x55ffd000, 0x55ffffff, REGISTRY_RIPENCC    }, // 85.255.208.0    - 85.255.255.255
 	{ 0x56000000, 0x5630efff, REGISTRY_RIPENCC    }, // 86.0.0.0        - 86.48.239.255
 	{ 0x5630f000, 0x5630ffff, REGISTRY_APNIC      }, // 86.48.240.0     - 86.48.255.255
-	{ 0x56310000, 0x563629ff, REGISTRY_RIPENCC    }, // 86.49.0.0       - 86.54.41.255
-	{ 0x56362b00, 0x563697ff, REGISTRY_RIPENCC    }, // 86.54.43.0      - 86.54.151.255
+	{ 0x56310000, 0x563697ff, REGISTRY_RIPENCC    }, // 86.49.0.0       - 86.54.151.255
 	{ 0x56369800, 0x56369fff, REGISTRY_ARIN       }, // 86.54.152.0     - 86.54.159.255
 	{ 0x5636a000, 0x5636c9ff, REGISTRY_RIPENCC    }, // 86.54.160.0     - 86.54.201.255
 	{ 0x5636ca00, 0x5636cbff, REGISTRY_APNIC      }, // 86.54.202.0     - 86.54.203.255
@@ -2772,7 +2819,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x5669e400, 0x5669eaff, REGISTRY_RIPENCC    }, // 86.105.228.0    - 86.105.234.255
 	{ 0x5669ec00, 0x566a5cff, REGISTRY_RIPENCC    }, // 86.105.236.0    - 86.106.92.255
 	{ 0x566a5e00, 0x566a65ff, REGISTRY_RIPENCC    }, // 86.106.94.0     - 86.106.101.255
-	{ 0x566a6700, 0x566a82ff, REGISTRY_RIPENCC    }, // 86.106.103.0    - 86.106.130.255
+	{ 0x566a6700, 0x566a7bff, REGISTRY_RIPENCC    }, // 86.106.103.0    - 86.106.123.255
+	{ 0x566a7c00, 0x566a7fff, REGISTRY_APNIC      }, // 86.106.124.0    - 86.106.127.255
+	{ 0x566a8000, 0x566a82ff, REGISTRY_RIPENCC    }, // 86.106.128.0    - 86.106.130.255
 	{ 0x566a8400, 0x566b29ff, REGISTRY_RIPENCC    }, // 86.106.132.0    - 86.107.41.255
 	{ 0x566b2b00, 0x566b34ff, REGISTRY_RIPENCC    }, // 86.107.43.0     - 86.107.52.255
 	{ 0x566b3500, 0x566b35ff, REGISTRY_APNIC      }, // 86.107.53.0     - 86.107.53.255
@@ -2928,7 +2977,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x59c8f800, 0x59c8ffff, REGISTRY_RIPENCC    }, // 89.200.248.0    - 89.200.255.255
 	{ 0x59c90000, 0x59cdffff, REGISTRY_RIPENCC    }, // 89.201.0.0      - 89.205.255.255
 	{ 0x59ce0000, 0x59ce7fff, REGISTRY_RIPENCC    }, // 89.206.0.0      - 89.206.127.255
-	{ 0x59ce8000, 0x59cfa3ff, REGISTRY_RIPENCC    }, // 89.206.128.0    - 89.207.163.255
+	{ 0x59ce8000, 0x59ceffff, REGISTRY_RIPENCC    }, // 89.206.128.0    - 89.206.255.255
+	{ 0x59cf0800, 0x59cfa3ff, REGISTRY_RIPENCC    }, // 89.207.8.0      - 89.207.163.255
 	{ 0x59cfa400, 0x59cfa7ff, REGISTRY_ARIN       }, // 89.207.164.0    - 89.207.167.255
 	{ 0x59cfa800, 0x59cfafff, REGISTRY_RIPENCC    }, // 89.207.168.0    - 89.207.175.255
 	{ 0x59cfb000, 0x59cfb3ff, REGISTRY_ARIN       }, // 89.207.176.0    - 89.207.179.255
@@ -3114,6 +3164,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x5bc2fa00, 0x5bc2fdff, REGISTRY_RIPENCC    }, // 91.194.250.0    - 91.194.253.255
 	{ 0x5bc2fe00, 0x5bc2ffff, REGISTRY_RIPENCC    }, // 91.194.254.0    - 91.194.255.255
 	{ 0x5bc30000, 0x5bc307ff, REGISTRY_RIPENCC    }, // 91.195.0.0      - 91.195.7.255
+	{ 0x5bc30800, 0x5bc309ff, REGISTRY_RIPENCC    }, // 91.195.8.0      - 91.195.9.255
 	{ 0x5bc30a00, 0x5bc30bff, REGISTRY_RIPENCC    }, // 91.195.10.0     - 91.195.11.255
 	{ 0x5bc30c00, 0x5bc30dff, REGISTRY_RIPENCC    }, // 91.195.12.0     - 91.195.13.255
 	{ 0x5bc30e00, 0x5bc311ff, REGISTRY_RIPENCC    }, // 91.195.14.0     - 91.195.17.255
@@ -3132,7 +3183,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x5bc36600, 0x5bc367ff, REGISTRY_RIPENCC    }, // 91.195.102.0    - 91.195.103.255
 	{ 0x5bc36800, 0x5bc36fff, REGISTRY_RIPENCC    }, // 91.195.104.0    - 91.195.111.255
 	{ 0x5bc37000, 0x5bc371ff, REGISTRY_RIPENCC    }, // 91.195.112.0    - 91.195.113.255
-	{ 0x5bc37200, 0x5bc389ff, REGISTRY_RIPENCC    }, // 91.195.114.0    - 91.195.137.255
+	{ 0x5bc37200, 0x5bc383ff, REGISTRY_RIPENCC    }, // 91.195.114.0    - 91.195.131.255
+	{ 0x5bc38400, 0x5bc385ff, REGISTRY_RIPENCC    }, // 91.195.132.0    - 91.195.133.255
+	{ 0x5bc38600, 0x5bc389ff, REGISTRY_RIPENCC    }, // 91.195.134.0    - 91.195.137.255
 	{ 0x5bc38a00, 0x5bc38bff, REGISTRY_RIPENCC    }, // 91.195.138.0    - 91.195.139.255
 	{ 0x5bc38c00, 0x5bc391ff, REGISTRY_RIPENCC    }, // 91.195.140.0    - 91.195.145.255
 	{ 0x5bc39200, 0x5bc393ff, REGISTRY_RIPENCC    }, // 91.195.146.0    - 91.195.147.255
@@ -3235,7 +3288,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x5bc68100, 0x5bc684ff, REGISTRY_RIPENCC    }, // 91.198.129.0    - 91.198.132.255
 	{ 0x5bc68500, 0x5bc685ff, REGISTRY_RIPENCC    }, // 91.198.133.0    - 91.198.133.255
 	{ 0x5bc68600, 0x5bc68cff, REGISTRY_RIPENCC    }, // 91.198.134.0    - 91.198.140.255
-	{ 0x5bc68d00, 0x5bc68dff, REGISTRY_RIPENCC    }, // 91.198.141.0    - 91.198.141.255
+	{ 0x5bc68d00, 0x5bc68eff, REGISTRY_RIPENCC    }, // 91.198.141.0    - 91.198.142.255
 	{ 0x5bc68f00, 0x5bc692ff, REGISTRY_RIPENCC    }, // 91.198.143.0    - 91.198.146.255
 	{ 0x5bc69300, 0x5bc693ff, REGISTRY_RIPENCC    }, // 91.198.147.0    - 91.198.147.255
 	{ 0x5bc69400, 0x5bc696ff, REGISTRY_RIPENCC    }, // 91.198.148.0    - 91.198.150.255
@@ -3350,7 +3403,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x5bc7c100, 0x5bc7c1ff, REGISTRY_RIPENCC    }, // 91.199.193.0    - 91.199.193.255
 	{ 0x5bc7c200, 0x5bc7c6ff, REGISTRY_RIPENCC    }, // 91.199.194.0    - 91.199.198.255
 	{ 0x5bc7c700, 0x5bc7c7ff, REGISTRY_RIPENCC    }, // 91.199.199.0    - 91.199.199.255
-	{ 0x5bc7c800, 0x5bc7cbff, REGISTRY_RIPENCC    }, // 91.199.200.0    - 91.199.203.255
+	{ 0x5bc7c800, 0x5bc7c9ff, REGISTRY_RIPENCC    }, // 91.199.200.0    - 91.199.201.255
+	{ 0x5bc7cb00, 0x5bc7cbff, REGISTRY_RIPENCC    }, // 91.199.203.0    - 91.199.203.255
 	{ 0x5bc7cc00, 0x5bc7ccff, REGISTRY_RIPENCC    }, // 91.199.204.0    - 91.199.204.255
 	{ 0x5bc7cd00, 0x5bc7cdff, REGISTRY_RIPENCC    }, // 91.199.205.0    - 91.199.205.255
 	{ 0x5bc7ce00, 0x5bc7ceff, REGISTRY_RIPENCC    }, // 91.199.206.0    - 91.199.206.255
@@ -3432,11 +3486,13 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x5bc9b000, 0x5bc9b3ff, REGISTRY_RIPENCC    }, // 91.201.176.0    - 91.201.179.255
 	{ 0x5bc9b400, 0x5bc9c3ff, REGISTRY_RIPENCC    }, // 91.201.180.0    - 91.201.195.255
 	{ 0x5bc9c400, 0x5bc9c9ff, REGISTRY_RIPENCC    }, // 91.201.196.0    - 91.201.201.255
-	{ 0x5bc9ca00, 0x5bc9d5ff, REGISTRY_RIPENCC    }, // 91.201.202.0    - 91.201.213.255
-	{ 0x5bc9d600, 0x5bc9dbff, REGISTRY_RIPENCC    }, // 91.201.214.0    - 91.201.219.255
+	{ 0x5bc9ca00, 0x5bc9d3ff, REGISTRY_RIPENCC    }, // 91.201.202.0    - 91.201.211.255
+	{ 0x5bc9d400, 0x5bc9dbff, REGISTRY_RIPENCC    }, // 91.201.212.0    - 91.201.219.255
 	{ 0x5bc9dc00, 0x5bca1bff, REGISTRY_RIPENCC    }, // 91.201.220.0    - 91.202.27.255
 	{ 0x5bca1c00, 0x5bca23ff, REGISTRY_RIPENCC    }, // 91.202.28.0     - 91.202.35.255
-	{ 0x5bca2400, 0x5bca8bff, REGISTRY_RIPENCC    }, // 91.202.36.0     - 91.202.139.255
+	{ 0x5bca2400, 0x5bca5bff, REGISTRY_RIPENCC    }, // 91.202.36.0     - 91.202.91.255
+	{ 0x5bca5c00, 0x5bca5fff, REGISTRY_RIPENCC    }, // 91.202.92.0     - 91.202.95.255
+	{ 0x5bca6000, 0x5bca8bff, REGISTRY_RIPENCC    }, // 91.202.96.0     - 91.202.139.255
 	{ 0x5bca8c00, 0x5bca8fff, REGISTRY_RIPENCC    }, // 91.202.140.0    - 91.202.143.255
 	{ 0x5bca9000, 0x5bcaa7ff, REGISTRY_RIPENCC    }, // 91.202.144.0    - 91.202.167.255
 	{ 0x5bcaa800, 0x5bcaafff, REGISTRY_RIPENCC    }, // 91.202.168.0    - 91.202.175.255
@@ -3525,7 +3581,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x5bcde400, 0x5bcde4ff, REGISTRY_RIPENCC    }, // 91.205.228.0    - 91.205.228.255
 	{ 0x5bcde600, 0x5bcde7ff, REGISTRY_RIPENCC    }, // 91.205.230.0    - 91.205.231.255
 	{ 0x5bcde800, 0x5bcdebff, REGISTRY_LACNIC     }, // 91.205.232.0    - 91.205.235.255
-	{ 0x5bcdec00, 0x5bce01ff, REGISTRY_RIPENCC    }, // 91.205.236.0    - 91.206.1.255
+	{ 0x5bcdec00, 0x5bcdf7ff, REGISTRY_RIPENCC    }, // 91.205.236.0    - 91.205.247.255
+	{ 0x5bcdfc00, 0x5bce01ff, REGISTRY_RIPENCC    }, // 91.205.252.0    - 91.206.1.255
 	{ 0x5bce0200, 0x5bce03ff, REGISTRY_RIPENCC    }, // 91.206.2.0      - 91.206.3.255
 	{ 0x5bce0400, 0x5bce09ff, REGISTRY_RIPENCC    }, // 91.206.4.0      - 91.206.9.255
 	{ 0x5bce0a00, 0x5bce0bff, REGISTRY_RIPENCC    }, // 91.206.10.0     - 91.206.11.255
@@ -3728,6 +3785,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x5bd11e00, 0x5bd11eff, REGISTRY_RIPENCC    }, // 91.209.30.0     - 91.209.30.255
 	{ 0x5bd11f00, 0x5bd11fff, REGISTRY_RIPENCC    }, // 91.209.31.0     - 91.209.31.255
 	{ 0x5bd12000, 0x5bd124ff, REGISTRY_RIPENCC    }, // 91.209.32.0     - 91.209.36.255
+	{ 0x5bd12500, 0x5bd125ff, REGISTRY_RIPENCC    }, // 91.209.37.0     - 91.209.37.255
 	{ 0x5bd12600, 0x5bd127ff, REGISTRY_RIPENCC    }, // 91.209.38.0     - 91.209.39.255
 	{ 0x5bd12800, 0x5bd128ff, REGISTRY_RIPENCC    }, // 91.209.40.0     - 91.209.40.255
 	{ 0x5bd12900, 0x5bd12aff, REGISTRY_RIPENCC    }, // 91.209.41.0     - 91.209.42.255
@@ -3766,7 +3824,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x5bd16900, 0x5bd169ff, REGISTRY_RIPENCC    }, // 91.209.105.0    - 91.209.105.255
 	{ 0x5bd16a00, 0x5bd16aff, REGISTRY_RIPENCC    }, // 91.209.106.0    - 91.209.106.255
 	{ 0x5bd16b00, 0x5bd16bff, REGISTRY_RIPENCC    }, // 91.209.107.0    - 91.209.107.255
-	{ 0x5bd16c00, 0x5bd172ff, REGISTRY_RIPENCC    }, // 91.209.108.0    - 91.209.114.255
+	{ 0x5bd16c00, 0x5bd170ff, REGISTRY_RIPENCC    }, // 91.209.108.0    - 91.209.112.255
+	{ 0x5bd17200, 0x5bd172ff, REGISTRY_RIPENCC    }, // 91.209.114.0    - 91.209.114.255
 	{ 0x5bd17300, 0x5bd173ff, REGISTRY_RIPENCC    }, // 91.209.115.0    - 91.209.115.255
 	{ 0x5bd17400, 0x5bd174ff, REGISTRY_RIPENCC    }, // 91.209.116.0    - 91.209.116.255
 	{ 0x5bd17500, 0x5bd175ff, REGISTRY_RIPENCC    }, // 91.209.117.0    - 91.209.117.255
@@ -3924,7 +3983,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x5bd46700, 0x5bd468ff, REGISTRY_RIPENCC    }, // 91.212.103.0    - 91.212.104.255
 	{ 0x5bd46900, 0x5bd46aff, REGISTRY_RIPENCC    }, // 91.212.105.0    - 91.212.106.255
 	{ 0x5bd46b00, 0x5bd46bff, REGISTRY_RIPENCC    }, // 91.212.107.0    - 91.212.107.255
-	{ 0x5bd46c00, 0x5bd477ff, REGISTRY_RIPENCC    }, // 91.212.108.0    - 91.212.119.255
+	{ 0x5bd46d00, 0x5bd477ff, REGISTRY_RIPENCC    }, // 91.212.109.0    - 91.212.119.255
 	{ 0x5bd47800, 0x5bd47bff, REGISTRY_RIPENCC    }, // 91.212.120.0    - 91.212.123.255
 	{ 0x5bd47c00, 0x5bd47cff, REGISTRY_RIPENCC    }, // 91.212.124.0    - 91.212.124.255
 	{ 0x5bd47d00, 0x5bd47dff, REGISTRY_RIPENCC    }, // 91.212.125.0    - 91.212.125.255
@@ -4060,7 +4119,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x5bd5ca00, 0x5bd5caff, REGISTRY_RIPENCC    }, // 91.213.202.0    - 91.213.202.255
 	{ 0x5bd5cb00, 0x5bd5cfff, REGISTRY_RIPENCC    }, // 91.213.203.0    - 91.213.207.255
 	{ 0x5bd5d000, 0x5bd5d0ff, REGISTRY_RIPENCC    }, // 91.213.208.0    - 91.213.208.255
-	{ 0x5bd5d100, 0x5bd5d4ff, REGISTRY_RIPENCC    }, // 91.213.209.0    - 91.213.212.255
+	{ 0x5bd5d100, 0x5bd5d33f, REGISTRY_RIPENCC    }, // 91.213.209.0    - 91.213.211.63
+	{ 0x5bd5d380, 0x5bd5d4ff, REGISTRY_RIPENCC    }, // 91.213.211.128  - 91.213.212.255
 	{ 0x5bd5d500, 0x5bd5d5ff, REGISTRY_RIPENCC    }, // 91.213.213.0    - 91.213.213.255
 	{ 0x5bd5d600, 0x5bd5d6ff, REGISTRY_RIPENCC    }, // 91.213.214.0    - 91.213.214.255
 	{ 0x5bd5d700, 0x5bd5d7ff, REGISTRY_RIPENCC    }, // 91.213.215.0    - 91.213.215.255
@@ -4166,7 +4226,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x5bd87c00, 0x5bd87cff, REGISTRY_RIPENCC    }, // 91.216.124.0    - 91.216.124.255
 	{ 0x5bd87d00, 0x5bd885ff, REGISTRY_RIPENCC    }, // 91.216.125.0    - 91.216.133.255
 	{ 0x5bd88600, 0x5bd886ff, REGISTRY_RIPENCC    }, // 91.216.134.0    - 91.216.134.255
-	{ 0x5bd88700, 0x5bd88aff, REGISTRY_RIPENCC    }, // 91.216.135.0    - 91.216.138.255
+	{ 0x5bd88700, 0x5bd888ff, REGISTRY_RIPENCC    }, // 91.216.135.0    - 91.216.136.255
+	{ 0x5bd88a00, 0x5bd88aff, REGISTRY_RIPENCC    }, // 91.216.138.0    - 91.216.138.255
 	{ 0x5bd88b00, 0x5bd88bff, REGISTRY_RIPENCC    }, // 91.216.139.0    - 91.216.139.255
 	{ 0x5bd88c00, 0x5bd891ff, REGISTRY_RIPENCC    }, // 91.216.140.0    - 91.216.145.255
 	{ 0x5bd89200, 0x5bd892ff, REGISTRY_RIPENCC    }, // 91.216.146.0    - 91.216.146.255
@@ -4241,7 +4302,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x5bd99600, 0x5bd996ff, REGISTRY_RIPENCC    }, // 91.217.150.0    - 91.217.150.255
 	{ 0x5bd99700, 0x5bd997ff, REGISTRY_RIPENCC    }, // 91.217.151.0    - 91.217.151.255
 	{ 0x5bd99800, 0x5bd99eff, REGISTRY_RIPENCC    }, // 91.217.152.0    - 91.217.158.255
-	{ 0x5bd9a000, 0x5bd9a0ff, REGISTRY_RIPENCC    }, // 91.217.160.0    - 91.217.160.255
+	{ 0x5bd99f00, 0x5bd9a0ff, REGISTRY_RIPENCC    }, // 91.217.159.0    - 91.217.160.255
 	{ 0x5bd9a100, 0x5bd9a1ff, REGISTRY_RIPENCC    }, // 91.217.161.0    - 91.217.161.255
 	{ 0x5bd9a200, 0x5bd9a2ff, REGISTRY_RIPENCC    }, // 91.217.162.0    - 91.217.162.255
 	{ 0x5bd9a300, 0x5bd9a5ff, REGISTRY_RIPENCC    }, // 91.217.163.0    - 91.217.165.255
@@ -4291,7 +4352,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x5bda4d00, 0x5bda4fff, REGISTRY_RIPENCC    }, // 91.218.77.0     - 91.218.79.255
 	{ 0x5bda5000, 0x5bda6bff, REGISTRY_RIPENCC    }, // 91.218.80.0     - 91.218.107.255
 	{ 0x5bda6c00, 0x5bda6fff, REGISTRY_RIPENCC    }, // 91.218.108.0    - 91.218.111.255
-	{ 0x5bda7000, 0x5bda83ff, REGISTRY_RIPENCC    }, // 91.218.112.0    - 91.218.131.255
+	{ 0x5bda7000, 0x5bda77ff, REGISTRY_RIPENCC    }, // 91.218.112.0    - 91.218.119.255
+	{ 0x5bda7c00, 0x5bda83ff, REGISTRY_RIPENCC    }, // 91.218.124.0    - 91.218.131.255
 	{ 0x5bda8400, 0x5bda87ff, REGISTRY_RIPENCC    }, // 91.218.132.0    - 91.218.135.255
 	{ 0x5bda8800, 0x5bda8bff, REGISTRY_RIPENCC    }, // 91.218.136.0    - 91.218.139.255
 	{ 0x5bda8c00, 0x5bda8fff, REGISTRY_RIPENCC    }, // 91.218.140.0    - 91.218.143.255
@@ -4343,7 +4405,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x5bdc2300, 0x5bdc23ff, REGISTRY_RIPENCC    }, // 91.220.35.0     - 91.220.35.255
 	{ 0x5bdc2400, 0x5bdc27ff, REGISTRY_RIPENCC    }, // 91.220.36.0     - 91.220.39.255
 	{ 0x5bdc2900, 0x5bdc29ff, REGISTRY_RIPENCC    }, // 91.220.41.0     - 91.220.41.255
-	{ 0x5bdc2a00, 0x5bdc32ff, REGISTRY_RIPENCC    }, // 91.220.42.0     - 91.220.50.255
+	{ 0x5bdc2a00, 0x5bdc2eff, REGISTRY_RIPENCC    }, // 91.220.42.0     - 91.220.46.255
+	{ 0x5bdc3000, 0x5bdc32ff, REGISTRY_RIPENCC    }, // 91.220.48.0     - 91.220.50.255
 	{ 0x5bdc3300, 0x5bdc33ff, REGISTRY_RIPENCC    }, // 91.220.51.0     - 91.220.51.255
 	{ 0x5bdc3400, 0x5bdc42ff, REGISTRY_RIPENCC    }, // 91.220.52.0     - 91.220.66.255
 	{ 0x5bdc4300, 0x5bdc43ff, REGISTRY_RIPENCC    }, // 91.220.67.0     - 91.220.67.255
@@ -4370,7 +4433,10 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x5bdc7f00, 0x5bdc82ff, REGISTRY_RIPENCC    }, // 91.220.127.0    - 91.220.130.255
 	{ 0x5bdc8300, 0x5bdc83ff, REGISTRY_RIPENCC    }, // 91.220.131.0    - 91.220.131.255
 	{ 0x5bdc8400, 0x5bdc8dff, REGISTRY_RIPENCC    }, // 91.220.132.0    - 91.220.141.255
-	{ 0x5bdc8f00, 0x5bdcaaff, REGISTRY_RIPENCC    }, // 91.220.143.0    - 91.220.170.255
+	{ 0x5bdc8e00, 0x5bdc8eff, REGISTRY_RIPENCC    }, // 91.220.142.0    - 91.220.142.255
+	{ 0x5bdc8f00, 0x5bdc9cff, REGISTRY_RIPENCC    }, // 91.220.143.0    - 91.220.156.255
+	{ 0x5bdc9d00, 0x5bdc9dff, REGISTRY_RIPENCC    }, // 91.220.157.0    - 91.220.157.255
+	{ 0x5bdc9e00, 0x5bdcaaff, REGISTRY_RIPENCC    }, // 91.220.158.0    - 91.220.170.255
 	{ 0x5bdcab00, 0x5bdcabff, REGISTRY_RIPENCC    }, // 91.220.171.0    - 91.220.171.255
 	{ 0x5bdcac00, 0x5bdcacff, REGISTRY_RIPENCC    }, // 91.220.172.0    - 91.220.172.255
 	{ 0x5bdcae00, 0x5bdcafff, REGISTRY_RIPENCC    }, // 91.220.174.0    - 91.220.175.255
@@ -4382,6 +4448,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x5bdcbb00, 0x5bdcbdff, REGISTRY_RIPENCC    }, // 91.220.187.0    - 91.220.189.255
 	{ 0x5bdcbe00, 0x5bdcbeff, REGISTRY_RIPENCC    }, // 91.220.190.0    - 91.220.190.255
 	{ 0x5bdcbf00, 0x5bdcc0ff, REGISTRY_RIPENCC    }, // 91.220.191.0    - 91.220.192.255
+	{ 0x5bdcc100, 0x5bdcc1ff, REGISTRY_RIPENCC    }, // 91.220.193.0    - 91.220.193.255
 	{ 0x5bdcc200, 0x5bdcc3ff, REGISTRY_RIPENCC    }, // 91.220.194.0    - 91.220.195.255
 	{ 0x5bdcc400, 0x5bdcc4ff, REGISTRY_RIPENCC    }, // 91.220.196.0    - 91.220.196.255
 	{ 0x5bdcc500, 0x5bdcc5ff, REGISTRY_RIPENCC    }, // 91.220.197.0    - 91.220.197.255
@@ -4492,7 +4559,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x5bdf7700, 0x5bdf77ff, REGISTRY_RIPENCC    }, // 91.223.119.0    - 91.223.119.255
 	{ 0x5bdf7800, 0x5bdf7dff, REGISTRY_RIPENCC    }, // 91.223.120.0    - 91.223.125.255
 	{ 0x5bdf7e00, 0x5bdf7eff, REGISTRY_RIPENCC    }, // 91.223.126.0    - 91.223.126.255
-	{ 0x5bdf7f00, 0x5bdf82ff, REGISTRY_RIPENCC    }, // 91.223.127.0    - 91.223.130.255
+	{ 0x5bdf8000, 0x5bdf82ff, REGISTRY_RIPENCC    }, // 91.223.128.0    - 91.223.130.255
 	{ 0x5bdf8300, 0x5bdf84ff, REGISTRY_RIPENCC    }, // 91.223.131.0    - 91.223.132.255
 	{ 0x5bdf8500, 0x5bdf91ff, REGISTRY_RIPENCC    }, // 91.223.133.0    - 91.223.145.255
 	{ 0x5bdf9200, 0x5bdf92ff, REGISTRY_RIPENCC    }, // 91.223.146.0    - 91.223.146.255
@@ -4797,7 +4864,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x5be6b600, 0x5be6b7ff, REGISTRY_RIPENCC    }, // 91.230.182.0    - 91.230.183.255
 	{ 0x5be6b800, 0x5be6bbff, REGISTRY_RIPENCC    }, // 91.230.184.0    - 91.230.187.255
 	{ 0x5be6bc00, 0x5be6bcff, REGISTRY_RIPENCC    }, // 91.230.188.0    - 91.230.188.255
-	{ 0x5be6bd00, 0x5be6d3ff, REGISTRY_RIPENCC    }, // 91.230.189.0    - 91.230.211.255
+	{ 0x5be6be00, 0x5be6d3ff, REGISTRY_RIPENCC    }, // 91.230.190.0    - 91.230.211.255
 	{ 0x5be6d400, 0x5be6d4ff, REGISTRY_RIPENCC    }, // 91.230.212.0    - 91.230.212.255
 	{ 0x5be6d500, 0x5be6d7ff, REGISTRY_RIPENCC    }, // 91.230.213.0    - 91.230.215.255
 	{ 0x5be6d800, 0x5be6daff, REGISTRY_RIPENCC    }, // 91.230.216.0    - 91.230.218.255
@@ -4824,7 +4891,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x5be74800, 0x5be74bff, REGISTRY_RIPENCC    }, // 91.231.72.0     - 91.231.75.255
 	{ 0x5be75000, 0x5be753ff, REGISTRY_RIPENCC    }, // 91.231.80.0     - 91.231.83.255
 	{ 0x5be75400, 0x5be757ff, REGISTRY_RIPENCC    }, // 91.231.84.0     - 91.231.87.255
-	{ 0x5be75900, 0x5be759ff, REGISTRY_RIPENCC    }, // 91.231.89.0     - 91.231.89.255
+	{ 0x5be75800, 0x5be759ff, REGISTRY_RIPENCC    }, // 91.231.88.0     - 91.231.89.255
 	{ 0x5be75a00, 0x5be767ff, REGISTRY_RIPENCC    }, // 91.231.90.0     - 91.231.103.255
 	{ 0x5be76800, 0x5be76bff, REGISTRY_RIPENCC    }, // 91.231.104.0    - 91.231.107.255
 	{ 0x5be76c00, 0x5be773ff, REGISTRY_RIPENCC    }, // 91.231.108.0    - 91.231.115.255
@@ -4979,6 +5046,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x5beae000, 0x5beae8ff, REGISTRY_RIPENCC    }, // 91.234.224.0    - 91.234.232.255
 	{ 0x5beae900, 0x5beaefff, REGISTRY_RIPENCC    }, // 91.234.233.0    - 91.234.239.255
 	{ 0x5beaf000, 0x5beaf3ff, REGISTRY_RIPENCC    }, // 91.234.240.0    - 91.234.243.255
+	{ 0x5beaf400, 0x5beaf4ff, REGISTRY_RIPENCC    }, // 91.234.244.0    - 91.234.244.255
 	{ 0x5beaf500, 0x5beafdff, REGISTRY_RIPENCC    }, // 91.234.245.0    - 91.234.253.255
 	{ 0x5beafe00, 0x5beaffff, REGISTRY_RIPENCC    }, // 91.234.254.0    - 91.234.255.255
 	{ 0x5beb0000, 0x5beb01ff, REGISTRY_RIPENCC    }, // 91.235.0.0      - 91.235.1.255
@@ -5043,13 +5111,16 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x5bec7300, 0x5bec73ff, REGISTRY_RIPENCC    }, // 91.236.115.0    - 91.236.115.255
 	{ 0x5bec7400, 0x5bec77ff, REGISTRY_RIPENCC    }, // 91.236.116.0    - 91.236.119.255
 	{ 0x5bec7800, 0x5bec79ff, REGISTRY_RIPENCC    }, // 91.236.120.0    - 91.236.121.255
-	{ 0x5bec7a00, 0x5bec99ff, REGISTRY_RIPENCC    }, // 91.236.122.0    - 91.236.153.255
+	{ 0x5bec7a00, 0x5bec7fff, REGISTRY_RIPENCC    }, // 91.236.122.0    - 91.236.127.255
+	{ 0x5bec8000, 0x5bec83ff, REGISTRY_RIPENCC    }, // 91.236.128.0    - 91.236.131.255
+	{ 0x5bec8400, 0x5bec99ff, REGISTRY_RIPENCC    }, // 91.236.132.0    - 91.236.153.255
 	{ 0x5bec9a00, 0x5bec9bff, REGISTRY_RIPENCC    }, // 91.236.154.0    - 91.236.155.255
 	{ 0x5bec9c00, 0x5beca7ff, REGISTRY_RIPENCC    }, // 91.236.156.0    - 91.236.167.255
 	{ 0x5beca800, 0x5beca9ff, REGISTRY_RIPENCC    }, // 91.236.168.0    - 91.236.169.255
 	{ 0x5becaa00, 0x5becaaff, REGISTRY_RIPENCC    }, // 91.236.170.0    - 91.236.170.255
 	{ 0x5becab00, 0x5becabff, REGISTRY_RIPENCC    }, // 91.236.171.0    - 91.236.171.255
 	{ 0x5becac00, 0x5becb6ff, REGISTRY_RIPENCC    }, // 91.236.172.0    - 91.236.182.255
+	{ 0x5becb700, 0x5becb7ff, REGISTRY_RIPENCC    }, // 91.236.183.0    - 91.236.183.255
 	{ 0x5becb800, 0x5becb9ff, REGISTRY_RIPENCC    }, // 91.236.184.0    - 91.236.185.255
 	{ 0x5becba00, 0x5becbaff, REGISTRY_RIPENCC    }, // 91.236.186.0    - 91.236.186.255
 	{ 0x5becbb00, 0x5becbfff, REGISTRY_RIPENCC    }, // 91.236.187.0    - 91.236.191.255
@@ -5239,8 +5310,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x5bf07800, 0x5bf07fff, REGISTRY_RIPENCC    }, // 91.240.120.0    - 91.240.127.255
 	{ 0x5bf08000, 0x5bf080ff, REGISTRY_RIPENCC    }, // 91.240.128.0    - 91.240.128.255
 	{ 0x5bf08100, 0x5bf099ff, REGISTRY_RIPENCC    }, // 91.240.129.0    - 91.240.153.255
-	{ 0x5bf09a00, 0x5bf09aff, REGISTRY_RIPENCC    }, // 91.240.154.0    - 91.240.154.255
-	{ 0x5bf09c00, 0x5bf09fff, REGISTRY_RIPENCC    }, // 91.240.156.0    - 91.240.159.255
+	{ 0x5bf09a00, 0x5bf09fff, REGISTRY_RIPENCC    }, // 91.240.154.0    - 91.240.159.255
 	{ 0x5bf0a000, 0x5bf0a2ff, REGISTRY_RIPENCC    }, // 91.240.160.0    - 91.240.162.255
 	{ 0x5bf0a300, 0x5bf0a3ff, REGISTRY_RIPENCC    }, // 91.240.163.0    - 91.240.163.255
 	{ 0x5bf0a400, 0x5bf0a4ff, REGISTRY_RIPENCC    }, // 91.240.164.0    - 91.240.164.255
@@ -5252,9 +5322,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x5bf0b300, 0x5bf0bdff, REGISTRY_RIPENCC    }, // 91.240.179.0    - 91.240.189.255
 	{ 0x5bf0be00, 0x5bf0bfff, REGISTRY_RIPENCC    }, // 91.240.190.0    - 91.240.191.255
 	{ 0x5bf0c000, 0x5bf0c9ff, REGISTRY_RIPENCC    }, // 91.240.192.0    - 91.240.201.255
-	{ 0x5bf0ca00, 0x5bf0caff, REGISTRY_RIPENCC    }, // 91.240.202.0    - 91.240.202.255
+	{ 0x5bf0ca00, 0x5bf0cbff, REGISTRY_RIPENCC    }, // 91.240.202.0    - 91.240.203.255
 	{ 0x5bf0cc00, 0x5bf0d3ff, REGISTRY_RIPENCC    }, // 91.240.204.0    - 91.240.211.255
-	{ 0x5bf0d600, 0x5bf0d7ff, REGISTRY_RIPENCC    }, // 91.240.214.0    - 91.240.215.255
+	{ 0x5bf0d400, 0x5bf0d7ff, REGISTRY_RIPENCC    }, // 91.240.212.0    - 91.240.215.255
 	{ 0x5bf0d800, 0x5bf0dfff, REGISTRY_RIPENCC    }, // 91.240.216.0    - 91.240.223.255
 	{ 0x5bf0e000, 0x5bf0e0ff, REGISTRY_RIPENCC    }, // 91.240.224.0    - 91.240.224.255
 	{ 0x5bf0e100, 0x5bf0e3ff, REGISTRY_RIPENCC    }, // 91.240.225.0    - 91.240.227.255
@@ -5265,7 +5335,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x5bf0f500, 0x5bf0f5ff, REGISTRY_RIPENCC    }, // 91.240.245.0    - 91.240.245.255
 	{ 0x5bf0f600, 0x5bf0fdff, REGISTRY_RIPENCC    }, // 91.240.246.0    - 91.240.253.255
 	{ 0x5bf0fe00, 0x5bf101ff, REGISTRY_RIPENCC    }, // 91.240.254.0    - 91.241.1.255
-	{ 0x5bf10200, 0x5bf10dff, REGISTRY_RIPENCC    }, // 91.241.2.0      - 91.241.13.255
+	{ 0x5bf10200, 0x5bf103ff, REGISTRY_RIPENCC    }, // 91.241.2.0      - 91.241.3.255
+	{ 0x5bf10400, 0x5bf104ff, REGISTRY_RIPENCC    }, // 91.241.4.0      - 91.241.4.255
+	{ 0x5bf10500, 0x5bf10dff, REGISTRY_RIPENCC    }, // 91.241.5.0      - 91.241.13.255
 	{ 0x5bf10e00, 0x5bf10fff, REGISTRY_RIPENCC    }, // 91.241.14.0     - 91.241.15.255
 	{ 0x5bf11000, 0x5bf12fff, REGISTRY_RIPENCC    }, // 91.241.16.0     - 91.241.47.255
 	{ 0x5bf13000, 0x5bf134ff, REGISTRY_RIPENCC    }, // 91.241.48.0     - 91.241.52.255
@@ -5329,7 +5401,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x5bf4e200, 0x5bf4e2ff, REGISTRY_RIPENCC    }, // 91.244.226.0    - 91.244.226.255
 	{ 0x5bf4e300, 0x5bf4e3ff, REGISTRY_RIPENCC    }, // 91.244.227.0    - 91.244.227.255
 	{ 0x5bf4e400, 0x5bf4e4ff, REGISTRY_RIPENCC    }, // 91.244.228.0    - 91.244.228.255
-	{ 0x5bf4e500, 0x5bf4f5ff, REGISTRY_RIPENCC    }, // 91.244.229.0    - 91.244.245.255
+	{ 0x5bf4e500, 0x5bf4ebff, REGISTRY_RIPENCC    }, // 91.244.229.0    - 91.244.235.255
+	{ 0x5bf4ee00, 0x5bf4f5ff, REGISTRY_RIPENCC    }, // 91.244.238.0    - 91.244.245.255
 	{ 0x5bf4f600, 0x5bf4f7ff, REGISTRY_RIPENCC    }, // 91.244.246.0    - 91.244.247.255
 	{ 0x5bf4f800, 0x5bf50fff, REGISTRY_RIPENCC    }, // 91.244.248.0    - 91.245.15.255
 	{ 0x5bf51000, 0x5bf517ff, REGISTRY_RIPENCC    }, // 91.245.16.0     - 91.245.23.255
@@ -5374,7 +5447,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x5c080000, 0x5c09ffff, REGISTRY_ARIN       }, // 92.8.0.0        - 92.9.255.255
 	{ 0x5c0a0000, 0x5c26cfff, REGISTRY_RIPENCC    }, // 92.10.0.0       - 92.38.207.255
 	{ 0x5c26d000, 0x5c26d3ff, REGISTRY_ARIN       }, // 92.38.208.0     - 92.38.211.255
-	{ 0x5c26d400, 0x5c3ecfff, REGISTRY_RIPENCC    }, // 92.38.212.0     - 92.62.207.255
+	{ 0x5c26d400, 0x5c2b57ff, REGISTRY_RIPENCC    }, // 92.38.212.0     - 92.43.87.255
+	{ 0x5c2b5800, 0x5c2b58ff, REGISTRY_LACNIC     }, // 92.43.88.0      - 92.43.88.255
+	{ 0x5c2b5900, 0x5c3ecfff, REGISTRY_RIPENCC    }, // 92.43.89.0      - 92.62.207.255
 	{ 0x5c3ee000, 0x5c7222ff, REGISTRY_RIPENCC    }, // 92.62.224.0     - 92.114.34.255
 	{ 0x5c722400, 0x5c725bff, REGISTRY_RIPENCC    }, // 92.114.36.0     - 92.114.91.255
 	{ 0x5c725d00, 0x5c726cff, REGISTRY_RIPENCC    }, // 92.114.93.0     - 92.114.108.255
@@ -5428,7 +5503,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x5dbb8800, 0x5dbb8fff, REGISTRY_ARIN       }, // 93.187.136.0    - 93.187.143.255
 	{ 0x5dbb9000, 0x5dbba8ff, REGISTRY_RIPENCC    }, // 93.187.144.0    - 93.187.168.255
 	{ 0x5dbba900, 0x5dbba9ff, REGISTRY_ARIN       }, // 93.187.169.0    - 93.187.169.255
-	{ 0x5dbbaa00, 0x5dbeb7ff, REGISTRY_RIPENCC    }, // 93.187.170.0    - 93.190.183.255
+	{ 0x5dbbaa00, 0x5dbdcfff, REGISTRY_RIPENCC    }, // 93.187.170.0    - 93.189.207.255
+	{ 0x5dbdd800, 0x5dbeb7ff, REGISTRY_RIPENCC    }, // 93.189.216.0    - 93.190.183.255
 	{ 0x5dbeb800, 0x5dbeb8ff, REGISTRY_ARIN       }, // 93.190.184.0    - 93.190.184.255
 	{ 0x5dbeb900, 0x5e1a1aff, REGISTRY_RIPENCC    }, // 93.190.185.0    - 94.26.26.255
 	{ 0x5e1a1b00, 0x5e1a1bff, REGISTRY_ARIN       }, // 94.26.27.0      - 94.26.27.255
@@ -5585,8 +5661,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x642b4000, 0x642b5fff, REGISTRY_RIPENCC    }, // 100.43.64.0     - 100.43.95.255
 	{ 0x642b6000, 0x643fffff, REGISTRY_ARIN       }, // 100.43.96.0     - 100.63.255.255
 	{ 0x64800000, 0x64ffffff, REGISTRY_ARIN       }, // 100.128.0.0     - 100.255.255.255
-	{ 0x65000000, 0x65010fff, REGISTRY_APNIC      }, // 101.0.0.0       - 101.1.15.255
-	{ 0x65012000, 0x652cffff, REGISTRY_APNIC      }, // 101.1.32.0      - 101.44.255.255
+	{ 0x65000000, 0x652cffff, REGISTRY_APNIC      }, // 101.0.0.0       - 101.44.255.255
 	{ 0x652d0000, 0x652dffff, REGISTRY_ARIN       }, // 101.45.0.0      - 101.45.255.255
 	{ 0x652e0000, 0x6537ffff, REGISTRY_APNIC      }, // 101.46.0.0      - 101.55.255.255
 	{ 0x65380000, 0x653fffff, REGISTRY_RIPENCC    }, // 101.56.0.0      - 101.63.255.255
@@ -5606,13 +5681,15 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x6624ec00, 0x6624f3ff, REGISTRY_AFRINIC    }, // 102.36.236.0    - 102.36.243.255
 	{ 0x6624f800, 0x662633ff, REGISTRY_AFRINIC    }, // 102.36.248.0    - 102.38.51.255
 	{ 0x66263800, 0x66404fff, REGISTRY_AFRINIC    }, // 102.38.56.0     - 102.64.79.255
-	{ 0x66405c00, 0x664416ff, REGISTRY_AFRINIC    }, // 102.64.92.0     - 102.68.22.255
+	{ 0x66405c00, 0x6643abff, REGISTRY_AFRINIC    }, // 102.64.92.0     - 102.67.171.255
+	{ 0x6643b000, 0x664416ff, REGISTRY_AFRINIC    }, // 102.67.176.0    - 102.68.22.255
 	{ 0x66441800, 0x664433ff, REGISTRY_AFRINIC    }, // 102.68.24.0     - 102.68.51.255
 	{ 0x66443800, 0x664457ff, REGISTRY_AFRINIC    }, // 102.68.56.0     - 102.68.87.255
 	{ 0x66446000, 0x66447eff, REGISTRY_AFRINIC    }, // 102.68.96.0     - 102.68.126.255
 	{ 0x66448000, 0x66448bff, REGISTRY_AFRINIC    }, // 102.68.128.0    - 102.68.139.255
 	{ 0x66448d00, 0x6644b7ff, REGISTRY_AFRINIC    }, // 102.68.141.0    - 102.68.183.255
-	{ 0x6644bc00, 0x66803fff, REGISTRY_AFRINIC    }, // 102.68.188.0    - 102.128.63.255
+	{ 0x6644bc00, 0x6645b3ff, REGISTRY_AFRINIC    }, // 102.68.188.0    - 102.69.179.255
+	{ 0x6645b800, 0x66803fff, REGISTRY_AFRINIC    }, // 102.69.184.0    - 102.128.63.255
 	{ 0x66804c00, 0x6680bbff, REGISTRY_AFRINIC    }, // 102.128.76.0    - 102.128.187.255
 	{ 0x6680c000, 0x6680ffff, REGISTRY_AFRINIC    }, // 102.128.192.0   - 102.128.255.255
 	{ 0x66812000, 0x668123ff, REGISTRY_AFRINIC    }, // 102.129.32.0    - 102.129.35.255
@@ -5641,23 +5718,38 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x66b20000, 0x66b5dfff, REGISTRY_AFRINIC    }, // 102.178.0.0     - 102.181.223.255
 	{ 0x66b60000, 0x66b6ffff, REGISTRY_AFRINIC    }, // 102.182.0.0     - 102.182.255.255
 	{ 0x66b80000, 0x66bfffff, REGISTRY_AFRINIC    }, // 102.184.0.0     - 102.191.255.255
-	{ 0x66c90800, 0x66c911ff, REGISTRY_AFRINIC    }, // 102.201.8.0     - 102.201.17.255
-	{ 0x66c91400, 0x66c91cff, REGISTRY_AFRINIC    }, // 102.201.20.0    - 102.201.28.255
-	{ 0x66c91e00, 0x66c9dbff, REGISTRY_AFRINIC    }, // 102.201.30.0    - 102.201.219.255
-	{ 0x66c9e400, 0x66cb13ff, REGISTRY_AFRINIC    }, // 102.201.228.0   - 102.203.19.255
+	{ 0x66c80000, 0x66c80cff, REGISTRY_AFRINIC    }, // 102.200.0.0     - 102.200.12.255
+	{ 0x66c80e00, 0x66c81bff, REGISTRY_AFRINIC    }, // 102.200.14.0    - 102.200.27.255
+	{ 0x66c84c00, 0x66c8d3ff, REGISTRY_AFRINIC    }, // 102.200.76.0    - 102.200.211.255
+	{ 0x66c8d800, 0x66cb13ff, REGISTRY_AFRINIC    }, // 102.200.216.0   - 102.203.19.255
 	{ 0x66cb2000, 0x66cb33ff, REGISTRY_AFRINIC    }, // 102.203.32.0    - 102.203.51.255
 	{ 0x66cb3800, 0x66cb4bff, REGISTRY_AFRINIC    }, // 102.203.56.0    - 102.203.75.255
 	{ 0x66cb5000, 0x66cc7fff, REGISTRY_AFRINIC    }, // 102.203.80.0    - 102.204.127.255
 	{ 0x66cc9000, 0x66d017ff, REGISTRY_AFRINIC    }, // 102.204.144.0   - 102.208.23.255
 	{ 0x66d01c00, 0x66d09bff, REGISTRY_AFRINIC    }, // 102.208.28.0    - 102.208.155.255
-	{ 0x66d0a000, 0x66d393ff, REGISTRY_AFRINIC    }, // 102.208.160.0   - 102.211.147.255
-	{ 0x66d39800, 0x66d5dfff, REGISTRY_AFRINIC    }, // 102.211.152.0   - 102.213.223.255
+	{ 0x66d0a000, 0x66d1cfff, REGISTRY_AFRINIC    }, // 102.208.160.0   - 102.209.207.255
+	{ 0x66d1d400, 0x66d273ff, REGISTRY_AFRINIC    }, // 102.209.212.0   - 102.210.115.255
+	{ 0x66d27800, 0x66d2e7ff, REGISTRY_AFRINIC    }, // 102.210.120.0   - 102.210.231.255
+	{ 0x66d2ec00, 0x66d2fbff, REGISTRY_AFRINIC    }, // 102.210.236.0   - 102.210.251.255
+	{ 0x66d2fd00, 0x66d30fff, REGISTRY_AFRINIC    }, // 102.210.253.0   - 102.211.15.255
+	{ 0x66d31400, 0x66d33fff, REGISTRY_AFRINIC    }, // 102.211.20.0    - 102.211.63.255
+	{ 0x66d34400, 0x66d393ff, REGISTRY_AFRINIC    }, // 102.211.68.0    - 102.211.147.255
+	{ 0x66d39800, 0x66d3a1ff, REGISTRY_AFRINIC    }, // 102.211.152.0   - 102.211.161.255
+	{ 0x66d3a300, 0x66d40bff, REGISTRY_AFRINIC    }, // 102.211.163.0   - 102.212.11.255
+	{ 0x66d40d00, 0x66d44fff, REGISTRY_AFRINIC    }, // 102.212.13.0    - 102.212.79.255
+	{ 0x66d45100, 0x66d463ff, REGISTRY_AFRINIC    }, // 102.212.81.0    - 102.212.99.255
+	{ 0x66d46800, 0x66d4a7ff, REGISTRY_AFRINIC    }, // 102.212.104.0   - 102.212.167.255
+	{ 0x66d4ad00, 0x66d5dfff, REGISTRY_AFRINIC    }, // 102.212.173.0   - 102.213.223.255
 	{ 0x66d5e400, 0x66d60eff, REGISTRY_AFRINIC    }, // 102.213.228.0   - 102.214.14.255
 	{ 0x66d61000, 0x66d63bff, REGISTRY_AFRINIC    }, // 102.214.16.0    - 102.214.59.255
-	{ 0x66d64000, 0x66d6f5ff, REGISTRY_AFRINIC    }, // 102.214.64.0    - 102.214.245.255
-	{ 0x66d6f700, 0x66d743ff, REGISTRY_AFRINIC    }, // 102.214.247.0   - 102.215.67.255
+	{ 0x66d64000, 0x66d683ff, REGISTRY_AFRINIC    }, // 102.214.64.0    - 102.214.131.255
+	{ 0x66d68800, 0x66d6f5ff, REGISTRY_AFRINIC    }, // 102.214.136.0   - 102.214.245.255
+	{ 0x66d6f700, 0x66d6f7ff, REGISTRY_AFRINIC    }, // 102.214.247.0   - 102.214.247.255
+	{ 0x66d6fc00, 0x66d72bff, REGISTRY_AFRINIC    }, // 102.214.252.0   - 102.215.43.255
+	{ 0x66d73000, 0x66d743ff, REGISTRY_AFRINIC    }, // 102.215.48.0    - 102.215.67.255
 	{ 0x66d74800, 0x66d74fff, REGISTRY_AFRINIC    }, // 102.215.72.0    - 102.215.79.255
-	{ 0x66d75400, 0x66d78fff, REGISTRY_AFRINIC    }, // 102.215.84.0    - 102.215.143.255
+	{ 0x66d75400, 0x66d760ff, REGISTRY_AFRINIC    }, // 102.215.84.0    - 102.215.96.255
+	{ 0x66d76200, 0x66d78fff, REGISTRY_AFRINIC    }, // 102.215.98.0    - 102.215.143.255
 	{ 0x66d79400, 0x66d79bff, REGISTRY_AFRINIC    }, // 102.215.148.0   - 102.215.155.255
 	{ 0x66d7a000, 0x66d7abff, REGISTRY_AFRINIC    }, // 102.215.160.0   - 102.215.171.255
 	{ 0x66d7b000, 0x66d7d7ff, REGISTRY_AFRINIC    }, // 102.215.176.0   - 102.215.215.255
@@ -5668,23 +5760,32 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x66d81b00, 0x66d857ff, REGISTRY_AFRINIC    }, // 102.216.27.0    - 102.216.87.255
 	{ 0x66d85c00, 0x66d8a3ff, REGISTRY_AFRINIC    }, // 102.216.92.0    - 102.216.163.255
 	{ 0x66d8a800, 0x66d8e3ff, REGISTRY_AFRINIC    }, // 102.216.168.0   - 102.216.227.255
-	{ 0x66d8e800, 0x66d93bff, REGISTRY_AFRINIC    }, // 102.216.232.0   - 102.217.59.255
+	{ 0x66d8e800, 0x66d8f7ff, REGISTRY_AFRINIC    }, // 102.216.232.0   - 102.216.247.255
+	{ 0x66d8fc00, 0x66d93bff, REGISTRY_AFRINIC    }, // 102.216.252.0   - 102.217.59.255
 	{ 0x66d94000, 0x66d95bff, REGISTRY_AFRINIC    }, // 102.217.64.0    - 102.217.91.255
-	{ 0x66d96000, 0x66d9cfff, REGISTRY_AFRINIC    }, // 102.217.96.0    - 102.217.207.255
-	{ 0x66d9d100, 0x66da03ff, REGISTRY_AFRINIC    }, // 102.217.209.0   - 102.218.3.255
+	{ 0x66d96000, 0x66d9adff, REGISTRY_AFRINIC    }, // 102.217.96.0    - 102.217.173.255
+	{ 0x66d9b000, 0x66d9cfff, REGISTRY_AFRINIC    }, // 102.217.176.0   - 102.217.207.255
+	{ 0x66d9d100, 0x66d9dbff, REGISTRY_AFRINIC    }, // 102.217.209.0   - 102.217.219.255
+	{ 0x66d9e000, 0x66da03ff, REGISTRY_AFRINIC    }, // 102.217.224.0   - 102.218.3.255
 	{ 0x66da0800, 0x66da5fff, REGISTRY_AFRINIC    }, // 102.218.8.0     - 102.218.95.255
 	{ 0x66da6200, 0x66daa7ff, REGISTRY_AFRINIC    }, // 102.218.98.0    - 102.218.167.255
-	{ 0x66daac00, 0x66daf7ff, REGISTRY_AFRINIC    }, // 102.218.172.0   - 102.218.247.255
+	{ 0x66daac00, 0x66dabbff, REGISTRY_AFRINIC    }, // 102.218.172.0   - 102.218.187.255
+	{ 0x66dac000, 0x66daf7ff, REGISTRY_AFRINIC    }, // 102.218.192.0   - 102.218.247.255
 	{ 0x66dafc00, 0x66db03ff, REGISTRY_AFRINIC    }, // 102.218.252.0   - 102.219.3.255
 	{ 0x66db0800, 0x66db23ff, REGISTRY_AFRINIC    }, // 102.219.8.0     - 102.219.35.255
-	{ 0x66db2800, 0x66db7fff, REGISTRY_AFRINIC    }, // 102.219.40.0    - 102.219.127.255
+	{ 0x66db2800, 0x66db43ff, REGISTRY_AFRINIC    }, // 102.219.40.0    - 102.219.67.255
+	{ 0x66db4800, 0x66db7fff, REGISTRY_AFRINIC    }, // 102.219.72.0    - 102.219.127.255
 	{ 0x66db8400, 0x66dbd3ff, REGISTRY_AFRINIC    }, // 102.219.132.0   - 102.219.211.255
 	{ 0x66dbd800, 0x66dbf3ff, REGISTRY_AFRINIC    }, // 102.219.216.0   - 102.219.243.255
 	{ 0x66dbf800, 0x66dbffff, REGISTRY_AFRINIC    }, // 102.219.248.0   - 102.219.255.255
 	{ 0x66dc0800, 0x66dc1fff, REGISTRY_AFRINIC    }, // 102.220.8.0     - 102.220.31.255
-	{ 0x66dc2400, 0x66dc87ff, REGISTRY_AFRINIC    }, // 102.220.36.0    - 102.220.135.255
+	{ 0x66dc2400, 0x66dc2fff, REGISTRY_AFRINIC    }, // 102.220.36.0    - 102.220.47.255
+	{ 0x66dc3400, 0x66dc64ff, REGISTRY_AFRINIC    }, // 102.220.52.0    - 102.220.100.255
+	{ 0x66dc6600, 0x66dc6fff, REGISTRY_AFRINIC    }, // 102.220.102.0   - 102.220.111.255
+	{ 0x66dc7400, 0x66dc87ff, REGISTRY_AFRINIC    }, // 102.220.116.0   - 102.220.135.255
 	{ 0x66dc8c00, 0x66dcb3ff, REGISTRY_AFRINIC    }, // 102.220.140.0   - 102.220.179.255
-	{ 0x66dcb800, 0x66dcefff, REGISTRY_AFRINIC    }, // 102.220.184.0   - 102.220.239.255
+	{ 0x66dcb800, 0x66dcdfff, REGISTRY_AFRINIC    }, // 102.220.184.0   - 102.220.223.255
+	{ 0x66dce400, 0x66dcefff, REGISTRY_AFRINIC    }, // 102.220.228.0   - 102.220.239.255
 	{ 0x66dcf400, 0x66dd31ff, REGISTRY_AFRINIC    }, // 102.220.244.0   - 102.221.49.255
 	{ 0x66dd3400, 0x66dd67ff, REGISTRY_AFRINIC    }, // 102.221.52.0    - 102.221.103.255
 	{ 0x66dd6c00, 0x66dd8fff, REGISTRY_AFRINIC    }, // 102.221.108.0   - 102.221.143.255
@@ -5709,7 +5810,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x66df8c00, 0x66df97ff, REGISTRY_AFRINIC    }, // 102.223.140.0   - 102.223.151.255
 	{ 0x66df9a00, 0x66df9fff, REGISTRY_AFRINIC    }, // 102.223.154.0   - 102.223.159.255
 	{ 0x66dfa400, 0x66dfabff, REGISTRY_AFRINIC    }, // 102.223.164.0   - 102.223.171.255
-	{ 0x66dfad00, 0x66dfcbff, REGISTRY_AFRINIC    }, // 102.223.173.0   - 102.223.203.255
+	{ 0x66dfad00, 0x66dfb3ff, REGISTRY_AFRINIC    }, // 102.223.173.0   - 102.223.179.255
+	{ 0x66dfb600, 0x66dfcbff, REGISTRY_AFRINIC    }, // 102.223.182.0   - 102.223.203.255
 	{ 0x66dfce00, 0x66dff3ff, REGISTRY_AFRINIC    }, // 102.223.206.0   - 102.223.243.255
 	{ 0x66dff800, 0x66dfffff, REGISTRY_AFRINIC    }, // 102.223.248.0   - 102.223.255.255
 	{ 0x66f00000, 0x66ffffff, REGISTRY_AFRINIC    }, // 102.240.0.0     - 102.255.255.255
@@ -5734,7 +5836,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x67071400, 0x67072bff, REGISTRY_APNIC      }, // 103.7.20.0      - 103.7.43.255
 	{ 0x67073000, 0x670735ff, REGISTRY_APNIC      }, // 103.7.48.0      - 103.7.53.255
 	{ 0x67073600, 0x670737ff, REGISTRY_RIPENCC    }, // 103.7.54.0      - 103.7.55.255
-	{ 0x67073800, 0x670786ff, REGISTRY_APNIC      }, // 103.7.56.0      - 103.7.134.255
+	{ 0x67073800, 0x670777ff, REGISTRY_APNIC      }, // 103.7.56.0      - 103.7.119.255
+	{ 0x67077a00, 0x670786ff, REGISTRY_APNIC      }, // 103.7.122.0     - 103.7.134.255
 	{ 0x67078700, 0x670787ff, REGISTRY_LACNIC     }, // 103.7.135.0     - 103.7.135.255
 	{ 0x67078800, 0x670791ff, REGISTRY_APNIC      }, // 103.7.136.0     - 103.7.145.255
 	{ 0x67079300, 0x6707cbff, REGISTRY_APNIC      }, // 103.7.147.0     - 103.7.203.255
@@ -5752,7 +5855,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x670a0b00, 0x670a31ff, REGISTRY_APNIC      }, // 103.10.11.0     - 103.10.49.255
 	{ 0x670a3300, 0x670a52ff, REGISTRY_APNIC      }, // 103.10.51.0     - 103.10.82.255
 	{ 0x670a5400, 0x670a97ff, REGISTRY_APNIC      }, // 103.10.84.0     - 103.10.151.255
-	{ 0x670a9c00, 0x670afdff, REGISTRY_APNIC      }, // 103.10.156.0    - 103.10.253.255
+	{ 0x670a9c00, 0x670ac6ff, REGISTRY_APNIC      }, // 103.10.156.0    - 103.10.198.255
+	{ 0x670ac700, 0x670ac7ff, REGISTRY_RIPENCC    }, // 103.10.199.0    - 103.10.199.255
+	{ 0x670ac800, 0x670afdff, REGISTRY_APNIC      }, // 103.10.200.0    - 103.10.253.255
 	{ 0x670b0000, 0x670b23ff, REGISTRY_APNIC      }, // 103.11.0.0      - 103.11.35.255
 	{ 0x670b2800, 0x670b3fff, REGISTRY_APNIC      }, // 103.11.40.0     - 103.11.63.255
 	{ 0x670b4000, 0x670b43ff, REGISTRY_ARIN       }, // 103.11.64.0     - 103.11.67.255
@@ -5760,7 +5865,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x670b6a00, 0x670c43ff, REGISTRY_APNIC      }, // 103.11.106.0    - 103.12.67.255
 	{ 0x670c4800, 0x670cd3ff, REGISTRY_APNIC      }, // 103.12.72.0     - 103.12.211.255
 	{ 0x670cd400, 0x670cd7ff, REGISTRY_ARIN       }, // 103.12.212.0    - 103.12.215.255
-	{ 0x670cd800, 0x670dbbff, REGISTRY_APNIC      }, // 103.12.216.0    - 103.13.187.255
+	{ 0x670cd800, 0x670db5ff, REGISTRY_APNIC      }, // 103.12.216.0    - 103.13.181.255
+	{ 0x670db700, 0x670dbbff, REGISTRY_APNIC      }, // 103.13.183.0    - 103.13.187.255
 	{ 0x670dbc00, 0x670dbeff, REGISTRY_ARIN       }, // 103.13.188.0    - 103.13.190.255
 	{ 0x670dbf00, 0x670dcfff, REGISTRY_APNIC      }, // 103.13.191.0    - 103.13.207.255
 	{ 0x670dd000, 0x670dd3ff, REGISTRY_RIPENCC    }, // 103.13.208.0    - 103.13.211.255
@@ -5844,9 +5950,12 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x671a7c00, 0x671a7fff, REGISTRY_RIPENCC    }, // 103.26.124.0    - 103.26.127.255
 	{ 0x671a8000, 0x671a8bff, REGISTRY_APNIC      }, // 103.26.128.0    - 103.26.139.255
 	{ 0x671a8c00, 0x671a8fff, REGISTRY_ARIN       }, // 103.26.140.0    - 103.26.143.255
-	{ 0x671a9000, 0x671ac7ff, REGISTRY_APNIC      }, // 103.26.144.0    - 103.26.199.255
+	{ 0x671a9000, 0x671aa7ff, REGISTRY_APNIC      }, // 103.26.144.0    - 103.26.167.255
+	{ 0x671aa900, 0x671ab3ff, REGISTRY_APNIC      }, // 103.26.169.0    - 103.26.179.255
+	{ 0x671ab800, 0x671ac7ff, REGISTRY_APNIC      }, // 103.26.184.0    - 103.26.199.255
 	{ 0x671ac800, 0x671ac8ff, REGISTRY_RIPENCC    }, // 103.26.200.0    - 103.26.200.255
-	{ 0x671ac900, 0x671b78ff, REGISTRY_APNIC      }, // 103.26.201.0    - 103.27.120.255
+	{ 0x671ac900, 0x671b27ff, REGISTRY_APNIC      }, // 103.26.201.0    - 103.27.39.255
+	{ 0x671b2c00, 0x671b78ff, REGISTRY_APNIC      }, // 103.27.44.0     - 103.27.120.255
 	{ 0x671b7a00, 0x671b8fff, REGISTRY_APNIC      }, // 103.27.122.0    - 103.27.143.255
 	{ 0x671b9000, 0x671b93ff, REGISTRY_RIPENCC    }, // 103.27.144.0    - 103.27.147.255
 	{ 0x671b9400, 0x671b9bff, REGISTRY_APNIC      }, // 103.27.148.0    - 103.27.155.255
@@ -5861,7 +5970,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x671c4800, 0x671c68ff, REGISTRY_APNIC      }, // 103.28.72.0     - 103.28.104.255
 	{ 0x671c6a00, 0x671d29ff, REGISTRY_APNIC      }, // 103.28.106.0    - 103.29.41.255
 	{ 0x671d2b00, 0x671d72ff, REGISTRY_APNIC      }, // 103.29.43.0     - 103.29.114.255
-	{ 0x671d7400, 0x671df7ff, REGISTRY_APNIC      }, // 103.29.116.0    - 103.29.247.255
+	{ 0x671d7400, 0x671de7ff, REGISTRY_APNIC      }, // 103.29.116.0    - 103.29.231.255
+	{ 0x671dec00, 0x671df7ff, REGISTRY_APNIC      }, // 103.29.236.0    - 103.29.247.255
 	{ 0x671df900, 0x671dfbff, REGISTRY_APNIC      }, // 103.29.249.0    - 103.29.251.255
 	{ 0x671e0000, 0x671e0bff, REGISTRY_APNIC      }, // 103.30.0.0      - 103.30.11.255
 	{ 0x671e0c00, 0x671e0fff, REGISTRY_RIPENCC    }, // 103.30.12.0     - 103.30.15.255
@@ -5876,7 +5986,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x671f4c00, 0x671f4fff, REGISTRY_RIPENCC    }, // 103.31.76.0     - 103.31.79.255
 	{ 0x671f5000, 0x672337ff, REGISTRY_APNIC      }, // 103.31.80.0     - 103.35.55.255
 	{ 0x67233800, 0x67233bff, REGISTRY_RIPENCC    }, // 103.35.56.0     - 103.35.59.255
-	{ 0x67233c00, 0x67237fff, REGISTRY_APNIC      }, // 103.35.60.0     - 103.35.127.255
+	{ 0x67233c00, 0x672357ff, REGISTRY_APNIC      }, // 103.35.60.0     - 103.35.87.255
+	{ 0x67235a00, 0x67237fff, REGISTRY_APNIC      }, // 103.35.90.0     - 103.35.127.255
 	{ 0x67238200, 0x67239fff, REGISTRY_APNIC      }, // 103.35.130.0    - 103.35.159.255
 	{ 0x6723a000, 0x6723a3ff, REGISTRY_RIPENCC    }, // 103.35.160.0    - 103.35.163.255
 	{ 0x6723a400, 0x6723b1ff, REGISTRY_APNIC      }, // 103.35.164.0    - 103.35.177.255
@@ -5905,10 +6016,13 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x67273700, 0x6727f8ff, REGISTRY_APNIC      }, // 103.39.55.0     - 103.39.248.255
 	{ 0x6727fa00, 0x6728a3ff, REGISTRY_APNIC      }, // 103.39.250.0    - 103.40.163.255
 	{ 0x6728a600, 0x6728e0ff, REGISTRY_APNIC      }, // 103.40.166.0    - 103.40.224.255
-	{ 0x6728e200, 0x67292bff, REGISTRY_APNIC      }, // 103.40.226.0    - 103.41.43.255
+	{ 0x6728e200, 0x672903ff, REGISTRY_APNIC      }, // 103.40.226.0    - 103.41.3.255
+	{ 0x67290400, 0x672907ff, REGISTRY_ARIN       }, // 103.41.4.0      - 103.41.7.255
+	{ 0x67290800, 0x67292bff, REGISTRY_APNIC      }, // 103.41.8.0      - 103.41.43.255
 	{ 0x67292c00, 0x67292fff, REGISTRY_RIPENCC    }, // 103.41.44.0     - 103.41.47.255
 	{ 0x67293000, 0x672a0dff, REGISTRY_APNIC      }, // 103.41.48.0     - 103.42.13.255
-	{ 0x672a1000, 0x672abeff, REGISTRY_APNIC      }, // 103.42.16.0     - 103.42.190.255
+	{ 0x672a1000, 0x672a71ff, REGISTRY_APNIC      }, // 103.42.16.0     - 103.42.113.255
+	{ 0x672a7300, 0x672abeff, REGISTRY_APNIC      }, // 103.42.115.0    - 103.42.190.255
 	{ 0x672ac000, 0x672b0bff, REGISTRY_APNIC      }, // 103.42.192.0    - 103.43.11.255
 	{ 0x672b1000, 0x672b27ff, REGISTRY_APNIC      }, // 103.43.16.0     - 103.43.39.255
 	{ 0x672b2800, 0x672b2bff, REGISTRY_RIPENCC    }, // 103.43.40.0     - 103.43.43.255
@@ -6086,7 +6200,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x67456e00, 0x6745dfff, REGISTRY_APNIC      }, // 103.69.110.0    - 103.69.223.255
 	{ 0x6745e000, 0x6745e3ff, REGISTRY_RIPENCC    }, // 103.69.224.0    - 103.69.227.255
 	{ 0x6745e800, 0x6745fcff, REGISTRY_APNIC      }, // 103.69.232.0    - 103.69.252.255
-	{ 0x6745fe00, 0x674613ff, REGISTRY_APNIC      }, // 103.69.254.0    - 103.70.19.255
+	{ 0x6745ff00, 0x674613ff, REGISTRY_APNIC      }, // 103.69.255.0    - 103.70.19.255
 	{ 0x67461400, 0x674617ff, REGISTRY_ARIN       }, // 103.70.20.0     - 103.70.23.255
 	{ 0x67461800, 0x674625ff, REGISTRY_APNIC      }, // 103.70.24.0     - 103.70.37.255
 	{ 0x67462600, 0x674626ff, REGISTRY_RIPENCC    }, // 103.70.38.0     - 103.70.38.255
@@ -6100,19 +6214,19 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x67473e00, 0x67473fff, REGISTRY_LACNIC     }, // 103.71.62.0     - 103.71.63.255
 	{ 0x67474000, 0x674765ff, REGISTRY_APNIC      }, // 103.71.64.0     - 103.71.101.255
 	{ 0x67476800, 0x674787ff, REGISTRY_APNIC      }, // 103.71.104.0    - 103.71.135.255
-	{ 0x67478c00, 0x6747cfff, REGISTRY_APNIC      }, // 103.71.140.0    - 103.71.207.255
-	{ 0x6747dc00, 0x6747f3ff, REGISTRY_APNIC      }, // 103.71.220.0    - 103.71.243.255
+	{ 0x67478c00, 0x6747f3ff, REGISTRY_APNIC      }, // 103.71.140.0    - 103.71.243.255
 	{ 0x6747f800, 0x67484bff, REGISTRY_APNIC      }, // 103.71.248.0    - 103.72.75.255
 	{ 0x67484c00, 0x67484fff, REGISTRY_ARIN       }, // 103.72.76.0     - 103.72.79.255
 	{ 0x67485000, 0x6748b7ff, REGISTRY_APNIC      }, // 103.72.80.0     - 103.72.183.255
 	{ 0x6748b800, 0x6748bbff, REGISTRY_RIPENCC    }, // 103.72.184.0    - 103.72.187.255
-	{ 0x6748bc00, 0x67491fff, REGISTRY_APNIC      }, // 103.72.188.0    - 103.73.31.255
+	{ 0x6748bc00, 0x6748c8ff, REGISTRY_APNIC      }, // 103.72.188.0    - 103.72.200.255
+	{ 0x6748ca00, 0x67491fff, REGISTRY_APNIC      }, // 103.72.202.0    - 103.73.31.255
 	{ 0x67492000, 0x674920ff, REGISTRY_RIPENCC    }, // 103.73.32.0     - 103.73.32.255
 	{ 0x67492100, 0x674921ff, REGISTRY_APNIC      }, // 103.73.33.0     - 103.73.33.255
 	{ 0x67492200, 0x674923ff, REGISTRY_RIPENCC    }, // 103.73.34.0     - 103.73.35.255
 	{ 0x67492400, 0x674997ff, REGISTRY_APNIC      }, // 103.73.36.0     - 103.73.151.255
 	{ 0x67499800, 0x67499bff, REGISTRY_RIPENCC    }, // 103.73.152.0    - 103.73.155.255
-	{ 0x67499c00, 0x6749abff, REGISTRY_APNIC      }, // 103.73.156.0    - 103.73.171.255
+	{ 0x67499e00, 0x6749abff, REGISTRY_APNIC      }, // 103.73.158.0    - 103.73.171.255
 	{ 0x6749ac00, 0x6749afff, REGISTRY_RIPENCC    }, // 103.73.172.0    - 103.73.175.255
 	{ 0x6749b000, 0x6749c1ff, REGISTRY_APNIC      }, // 103.73.176.0    - 103.73.193.255
 	{ 0x6749c400, 0x6749d9ff, REGISTRY_APNIC      }, // 103.73.196.0    - 103.73.217.255
@@ -6146,8 +6260,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x674cbc00, 0x674cf4ff, REGISTRY_APNIC      }, // 103.76.188.0    - 103.76.244.255
 	{ 0x674cf600, 0x674cfeff, REGISTRY_APNIC      }, // 103.76.246.0    - 103.76.254.255
 	{ 0x674cff00, 0x674cffff, REGISTRY_RIPENCC    }, // 103.76.255.0    - 103.76.255.255
-	{ 0x674d0000, 0x674d07ff, REGISTRY_APNIC      }, // 103.77.0.0      - 103.77.7.255
-	{ 0x674d0c00, 0x674d0eff, REGISTRY_APNIC      }, // 103.77.12.0     - 103.77.14.255
+	{ 0x674d0000, 0x674d0eff, REGISTRY_APNIC      }, // 103.77.0.0      - 103.77.14.255
 	{ 0x674d1000, 0x674d1fff, REGISTRY_APNIC      }, // 103.77.16.0     - 103.77.31.255
 	{ 0x674d2000, 0x674d23ff, REGISTRY_RIPENCC    }, // 103.77.32.0     - 103.77.35.255
 	{ 0x674d2400, 0x674d6fff, REGISTRY_APNIC      }, // 103.77.36.0     - 103.77.111.255
@@ -6183,7 +6296,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x6752a000, 0x6752a3ff, REGISTRY_RIPENCC    }, // 103.82.160.0    - 103.82.163.255
 	{ 0x6752a400, 0x6752ddff, REGISTRY_APNIC      }, // 103.82.164.0    - 103.82.221.255
 	{ 0x6752de00, 0x6752dfff, REGISTRY_RIPENCC    }, // 103.82.222.0    - 103.82.223.255
-	{ 0x6752e000, 0x6752f6ff, REGISTRY_APNIC      }, // 103.82.224.0    - 103.82.246.255
+	{ 0x6752e000, 0x6752e9ff, REGISTRY_APNIC      }, // 103.82.224.0    - 103.82.233.255
+	{ 0x6752ec00, 0x6752f6ff, REGISTRY_APNIC      }, // 103.82.236.0    - 103.82.246.255
 	{ 0x6752f800, 0x675311ff, REGISTRY_APNIC      }, // 103.82.248.0    - 103.83.17.255
 	{ 0x67531400, 0x675355ff, REGISTRY_APNIC      }, // 103.83.20.0     - 103.83.85.255
 	{ 0x67535600, 0x675357ff, REGISTRY_RIPENCC    }, // 103.83.86.0     - 103.83.87.255
@@ -6233,8 +6347,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x675aae00, 0x675b35ff, REGISTRY_APNIC      }, // 103.90.174.0    - 103.91.53.255
 	{ 0x675b3700, 0x675b37ff, REGISTRY_APNIC      }, // 103.91.55.0     - 103.91.55.255
 	{ 0x675b3800, 0x675b3bff, REGISTRY_RIPENCC    }, // 103.91.56.0     - 103.91.59.255
-	{ 0x675b3c00, 0x675b69ff, REGISTRY_APNIC      }, // 103.91.60.0     - 103.91.105.255
-	{ 0x675b6c00, 0x675b7cff, REGISTRY_APNIC      }, // 103.91.108.0    - 103.91.124.255
+	{ 0x675b3c00, 0x675b7cff, REGISTRY_APNIC      }, // 103.91.60.0     - 103.91.124.255
 	{ 0x675b7e00, 0x675b91ff, REGISTRY_APNIC      }, // 103.91.126.0    - 103.91.145.255
 	{ 0x675b9200, 0x675b93ff, REGISTRY_RIPENCC    }, // 103.91.146.0    - 103.91.147.255
 	{ 0x675b9400, 0x675bc2ff, REGISTRY_APNIC      }, // 103.91.148.0    - 103.91.194.255
@@ -6243,8 +6356,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x675c7600, 0x675c77ff, REGISTRY_RIPENCC    }, // 103.92.118.0    - 103.92.119.255
 	{ 0x675c7800, 0x675c7fff, REGISTRY_APNIC      }, // 103.92.120.0    - 103.92.127.255
 	{ 0x675c8100, 0x675c81ff, REGISTRY_APNIC      }, // 103.92.129.0    - 103.92.129.255
-	{ 0x675c8300, 0x675cd1ff, REGISTRY_APNIC      }, // 103.92.131.0    - 103.92.209.255
-	{ 0x675cd400, 0x675d1aff, REGISTRY_APNIC      }, // 103.92.212.0    - 103.93.26.255
+	{ 0x675c8300, 0x675d1aff, REGISTRY_APNIC      }, // 103.92.131.0    - 103.93.26.255
 	{ 0x675d1c00, 0x675d27ff, REGISTRY_APNIC      }, // 103.93.28.0     - 103.93.39.255
 	{ 0x675d2800, 0x675d2bff, REGISTRY_RIPENCC    }, // 103.93.40.0     - 103.93.43.255
 	{ 0x675d2c00, 0x675d79ff, REGISTRY_APNIC      }, // 103.93.44.0     - 103.93.121.255
@@ -6262,8 +6374,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x675f7c00, 0x675f7fff, REGISTRY_RIPENCC    }, // 103.95.124.0    - 103.95.127.255
 	{ 0x675f8000, 0x675fccff, REGISTRY_APNIC      }, // 103.95.128.0    - 103.95.204.255
 	{ 0x675fce00, 0x67604bff, REGISTRY_APNIC      }, // 103.95.206.0    - 103.96.75.255
-	{ 0x67605000, 0x6760e1ff, REGISTRY_APNIC      }, // 103.96.80.0     - 103.96.225.255
-	{ 0x6760e400, 0x67614fff, REGISTRY_APNIC      }, // 103.96.228.0    - 103.97.79.255
+	{ 0x67605000, 0x67614fff, REGISTRY_APNIC      }, // 103.96.80.0     - 103.97.79.255
 	{ 0x67615400, 0x676157ff, REGISTRY_APNIC      }, // 103.97.84.0     - 103.97.87.255
 	{ 0x67615800, 0x67615bff, REGISTRY_RIPENCC    }, // 103.97.88.0     - 103.97.91.255
 	{ 0x67615c00, 0x67619bff, REGISTRY_APNIC      }, // 103.97.92.0     - 103.97.155.255
@@ -6271,7 +6382,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x6761af00, 0x6761cdff, REGISTRY_APNIC      }, // 103.97.175.0    - 103.97.205.255
 	{ 0x6761ce00, 0x6761cfff, REGISTRY_RIPENCC    }, // 103.97.206.0    - 103.97.207.255
 	{ 0x6761d000, 0x676217ff, REGISTRY_APNIC      }, // 103.97.208.0    - 103.98.23.255
-	{ 0x67621c00, 0x676253ff, REGISTRY_APNIC      }, // 103.98.28.0     - 103.98.83.255
+	{ 0x67621e00, 0x676253ff, REGISTRY_APNIC      }, // 103.98.30.0     - 103.98.83.255
 	{ 0x67625500, 0x676270ff, REGISTRY_APNIC      }, // 103.98.85.0     - 103.98.112.255
 	{ 0x67627200, 0x6762d3ff, REGISTRY_APNIC      }, // 103.98.114.0    - 103.98.211.255
 	{ 0x6762d400, 0x6762d7ff, REGISTRY_ARIN       }, // 103.98.212.0    - 103.98.215.255
@@ -6434,7 +6545,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x67744400, 0x67746eff, REGISTRY_APNIC      }, // 103.116.68.0    - 103.116.110.255
 	{ 0x67747000, 0x6774c3ff, REGISTRY_APNIC      }, // 103.116.112.0   - 103.116.195.255
 	{ 0x6774c400, 0x6774c7ff, REGISTRY_RIPENCC    }, // 103.116.196.0   - 103.116.199.255
-	{ 0x6774c800, 0x6774d3ff, REGISTRY_APNIC      }, // 103.116.200.0   - 103.116.211.255
+	{ 0x6774c800, 0x6774cdff, REGISTRY_APNIC      }, // 103.116.200.0   - 103.116.205.255
+	{ 0x6774d000, 0x6774d3ff, REGISTRY_APNIC      }, // 103.116.208.0   - 103.116.211.255
 	{ 0x6774d800, 0x67751bff, REGISTRY_APNIC      }, // 103.116.216.0   - 103.117.27.255
 	{ 0x67751d00, 0x677553ff, REGISTRY_APNIC      }, // 103.117.29.0    - 103.117.83.255
 	{ 0x67755800, 0x67757bff, REGISTRY_APNIC      }, // 103.117.88.0    - 103.117.123.255
@@ -6549,7 +6661,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x6789d800, 0x6789f7ff, REGISTRY_APNIC      }, // 103.137.216.0   - 103.137.247.255
 	{ 0x6789f800, 0x6789fbff, REGISTRY_RIPENCC    }, // 103.137.248.0   - 103.137.251.255
 	{ 0x6789fc00, 0x678a05ff, REGISTRY_APNIC      }, // 103.137.252.0   - 103.138.5.255
-	{ 0x678a0800, 0x678a4dff, REGISTRY_APNIC      }, // 103.138.8.0     - 103.138.77.255
+	{ 0x678a0800, 0x678a21ff, REGISTRY_APNIC      }, // 103.138.8.0     - 103.138.33.255
+	{ 0x678a2400, 0x678a4dff, REGISTRY_APNIC      }, // 103.138.36.0    - 103.138.77.255
 	{ 0x678a4e00, 0x678a4fff, REGISTRY_RIPENCC    }, // 103.138.78.0    - 103.138.79.255
 	{ 0x678a5000, 0x678a8bff, REGISTRY_APNIC      }, // 103.138.80.0    - 103.138.139.255
 	{ 0x678a8e00, 0x678abbff, REGISTRY_APNIC      }, // 103.138.142.0   - 103.138.187.255
@@ -6568,7 +6681,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x678c7e00, 0x678c7fff, REGISTRY_APNIC      }, // 103.140.126.0   - 103.140.127.255
 	{ 0x678c8000, 0x678c81ff, REGISTRY_RIPENCC    }, // 103.140.128.0   - 103.140.129.255
 	{ 0x678c8200, 0x678cd5ff, REGISTRY_APNIC      }, // 103.140.130.0   - 103.140.213.255
-	{ 0x678cd700, 0x678ce1ff, REGISTRY_APNIC      }, // 103.140.215.0   - 103.140.225.255
+	{ 0x678cd700, 0x678cdbff, REGISTRY_APNIC      }, // 103.140.215.0   - 103.140.219.255
+	{ 0x678cde00, 0x678ce1ff, REGISTRY_APNIC      }, // 103.140.222.0   - 103.140.225.255
 	{ 0x678ce400, 0x678cf1ff, REGISTRY_APNIC      }, // 103.140.228.0   - 103.140.241.255
 	{ 0x678cf400, 0x678cfbff, REGISTRY_APNIC      }, // 103.140.244.0   - 103.140.251.255
 	{ 0x678cfe00, 0x678d0bff, REGISTRY_APNIC      }, // 103.140.254.0   - 103.141.11.255
@@ -6720,10 +6834,12 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x6798ae00, 0x6798afff, REGISTRY_RIPENCC    }, // 103.152.174.0   - 103.152.175.255
 	{ 0x6798b000, 0x679942ff, REGISTRY_APNIC      }, // 103.152.176.0   - 103.153.66.255
 	{ 0x67994400, 0x67995dff, REGISTRY_APNIC      }, // 103.153.68.0    - 103.153.93.255
-	{ 0x67996000, 0x6799e7ff, REGISTRY_APNIC      }, // 103.153.96.0    - 103.153.231.255
+	{ 0x67996000, 0x6799a1ff, REGISTRY_APNIC      }, // 103.153.96.0    - 103.153.161.255
+	{ 0x6799a400, 0x6799e7ff, REGISTRY_APNIC      }, // 103.153.164.0   - 103.153.231.255
 	{ 0x6799ea00, 0x679a21ff, REGISTRY_APNIC      }, // 103.153.234.0   - 103.154.33.255
 	{ 0x679a2300, 0x679a31ff, REGISTRY_APNIC      }, // 103.154.35.0    - 103.154.49.255
-	{ 0x679a3300, 0x679ac7ff, REGISTRY_APNIC      }, // 103.154.51.0    - 103.154.199.255
+	{ 0x679a3300, 0x679a67ff, REGISTRY_APNIC      }, // 103.154.51.0    - 103.154.103.255
+	{ 0x679a6900, 0x679ac7ff, REGISTRY_APNIC      }, // 103.154.105.0   - 103.154.199.255
 	{ 0x679aca00, 0x679b71ff, REGISTRY_APNIC      }, // 103.154.202.0   - 103.155.113.255
 	{ 0x679b7400, 0x679b77ff, REGISTRY_APNIC      }, // 103.155.116.0   - 103.155.119.255
 	{ 0x679b7a00, 0x679b7bff, REGISTRY_APNIC      }, // 103.155.122.0   - 103.155.123.255
@@ -6741,11 +6857,14 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x679dad00, 0x679dc3ff, REGISTRY_APNIC      }, // 103.157.173.0   - 103.157.195.255
 	{ 0x679dc600, 0x679debff, REGISTRY_APNIC      }, // 103.157.198.0   - 103.157.235.255
 	{ 0x679ded00, 0x679df9ff, REGISTRY_APNIC      }, // 103.157.237.0   - 103.157.249.255
-	{ 0x679dfc00, 0x679e39ff, REGISTRY_APNIC      }, // 103.157.252.0   - 103.158.57.255
+	{ 0x679dfc00, 0x679e1cff, REGISTRY_APNIC      }, // 103.157.252.0   - 103.158.28.255
+	{ 0x679e1e00, 0x679e39ff, REGISTRY_APNIC      }, // 103.158.30.0    - 103.158.57.255
 	{ 0x679e3c00, 0x679e4fff, REGISTRY_APNIC      }, // 103.158.60.0    - 103.158.79.255
 	{ 0x679e5200, 0x679e6cff, REGISTRY_APNIC      }, // 103.158.82.0    - 103.158.108.255
 	{ 0x679e6e00, 0x679e6fff, REGISTRY_APNIC      }, // 103.158.110.0   - 103.158.111.255
-	{ 0x679e7400, 0x679f5aff, REGISTRY_APNIC      }, // 103.158.116.0   - 103.159.90.255
+	{ 0x679e7400, 0x679eddff, REGISTRY_APNIC      }, // 103.158.116.0   - 103.158.221.255
+	{ 0x679ede00, 0x679edfff, REGISTRY_RIPENCC    }, // 103.158.222.0   - 103.158.223.255
+	{ 0x679ee000, 0x679f5aff, REGISTRY_APNIC      }, // 103.158.224.0   - 103.159.90.255
 	{ 0x679f5c00, 0x67a009ff, REGISTRY_APNIC      }, // 103.159.92.0    - 103.160.9.255
 	{ 0x67a00c00, 0x67a033ff, REGISTRY_APNIC      }, // 103.160.12.0    - 103.160.51.255
 	{ 0x67a03600, 0x67a039ff, REGISTRY_APNIC      }, // 103.160.54.0    - 103.160.57.255
@@ -6757,7 +6876,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x67a10100, 0x67a113ff, REGISTRY_APNIC      }, // 103.161.1.0     - 103.161.19.255
 	{ 0x67a11600, 0x67a155ff, REGISTRY_APNIC      }, // 103.161.22.0    - 103.161.85.255
 	{ 0x67a15800, 0x67a1c7ff, REGISTRY_APNIC      }, // 103.161.88.0    - 103.161.199.255
-	{ 0x67a1ca00, 0x67a255ff, REGISTRY_APNIC      }, // 103.161.202.0   - 103.162.85.255
+	{ 0x67a1ca00, 0x67a206ff, REGISTRY_APNIC      }, // 103.161.202.0   - 103.162.6.255
+	{ 0x67a20800, 0x67a255ff, REGISTRY_APNIC      }, // 103.162.8.0     - 103.162.85.255
 	{ 0x67a25800, 0x67a285ff, REGISTRY_APNIC      }, // 103.162.88.0    - 103.162.133.255
 	{ 0x67a28800, 0x67a28bff, REGISTRY_APNIC      }, // 103.162.136.0   - 103.162.139.255
 	{ 0x67a28d00, 0x67a2a7ff, REGISTRY_APNIC      }, // 103.162.141.0   - 103.162.167.255
@@ -6765,8 +6885,11 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x67a2c200, 0x67a331ff, REGISTRY_APNIC      }, // 103.162.194.0   - 103.163.49.255
 	{ 0x67a33400, 0x67a335ff, REGISTRY_RIPENCC    }, // 103.163.52.0    - 103.163.53.255
 	{ 0x67a33600, 0x67a3a1ff, REGISTRY_APNIC      }, // 103.163.54.0    - 103.163.161.255
-	{ 0x67a3a400, 0x67a59fff, REGISTRY_APNIC      }, // 103.163.164.0   - 103.165.159.255
-	{ 0x67a5a100, 0x67a5b0ff, REGISTRY_APNIC      }, // 103.165.161.0   - 103.165.176.255
+	{ 0x67a3a400, 0x67a45fff, REGISTRY_APNIC      }, // 103.163.164.0   - 103.164.95.255
+	{ 0x67a46000, 0x67a460ff, REGISTRY_RIPENCC    }, // 103.164.96.0    - 103.164.96.255
+	{ 0x67a46100, 0x67a59fff, REGISTRY_APNIC      }, // 103.164.97.0    - 103.165.159.255
+	{ 0x67a5a100, 0x67a5a3ff, REGISTRY_APNIC      }, // 103.165.161.0   - 103.165.163.255
+	{ 0x67a5a500, 0x67a5b0ff, REGISTRY_APNIC      }, // 103.165.165.0   - 103.165.176.255
 	{ 0x67a5b200, 0x67a5b5ff, REGISTRY_APNIC      }, // 103.165.178.0   - 103.165.181.255
 	{ 0x67a5b800, 0x67a601ff, REGISTRY_APNIC      }, // 103.165.184.0   - 103.166.1.255
 	{ 0x67a60300, 0x67a61bff, REGISTRY_APNIC      }, // 103.166.3.0     - 103.166.27.255
@@ -6787,7 +6910,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x67a7fe00, 0x67a855ff, REGISTRY_APNIC      }, // 103.167.254.0   - 103.168.85.255
 	{ 0x67a85800, 0x67a889ff, REGISTRY_APNIC      }, // 103.168.88.0    - 103.168.137.255
 	{ 0x67a88c00, 0x67a88dff, REGISTRY_APNIC      }, // 103.168.140.0   - 103.168.141.255
-	{ 0x67a89000, 0x67a8a1ff, REGISTRY_APNIC      }, // 103.168.144.0   - 103.168.161.255
+	{ 0x67a89000, 0x67a899ff, REGISTRY_APNIC      }, // 103.168.144.0   - 103.168.153.255
+	{ 0x67a89a00, 0x67a89bff, REGISTRY_RIPENCC    }, // 103.168.154.0   - 103.168.155.255
+	{ 0x67a89c00, 0x67a8a1ff, REGISTRY_APNIC      }, // 103.168.156.0   - 103.168.161.255
 	{ 0x67a8a300, 0x67a8f6ff, REGISTRY_APNIC      }, // 103.168.163.0   - 103.168.246.255
 	{ 0x67a8f800, 0x67a90bff, REGISTRY_APNIC      }, // 103.168.248.0   - 103.169.11.255
 	{ 0x67a90e00, 0x67a945ff, REGISTRY_APNIC      }, // 103.169.14.0    - 103.169.69.255
@@ -6796,7 +6921,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x67a9ca00, 0x67a9d3ff, REGISTRY_APNIC      }, // 103.169.202.0   - 103.169.211.255
 	{ 0x67a9d600, 0x67a9d9ff, REGISTRY_APNIC      }, // 103.169.214.0   - 103.169.217.255
 	{ 0x67a9dc00, 0x67aa0dff, REGISTRY_APNIC      }, // 103.169.220.0   - 103.170.13.255
-	{ 0x67aa1000, 0x67aad9ff, REGISTRY_APNIC      }, // 103.170.16.0    - 103.170.217.255
+	{ 0x67aa1000, 0x67aa49ff, REGISTRY_APNIC      }, // 103.170.16.0    - 103.170.73.255
+	{ 0x67aa4c00, 0x67aad1ff, REGISTRY_APNIC      }, // 103.170.76.0    - 103.170.209.255
+	{ 0x67aad400, 0x67aad9ff, REGISTRY_APNIC      }, // 103.170.212.0   - 103.170.217.255
 	{ 0x67aadc00, 0x67aaefff, REGISTRY_APNIC      }, // 103.170.220.0   - 103.170.239.255
 	{ 0x67aaf200, 0x67ab0eff, REGISTRY_APNIC      }, // 103.170.242.0   - 103.171.14.255
 	{ 0x67ab1000, 0x67ab19ff, REGISTRY_APNIC      }, // 103.171.16.0    - 103.171.25.255
@@ -6818,7 +6945,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x67ad1e00, 0x67ad8fff, REGISTRY_APNIC      }, // 103.173.30.0    - 103.173.143.255
 	{ 0x67ad9100, 0x67ad9fff, REGISTRY_APNIC      }, // 103.173.145.0   - 103.173.159.255
 	{ 0x67ada200, 0x67adf5ff, REGISTRY_APNIC      }, // 103.173.162.0   - 103.173.245.255
-	{ 0x67adf900, 0x67ae2dff, REGISTRY_APNIC      }, // 103.173.249.0   - 103.174.45.255
+	{ 0x67adf900, 0x67ae01ff, REGISTRY_APNIC      }, // 103.173.249.0   - 103.174.1.255
+	{ 0x67ae0300, 0x67ae2dff, REGISTRY_APNIC      }, // 103.174.3.0     - 103.174.45.255
 	{ 0x67ae3000, 0x67ae85ff, REGISTRY_APNIC      }, // 103.174.48.0    - 103.174.133.255
 	{ 0x67ae8800, 0x67ae99ff, REGISTRY_APNIC      }, // 103.174.136.0   - 103.174.153.255
 	{ 0x67ae9e00, 0x67aeb5ff, REGISTRY_APNIC      }, // 103.174.158.0   - 103.174.181.255
@@ -6831,7 +6959,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x67af9a00, 0x67afa3ff, REGISTRY_APNIC      }, // 103.175.154.0   - 103.175.163.255
 	{ 0x67afa600, 0x67afe9ff, REGISTRY_APNIC      }, // 103.175.166.0   - 103.175.233.255
 	{ 0x67afec00, 0x67b063ff, REGISTRY_APNIC      }, // 103.175.236.0   - 103.176.99.255
-	{ 0x67b06800, 0x67b0dfff, REGISTRY_APNIC      }, // 103.176.104.0   - 103.176.223.255
+	{ 0x67b06800, 0x67b097ff, REGISTRY_APNIC      }, // 103.176.104.0   - 103.176.151.255
+	{ 0x67b09800, 0x67b099ff, REGISTRY_RIPENCC    }, // 103.176.152.0   - 103.176.153.255
+	{ 0x67b09a00, 0x67b0dfff, REGISTRY_APNIC      }, // 103.176.154.0   - 103.176.223.255
 	{ 0x67b0e200, 0x67b111ff, REGISTRY_APNIC      }, // 103.176.226.0   - 103.177.17.255
 	{ 0x67b11300, 0x67b131ff, REGISTRY_APNIC      }, // 103.177.19.0    - 103.177.49.255
 	{ 0x67b13400, 0x67b14aff, REGISTRY_APNIC      }, // 103.177.52.0    - 103.177.74.255
@@ -6976,7 +7106,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x67bd9800, 0x67bdadff, REGISTRY_APNIC      }, // 103.189.152.0   - 103.189.173.255
 	{ 0x67bdb000, 0x67bdc3ff, REGISTRY_APNIC      }, // 103.189.176.0   - 103.189.195.255
 	{ 0x67bdc500, 0x67bde5ff, REGISTRY_APNIC      }, // 103.189.197.0   - 103.189.229.255
-	{ 0x67bde700, 0x67be37ff, REGISTRY_APNIC      }, // 103.189.231.0   - 103.190.55.255
+	{ 0x67bde700, 0x67be2bff, REGISTRY_APNIC      }, // 103.189.231.0   - 103.190.43.255
+	{ 0x67be2e00, 0x67be37ff, REGISTRY_APNIC      }, // 103.190.46.0    - 103.190.55.255
 	{ 0x67be3a00, 0x67be8bff, REGISTRY_APNIC      }, // 103.190.58.0    - 103.190.139.255
 	{ 0x67be9000, 0x67be91ff, REGISTRY_APNIC      }, // 103.190.144.0   - 103.190.145.255
 	{ 0x67bea600, 0x67bea6ff, REGISTRY_APNIC      }, // 103.190.166.0   - 103.190.166.255
@@ -7011,7 +7142,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x67c0a000, 0x67c0a3ff, REGISTRY_RIPENCC    }, // 103.192.160.0   - 103.192.163.255
 	{ 0x67c0a400, 0x67c0b3ff, REGISTRY_APNIC      }, // 103.192.164.0   - 103.192.179.255
 	{ 0x67c0b800, 0x67c0c7ff, REGISTRY_APNIC      }, // 103.192.184.0   - 103.192.199.255
-	{ 0x67c0cc00, 0x67c0e7ff, REGISTRY_APNIC      }, // 103.192.204.0   - 103.192.231.255
+	{ 0x67c0cc00, 0x67c0e3ff, REGISTRY_APNIC      }, // 103.192.204.0   - 103.192.227.255
+	{ 0x67c0e400, 0x67c0e7ff, REGISTRY_RIPENCC    }, // 103.192.228.0   - 103.192.231.255
 	{ 0x67c0ec00, 0x67c103ff, REGISTRY_APNIC      }, // 103.192.236.0   - 103.193.3.255
 	{ 0x67c10800, 0x67c183ff, REGISTRY_APNIC      }, // 103.193.8.0     - 103.193.131.255
 	{ 0x67c18400, 0x67c187ff, REGISTRY_RIPENCC    }, // 103.193.132.0   - 103.193.135.255
@@ -7082,7 +7214,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x67cb9800, 0x67cbb3ff, REGISTRY_APNIC      }, // 103.203.152.0   - 103.203.179.255
 	{ 0x67cbb400, 0x67cbb7ff, REGISTRY_RIPENCC    }, // 103.203.180.0   - 103.203.183.255
 	{ 0x67cbb800, 0x67cc0bff, REGISTRY_APNIC      }, // 103.203.184.0   - 103.204.11.255
-	{ 0x67cc0d00, 0x67cc3bff, REGISTRY_APNIC      }, // 103.204.13.0    - 103.204.59.255
+	{ 0x67cc0d00, 0x67cc1dff, REGISTRY_APNIC      }, // 103.204.13.0    - 103.204.29.255
+	{ 0x67cc2000, 0x67cc3bff, REGISTRY_APNIC      }, // 103.204.32.0    - 103.204.59.255
 	{ 0x67cc4000, 0x67cc77ff, REGISTRY_APNIC      }, // 103.204.64.0    - 103.204.119.255
 	{ 0x67cc7800, 0x67cc7fff, REGISTRY_RIPENCC    }, // 103.204.120.0   - 103.204.127.255
 	{ 0x67cc8000, 0x67cc83ff, REGISTRY_ARIN       }, // 103.204.128.0   - 103.204.131.255
@@ -7099,7 +7232,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x67cd1c00, 0x67cd1fff, REGISTRY_APNIC      }, // 103.205.28.0    - 103.205.31.255
 	{ 0x67cd2400, 0x67cd53ff, REGISTRY_APNIC      }, // 103.205.36.0    - 103.205.83.255
 	{ 0x67cd5400, 0x67cd57ff, REGISTRY_RIPENCC    }, // 103.205.84.0    - 103.205.87.255
-	{ 0x67cd5c00, 0x67cde7ff, REGISTRY_APNIC      }, // 103.205.92.0    - 103.205.231.255
+	{ 0x67cd5c00, 0x67cda1ff, REGISTRY_APNIC      }, // 103.205.92.0    - 103.205.161.255
+	{ 0x67cda300, 0x67cde7ff, REGISTRY_APNIC      }, // 103.205.163.0   - 103.205.231.255
 	{ 0x67cde800, 0x67cdebff, REGISTRY_LACNIC     }, // 103.205.232.0   - 103.205.235.255
 	{ 0x67cdec00, 0x67ce0dff, REGISTRY_APNIC      }, // 103.205.236.0   - 103.206.13.255
 	{ 0x67ce0e00, 0x67ce0fff, REGISTRY_RIPENCC    }, // 103.206.14.0    - 103.206.15.255
@@ -7150,7 +7284,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x67d1e400, 0x67d1e7ff, REGISTRY_RIPENCC    }, // 103.209.228.0   - 103.209.231.255
 	{ 0x67d1e800, 0x67d20bff, REGISTRY_APNIC      }, // 103.209.232.0   - 103.210.11.255
 	{ 0x67d20c00, 0x67d20fff, REGISTRY_RIPENCC    }, // 103.210.12.0    - 103.210.15.255
-	{ 0x67d21000, 0x67d281ff, REGISTRY_APNIC      }, // 103.210.16.0    - 103.210.129.255
+	{ 0x67d21000, 0x67d271ff, REGISTRY_APNIC      }, // 103.210.16.0    - 103.210.113.255
+	{ 0x67d27400, 0x67d281ff, REGISTRY_APNIC      }, // 103.210.116.0   - 103.210.129.255
 	{ 0x67d28400, 0x67d2c3ff, REGISTRY_APNIC      }, // 103.210.132.0   - 103.210.195.255
 	{ 0x67d2c400, 0x67d2cbff, REGISTRY_RIPENCC    }, // 103.210.196.0   - 103.210.203.255
 	{ 0x67d2cc00, 0x67d2d2ff, REGISTRY_APNIC      }, // 103.210.204.0   - 103.210.210.255
@@ -7182,8 +7317,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x67d62c00, 0x67d62fff, REGISTRY_RIPENCC    }, // 103.214.44.0    - 103.214.47.255
 	{ 0x67d63000, 0x67d637ff, REGISTRY_APNIC      }, // 103.214.48.0    - 103.214.55.255
 	{ 0x67d63c00, 0x67d643ff, REGISTRY_APNIC      }, // 103.214.60.0    - 103.214.67.255
-	{ 0x67d64400, 0x67d647ff, REGISTRY_RIPENCC    }, // 103.214.68.0    - 103.214.71.255
-	{ 0x67d64800, 0x67d6b3ff, REGISTRY_APNIC      }, // 103.214.72.0    - 103.214.179.255
+	{ 0x67d64400, 0x67d64bff, REGISTRY_RIPENCC    }, // 103.214.68.0    - 103.214.75.255
+	{ 0x67d64c00, 0x67d6b3ff, REGISTRY_APNIC      }, // 103.214.76.0    - 103.214.179.255
 	{ 0x67d6b400, 0x67d6b7ff, REGISTRY_RIPENCC    }, // 103.214.180.0   - 103.214.183.255
 	{ 0x67d6b800, 0x67d6cdff, REGISTRY_APNIC      }, // 103.214.184.0   - 103.214.205.255
 	{ 0x67d6ce00, 0x67d6ceff, REGISTRY_RIPENCC    }, // 103.214.206.0   - 103.214.206.255
@@ -7198,7 +7333,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x67d7bb00, 0x67d7bbff, REGISTRY_APNIC      }, // 103.215.187.0   - 103.215.187.255
 	{ 0x67d7c000, 0x67d7d7ff, REGISTRY_APNIC      }, // 103.215.192.0   - 103.215.215.255
 	{ 0x67d7d800, 0x67d7dfff, REGISTRY_RIPENCC    }, // 103.215.216.0   - 103.215.223.255
-	{ 0x67d7e000, 0x67d7edff, REGISTRY_APNIC      }, // 103.215.224.0   - 103.215.237.255
+	{ 0x67d7e000, 0x67d7e3ff, REGISTRY_APNIC      }, // 103.215.224.0   - 103.215.227.255
+	{ 0x67d7e600, 0x67d7edff, REGISTRY_APNIC      }, // 103.215.230.0   - 103.215.237.255
 	{ 0x67d7ee00, 0x67d7efff, REGISTRY_RIPENCC    }, // 103.215.238.0   - 103.215.239.255
 	{ 0x67d7f000, 0x67d7ffff, REGISTRY_APNIC      }, // 103.215.240.0   - 103.215.255.255
 	{ 0x67d80000, 0x67d803ff, REGISTRY_RIPENCC    }, // 103.216.0.0     - 103.216.3.255
@@ -7215,8 +7351,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x67d96a00, 0x67d97bff, REGISTRY_APNIC      }, // 103.217.106.0   - 103.217.123.255
 	{ 0x67d97c00, 0x67d97fff, REGISTRY_RIPENCC    }, // 103.217.124.0   - 103.217.127.255
 	{ 0x67d98000, 0x67d9adff, REGISTRY_APNIC      }, // 103.217.128.0   - 103.217.173.255
-	{ 0x67d9b000, 0x67da17ff, REGISTRY_APNIC      }, // 103.217.176.0   - 103.218.23.255
-	{ 0x67da1c00, 0x67da89ff, REGISTRY_APNIC      }, // 103.218.28.0    - 103.218.137.255
+	{ 0x67d9b000, 0x67da89ff, REGISTRY_APNIC      }, // 103.217.176.0   - 103.218.137.255
 	{ 0x67da8c00, 0x67dadbff, REGISTRY_APNIC      }, // 103.218.140.0   - 103.218.219.255
 	{ 0x67dae000, 0x67dae1ff, REGISTRY_APNIC      }, // 103.218.224.0   - 103.218.225.255
 	{ 0x67dae400, 0x67dafbff, REGISTRY_APNIC      }, // 103.218.228.0   - 103.218.251.255
@@ -7232,7 +7367,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x67dba800, 0x67dbabff, REGISTRY_ARIN       }, // 103.219.168.0   - 103.219.171.255
 	{ 0x67dbac00, 0x67dbd3ff, REGISTRY_APNIC      }, // 103.219.172.0   - 103.219.211.255
 	{ 0x67dbd400, 0x67dbd5ff, REGISTRY_RIPENCC    }, // 103.219.212.0   - 103.219.213.255
-	{ 0x67dbd600, 0x67dbe9ff, REGISTRY_APNIC      }, // 103.219.214.0   - 103.219.233.255
+	{ 0x67dbd600, 0x67dbe7ff, REGISTRY_APNIC      }, // 103.219.214.0   - 103.219.231.255
 	{ 0x67dbea00, 0x67dbebff, REGISTRY_LACNIC     }, // 103.219.234.0   - 103.219.235.255
 	{ 0x67dbec00, 0x67dbf1ff, REGISTRY_APNIC      }, // 103.219.236.0   - 103.219.241.255
 	{ 0x67dbf400, 0x67dbffff, REGISTRY_APNIC      }, // 103.219.244.0   - 103.219.255.255
@@ -7355,7 +7490,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x67f09800, 0x67f0b3ff, REGISTRY_APNIC      }, // 103.240.152.0   - 103.240.179.255
 	{ 0x67f0b400, 0x67f0b7ff, REGISTRY_RIPENCC    }, // 103.240.180.0   - 103.240.183.255
 	{ 0x67f0b800, 0x67f119ff, REGISTRY_APNIC      }, // 103.240.184.0   - 103.241.25.255
-	{ 0x67f11b00, 0x67f127ff, REGISTRY_APNIC      }, // 103.241.27.0    - 103.241.39.255
+	{ 0x67f11b00, 0x67f11bff, REGISTRY_APNIC      }, // 103.241.27.0    - 103.241.27.255
+	{ 0x67f12000, 0x67f127ff, REGISTRY_APNIC      }, // 103.241.32.0    - 103.241.39.255
 	{ 0x67f12a00, 0x67f12fff, REGISTRY_APNIC      }, // 103.241.42.0    - 103.241.47.255
 	{ 0x67f13000, 0x67f133ff, REGISTRY_RIPENCC    }, // 103.241.48.0    - 103.241.51.255
 	{ 0x67f13400, 0x67f13fff, REGISTRY_APNIC      }, // 103.241.52.0    - 103.241.63.255
@@ -7428,7 +7564,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x67f98800, 0x67f9d2ff, REGISTRY_APNIC      }, // 103.249.136.0   - 103.249.210.255
 	{ 0x67f9d400, 0x67f9d7ff, REGISTRY_APNIC      }, // 103.249.212.0   - 103.249.215.255
 	{ 0x67f9dc00, 0x67f9dfff, REGISTRY_APNIC      }, // 103.249.220.0   - 103.249.223.255
-	{ 0x67f9e200, 0x67fa85ff, REGISTRY_APNIC      }, // 103.249.226.0   - 103.250.133.255
+	{ 0x67f9e200, 0x67fa79ff, REGISTRY_APNIC      }, // 103.249.226.0   - 103.250.121.255
+	{ 0x67fa7c00, 0x67fa85ff, REGISTRY_APNIC      }, // 103.250.124.0   - 103.250.133.255
 	{ 0x67fa8600, 0x67fa86ff, REGISTRY_RIPENCC    }, // 103.250.134.0   - 103.250.134.255
 	{ 0x67fa8700, 0x67faabff, REGISTRY_APNIC      }, // 103.250.135.0   - 103.250.171.255
 	{ 0x67faac00, 0x67faafff, REGISTRY_RIPENCC    }, // 103.250.172.0   - 103.250.175.255
@@ -7456,7 +7593,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x67fd8c00, 0x67fd8fff, REGISTRY_RIPENCC    }, // 103.253.140.0   - 103.253.143.255
 	{ 0x67fd9000, 0x67fdc3ff, REGISTRY_APNIC      }, // 103.253.144.0   - 103.253.195.255
 	{ 0x67fdc800, 0x67fdfbff, REGISTRY_APNIC      }, // 103.253.200.0   - 103.253.251.255
-	{ 0x67fe0000, 0x67fe3bff, REGISTRY_APNIC      }, // 103.254.0.0     - 103.254.59.255
+	{ 0x67fe0000, 0x67fe31ff, REGISTRY_APNIC      }, // 103.254.0.0     - 103.254.49.255
+	{ 0x67fe3300, 0x67fe3bff, REGISTRY_APNIC      }, // 103.254.51.0    - 103.254.59.255
 	{ 0x67fe3c00, 0x67fe3fff, REGISTRY_RIPENCC    }, // 103.254.60.0    - 103.254.63.255
 	{ 0x67fe4000, 0x67fe51ff, REGISTRY_APNIC      }, // 103.254.64.0    - 103.254.81.255
 	{ 0x67fe5400, 0x67fee3ff, REGISTRY_APNIC      }, // 103.254.84.0    - 103.254.227.255
@@ -7485,9 +7623,13 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x688fc000, 0x688fffff, REGISTRY_RIPENCC    }, // 104.143.192.0   - 104.143.255.255
 	{ 0x68900000, 0x6896ffff, REGISTRY_ARIN       }, // 104.144.0.0     - 104.150.255.255
 	{ 0x68970000, 0x68977fff, REGISTRY_RIPENCC    }, // 104.151.0.0     - 104.151.127.255
-	{ 0x68978000, 0x689953ff, REGISTRY_ARIN       }, // 104.151.128.0   - 104.153.83.255
+	{ 0x68978000, 0x68988cff, REGISTRY_ARIN       }, // 104.151.128.0   - 104.152.140.255
+	{ 0x68988d00, 0x68988fff, REGISTRY_RIPENCC    }, // 104.152.141.0   - 104.152.143.255
+	{ 0x68989000, 0x689953ff, REGISTRY_ARIN       }, // 104.152.144.0   - 104.153.83.255
 	{ 0x68995400, 0x689957ff, REGISTRY_RIPENCC    }, // 104.153.84.0    - 104.153.87.255
-	{ 0x68995800, 0x689fffff, REGISTRY_ARIN       }, // 104.153.88.0    - 104.159.255.255
+	{ 0x68995800, 0x689cbfff, REGISTRY_ARIN       }, // 104.153.88.0    - 104.156.191.255
+	{ 0x689cc000, 0x689cc7ff, REGISTRY_RIPENCC    }, // 104.156.192.0   - 104.156.199.255
+	{ 0x689cc800, 0x689fffff, REGISTRY_ARIN       }, // 104.156.200.0   - 104.159.255.255
 	{ 0x68a00000, 0x68a01fff, REGISTRY_RIPENCC    }, // 104.160.0.0     - 104.160.31.255
 	{ 0x68a02000, 0x68a17fff, REGISTRY_ARIN       }, // 104.160.32.0    - 104.161.127.255
 	{ 0x68a18000, 0x68a1ffff, REGISTRY_APNIC      }, // 104.161.128.0   - 104.161.255.255
@@ -7511,7 +7653,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x68cf2000, 0x68cf3fff, REGISTRY_RIPENCC    }, // 104.207.32.0    - 104.207.63.255
 	{ 0x68cf4000, 0x68db47ff, REGISTRY_ARIN       }, // 104.207.64.0    - 104.219.71.255
 	{ 0x68db4800, 0x68db4bff, REGISTRY_RIPENCC    }, // 104.219.72.0    - 104.219.75.255
-	{ 0x68db4c00, 0x68de9fff, REGISTRY_ARIN       }, // 104.219.76.0    - 104.222.159.255
+	{ 0x68db4c00, 0x68de87ff, REGISTRY_ARIN       }, // 104.219.76.0    - 104.222.135.255
+	{ 0x68de8800, 0x68de8fff, REGISTRY_RIPENCC    }, // 104.222.136.0   - 104.222.143.255
+	{ 0x68de9000, 0x68de9fff, REGISTRY_ARIN       }, // 104.222.144.0   - 104.222.159.255
 	{ 0x68dea000, 0x68debfff, REGISTRY_RIPENCC    }, // 104.222.160.0   - 104.222.191.255
 	{ 0x68dec000, 0x68dedfff, REGISTRY_APNIC      }, // 104.222.192.0   - 104.222.223.255
 	{ 0x68dee000, 0x68e1fcff, REGISTRY_ARIN       }, // 104.222.224.0   - 104.225.252.255
@@ -7520,7 +7664,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x68e82400, 0x68e825ff, REGISTRY_RIPENCC    }, // 104.232.36.0    - 104.232.37.255
 	{ 0x68e82600, 0x68e8ffff, REGISTRY_ARIN       }, // 104.232.38.0    - 104.232.255.255
 	{ 0x68e90000, 0x68e97fff, REGISTRY_RIPENCC    }, // 104.233.0.0     - 104.233.127.255
-	{ 0x68e98000, 0x68edffff, REGISTRY_ARIN       }, // 104.233.128.0   - 104.237.255.255
+	{ 0x68e98000, 0x68ed57ff, REGISTRY_ARIN       }, // 104.233.128.0   - 104.237.87.255
+	{ 0x68ed5800, 0x68ed5fff, REGISTRY_RIPENCC    }, // 104.237.88.0    - 104.237.95.255
+	{ 0x68ed6000, 0x68edffff, REGISTRY_ARIN       }, // 104.237.96.0    - 104.237.255.255
 	{ 0x68ee0000, 0x68ee1fff, REGISTRY_RIPENCC    }, // 104.238.0.0     - 104.238.31.255
 	{ 0x68ee2000, 0x68eec8ff, REGISTRY_ARIN       }, // 104.238.32.0    - 104.238.200.255
 	{ 0x68eec900, 0x68eec9ff, REGISTRY_RIPENCC    }, // 104.238.201.0   - 104.238.201.255
@@ -7534,7 +7680,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x68f40800, 0x68f40bff, REGISTRY_RIPENCC    }, // 104.244.8.0     - 104.244.11.255
 	{ 0x68f40c00, 0x68f557ff, REGISTRY_ARIN       }, // 104.244.12.0    - 104.245.87.255
 	{ 0x68f55800, 0x68f55bff, REGISTRY_RIPENCC    }, // 104.245.88.0    - 104.245.91.255
-	{ 0x68f55c00, 0x68f79fff, REGISTRY_ARIN       }, // 104.245.92.0    - 104.247.159.255
+	{ 0x68f55c00, 0x68f6ffff, REGISTRY_ARIN       }, // 104.245.92.0    - 104.246.255.255
+	{ 0x68f70000, 0x68f71fff, REGISTRY_RIPENCC    }, // 104.247.0.0     - 104.247.31.255
+	{ 0x68f72000, 0x68f79fff, REGISTRY_ARIN       }, // 104.247.32.0    - 104.247.159.255
 	{ 0x68f7a000, 0x68f7bfff, REGISTRY_RIPENCC    }, // 104.247.160.0   - 104.247.191.255
 	{ 0x68f7c000, 0x68f8ffff, REGISTRY_ARIN       }, // 104.247.192.0   - 104.248.255.255
 	{ 0x68f90000, 0x68f93fff, REGISTRY_RIPENCC    }, // 104.249.0.0     - 104.249.63.255
@@ -7670,7 +7818,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x6e222000, 0x6e2220ff, REGISTRY_RIPENCC    }, // 110.34.32.0     - 110.34.32.255
 	{ 0x6e222100, 0x6e2224ff, REGISTRY_APNIC      }, // 110.34.33.0     - 110.34.36.255
 	{ 0x6e222500, 0x6e2226ff, REGISTRY_RIPENCC    }, // 110.34.37.0     - 110.34.38.255
-	{ 0x6e222700, 0x6e243bff, REGISTRY_APNIC      }, // 110.34.39.0     - 110.36.59.255
+	{ 0x6e222700, 0x6e227fff, REGISTRY_APNIC      }, // 110.34.39.0     - 110.34.127.255
+	{ 0x6e228000, 0x6e22ffff, REGISTRY_RIPENCC    }, // 110.34.128.0    - 110.34.255.255
+	{ 0x6e230000, 0x6e243bff, REGISTRY_APNIC      }, // 110.35.0.0      - 110.36.59.255
 	{ 0x6e243c00, 0x6e243fff, REGISTRY_ARIN       }, // 110.36.60.0     - 110.36.63.255
 	{ 0x6e244000, 0x6e2c05ff, REGISTRY_APNIC      }, // 110.36.64.0     - 110.44.5.255
 	{ 0x6e2c0600, 0x6e2c06ff, REGISTRY_ARIN       }, // 110.44.6.0      - 110.44.6.255
@@ -7738,10 +7888,12 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x6ef00000, 0x6f3fffff, REGISTRY_APNIC      }, // 110.240.0.0     - 111.63.255.255
 	{ 0x6f400000, 0x6f403fff, REGISTRY_ARIN       }, // 111.64.0.0      - 111.64.63.255
 	{ 0x6f404000, 0x6f5849ff, REGISTRY_APNIC      }, // 111.64.64.0     - 111.88.73.255
-	{ 0x6f584a00, 0x6f584aff, REGISTRY_RIPENCC    }, // 111.88.74.0     - 111.88.74.255
+	{ 0x6f584800, 0x6f584aff, REGISTRY_RIPENCC    }, // 111.88.72.0     - 111.88.74.255
 	{ 0x6f584b00, 0x6f584dff, REGISTRY_APNIC      }, // 111.88.75.0     - 111.88.77.255
 	{ 0x6f584e00, 0x6f584eff, REGISTRY_RIPENCC    }, // 111.88.78.0     - 111.88.78.255
-	{ 0x6f584f00, 0x6f585fff, REGISTRY_APNIC      }, // 111.88.79.0     - 111.88.95.255
+	{ 0x6f584f00, 0x6f584fff, REGISTRY_APNIC      }, // 111.88.79.0     - 111.88.79.255
+	{ 0x6f585000, 0x6f5857ff, REGISTRY_RIPENCC    }, // 111.88.80.0     - 111.88.87.255
+	{ 0x6f585800, 0x6f585fff, REGISTRY_APNIC      }, // 111.88.88.0     - 111.88.95.255
 	{ 0x6f586000, 0x6f5887ff, REGISTRY_RIPENCC    }, // 111.88.96.0     - 111.88.135.255
 	{ 0x6f588800, 0x6f588bff, REGISTRY_APNIC      }, // 111.88.136.0    - 111.88.139.255
 	{ 0x6f588c00, 0x6f58a7ff, REGISTRY_RIPENCC    }, // 111.88.140.0    - 111.88.167.255
@@ -7757,8 +7909,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x6f5cb800, 0x6f5cdfff, REGISTRY_APNIC      }, // 111.92.184.0    - 111.92.223.255
 	{ 0x6f5cf000, 0x6feb95ff, REGISTRY_APNIC      }, // 111.92.240.0    - 111.235.149.255
 	{ 0x6feb9600, 0x6feb97ff, REGISTRY_RIPENCC    }, // 111.235.150.0   - 111.235.151.255
-	{ 0x6feb9800, 0x71147fff, REGISTRY_APNIC      }, // 111.235.152.0   - 113.20.127.255
-	{ 0x71148800, 0x71149bff, REGISTRY_APNIC      }, // 113.20.136.0    - 113.20.155.255
+	{ 0x6feb9800, 0x708dffff, REGISTRY_APNIC      }, // 111.235.152.0   - 112.141.255.255
+	{ 0x70900000, 0x71147fff, REGISTRY_APNIC      }, // 112.144.0.0     - 113.20.127.255
+	{ 0x71148400, 0x71149bff, REGISTRY_APNIC      }, // 113.20.132.0    - 113.20.155.255
 	{ 0x71149c00, 0x71149fff, REGISTRY_RIPENCC    }, // 113.20.156.0    - 113.20.159.255
 	{ 0x7114a000, 0x711e93ff, REGISTRY_APNIC      }, // 113.20.160.0    - 113.30.147.255
 	{ 0x711e9400, 0x711e9bff, REGISTRY_RIPENCC    }, // 113.30.148.0    - 113.30.155.255
@@ -7798,7 +7951,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x7245f400, 0x7245f7ff, REGISTRY_RIPENCC    }, // 114.69.244.0    - 114.69.247.255
 	{ 0x7245f800, 0x7245f9ff, REGISTRY_APNIC      }, // 114.69.248.0    - 114.69.249.255
 	{ 0x7245fa00, 0x7245fbff, REGISTRY_RIPENCC    }, // 114.69.250.0    - 114.69.251.255
-	{ 0x7245fc00, 0x728107ff, REGISTRY_APNIC      }, // 114.69.252.0    - 114.129.7.255
+	{ 0x7245fc00, 0x727fffff, REGISTRY_APNIC      }, // 114.69.252.0    - 114.127.255.255
+	{ 0x72810000, 0x728107ff, REGISTRY_APNIC      }, // 114.129.0.0     - 114.129.7.255
 	{ 0x72810800, 0x728109ff, REGISTRY_RIPENCC    }, // 114.129.8.0     - 114.129.9.255
 	{ 0x72810a00, 0x72812bff, REGISTRY_APNIC      }, // 114.129.10.0    - 114.129.43.255
 	{ 0x72812c00, 0x72812cff, REGISTRY_RIPENCC    }, // 114.129.44.0    - 114.129.44.255
@@ -7820,14 +7974,20 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x73b00000, 0x73b07fff, REGISTRY_ARIN       }, // 115.176.0.0     - 115.176.127.255
 	{ 0x73b08000, 0x73b0bfff, REGISTRY_APNIC      }, // 115.176.128.0   - 115.176.191.255
 	{ 0x73b0c000, 0x73b1bfff, REGISTRY_ARIN       }, // 115.176.192.0   - 115.177.191.255
-	{ 0x73b1c000, 0x74320fff, REGISTRY_APNIC      }, // 115.177.192.0   - 116.50.15.255
+	{ 0x73b1c000, 0x73ba01ff, REGISTRY_APNIC      }, // 115.177.192.0   - 115.186.1.255
+	{ 0x73ba0200, 0x73ba03ff, REGISTRY_RIPENCC    }, // 115.186.2.0     - 115.186.3.255
+	{ 0x73ba0400, 0x73ba05ff, REGISTRY_APNIC      }, // 115.186.4.0     - 115.186.5.255
+	{ 0x73ba0600, 0x73ba07ff, REGISTRY_RIPENCC    }, // 115.186.6.0     - 115.186.7.255
+	{ 0x73ba0800, 0x73ba08ff, REGISTRY_APNIC      }, // 115.186.8.0     - 115.186.8.255
+	{ 0x73ba0900, 0x73ba09ff, REGISTRY_RIPENCC    }, // 115.186.9.0     - 115.186.9.255
+	{ 0x73ba0a00, 0x74320fff, REGISTRY_APNIC      }, // 115.186.10.0    - 116.50.15.255
 	{ 0x74321000, 0x743217ff, REGISTRY_RIPENCC    }, // 116.50.16.0     - 116.50.23.255
-	{ 0x74321800, 0x7442e7ff, REGISTRY_APNIC      }, // 116.50.24.0     - 116.66.231.255
-	{ 0x7442f000, 0x7452ffff, REGISTRY_APNIC      }, // 116.66.240.0    - 116.82.255.255
+	{ 0x74321800, 0x7452ffff, REGISTRY_APNIC      }, // 116.50.24.0     - 116.82.255.255
 	{ 0x74530000, 0x74537fff, REGISTRY_RIPENCC    }, // 116.83.0.0      - 116.83.127.255
 	{ 0x74538000, 0x745b0fff, REGISTRY_APNIC      }, // 116.83.128.0    - 116.91.15.255
 	{ 0x745b1000, 0x745b1fff, REGISTRY_ARIN       }, // 116.91.16.0     - 116.91.31.255
-	{ 0x745b2000, 0x74c19fff, REGISTRY_APNIC      }, // 116.91.32.0     - 116.193.159.255
+	{ 0x745b2000, 0x74c19dff, REGISTRY_APNIC      }, // 116.91.32.0     - 116.193.157.255
+	{ 0x74c19e00, 0x74c19fff, REGISTRY_RIPENCC    }, // 116.193.158.0   - 116.193.159.255
 	{ 0x74c1a000, 0x74c1a3ff, REGISTRY_ARIN       }, // 116.193.160.0   - 116.193.163.255
 	{ 0x74c1a400, 0x74c7dfff, REGISTRY_APNIC      }, // 116.193.164.0   - 116.199.223.255
 	{ 0x74c7e000, 0x74c7efff, REGISTRY_RIPENCC    }, // 116.199.224.0   - 116.199.239.255
@@ -7844,7 +8004,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x74ccfc00, 0x74ccffff, REGISTRY_RIPENCC    }, // 116.204.252.0   - 116.204.255.255
 	{ 0x74cd0000, 0x74ce5bff, REGISTRY_APNIC      }, // 116.205.0.0     - 116.206.91.255
 	{ 0x74ce5c00, 0x74ce63ff, REGISTRY_RIPENCC    }, // 116.206.92.0    - 116.206.99.255
-	{ 0x74ce6400, 0x74cea3ff, REGISTRY_APNIC      }, // 116.206.100.0   - 116.206.163.255
+	{ 0x74ce6400, 0x74cea7ff, REGISTRY_APNIC      }, // 116.206.100.0   - 116.206.167.255
 	{ 0x74cea800, 0x74ceabff, REGISTRY_RIPENCC    }, // 116.206.168.0   - 116.206.171.255
 	{ 0x74ceac00, 0x74d4bbff, REGISTRY_APNIC      }, // 116.206.172.0   - 116.212.187.255
 	{ 0x74d4bc00, 0x74d4bfff, REGISTRY_RIPENCC    }, // 116.212.188.0   - 116.212.191.255
@@ -7863,7 +8023,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x75127700, 0x75127aff, REGISTRY_APNIC      }, // 117.18.119.0    - 117.18.122.255
 	{ 0x75127b00, 0x75127bff, REGISTRY_ARIN       }, // 117.18.123.0    - 117.18.123.255
 	{ 0x75127c00, 0x7512e7ff, REGISTRY_APNIC      }, // 117.18.124.0    - 117.18.231.255
-	{ 0x7512f000, 0x7537c3ff, REGISTRY_APNIC      }, // 117.18.240.0    - 117.55.195.255
+	{ 0x7512f000, 0x752effff, REGISTRY_APNIC      }, // 117.18.240.0    - 117.46.255.255
+	{ 0x75300000, 0x7537c3ff, REGISTRY_APNIC      }, // 117.48.0.0      - 117.55.195.255
 	{ 0x7537c400, 0x7537c5ff, REGISTRY_ARIN       }, // 117.55.196.0    - 117.55.197.255
 	{ 0x7537c600, 0x7537c7ff, REGISTRY_RIPENCC    }, // 117.55.198.0    - 117.55.199.255
 	{ 0x7537c800, 0x7537cbff, REGISTRY_RIPENCC    }, // 117.55.200.0    - 117.55.203.255
@@ -7915,16 +8076,16 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x770f9a00, 0x773f01ff, REGISTRY_APNIC      }, // 119.15.154.0    - 119.63.1.255
 	{ 0x773f1000, 0x77943fff, REGISTRY_APNIC      }, // 119.63.16.0     - 119.148.63.255
 	{ 0x77944000, 0x77945fff, REGISTRY_RIPENCC    }, // 119.148.64.0    - 119.148.95.255
-	{ 0x77946000, 0x77a0cfff, REGISTRY_APNIC      }, // 119.148.96.0    - 119.160.207.255
-	{ 0x77a0d500, 0x77a0deff, REGISTRY_APNIC      }, // 119.160.213.0   - 119.160.222.255
-	{ 0x77a0e000, 0x77eb0cff, REGISTRY_APNIC      }, // 119.160.224.0   - 119.235.12.255
+	{ 0x77946000, 0x77eb0cff, REGISTRY_APNIC      }, // 119.148.96.0    - 119.235.12.255
 	{ 0x77eb0d00, 0x77eb0dff, REGISTRY_RIPENCC    }, // 119.235.13.0    - 119.235.13.255
 	{ 0x77eb0e00, 0x77eb6fff, REGISTRY_APNIC      }, // 119.235.14.0    - 119.235.111.255
 	{ 0x77eb7000, 0x77eb7fff, REGISTRY_RIPENCC    }, // 119.235.112.0   - 119.235.127.255
 	{ 0x77eb8000, 0x77fc6bff, REGISTRY_APNIC      }, // 119.235.128.0   - 119.252.107.255
 	{ 0x77fc6c00, 0x77fc6fff, REGISTRY_ARIN       }, // 119.252.108.0   - 119.252.111.255
 	{ 0x77fc7000, 0x77fcdfff, REGISTRY_APNIC      }, // 119.252.112.0   - 119.252.223.255
-	{ 0x77fcf000, 0x79003dff, REGISTRY_APNIC      }, // 119.252.240.0   - 121.0.61.255
+	{ 0x77fcf000, 0x78b3ffff, REGISTRY_APNIC      }, // 119.252.240.0   - 120.179.255.255
+	{ 0x78b40000, 0x78b7ffff, REGISTRY_RIPENCC    }, // 120.180.0.0     - 120.183.255.255
+	{ 0x78b80000, 0x79003dff, REGISTRY_APNIC      }, // 120.184.0.0     - 121.0.61.255
 	{ 0x79004000, 0x792e7bff, REGISTRY_APNIC      }, // 121.0.64.0      - 121.46.123.255
 	{ 0x792e7c00, 0x792e7fff, REGISTRY_RIPENCC    }, // 121.46.124.0    - 121.46.127.255
 	{ 0x792e8000, 0x7936b7ff, REGISTRY_APNIC      }, // 121.46.128.0    - 121.54.183.255
@@ -7995,7 +8156,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x7b64e800, 0x7b64e8ff, REGISTRY_ARIN       }, // 123.100.232.0   - 123.100.232.255
 	{ 0x7b64e900, 0x7b64e9ff, REGISTRY_APNIC      }, // 123.100.233.0   - 123.100.233.255
 	{ 0x7b64ea00, 0x7b64eaff, REGISTRY_RIPENCC    }, // 123.100.234.0   - 123.100.234.255
-	{ 0x7b64eb00, 0x7b64f5ff, REGISTRY_APNIC      }, // 123.100.235.0   - 123.100.245.255
+	{ 0x7b64eb00, 0x7b64f1ff, REGISTRY_APNIC      }, // 123.100.235.0   - 123.100.241.255
+	{ 0x7b64f200, 0x7b64f2ff, REGISTRY_RIPENCC    }, // 123.100.242.0   - 123.100.242.255
+	{ 0x7b64f300, 0x7b64f5ff, REGISTRY_APNIC      }, // 123.100.243.0   - 123.100.245.255
 	{ 0x7b64f600, 0x7b64f7ff, REGISTRY_ARIN       }, // 123.100.246.0   - 123.100.247.255
 	{ 0x7b64f800, 0x7b6c59ff, REGISTRY_APNIC      }, // 123.100.248.0   - 123.108.89.255
 	{ 0x7b6c5a00, 0x7b6c5bff, REGISTRY_ARIN       }, // 123.108.90.0    - 123.108.91.255
@@ -8011,9 +8174,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x7bc8f000, 0x7bc8f1ff, REGISTRY_APNIC      }, // 123.200.240.0   - 123.200.241.255
 	{ 0x7bc8f200, 0x7bc8f7ff, REGISTRY_ARIN       }, // 123.200.242.0   - 123.200.247.255
 	{ 0x7bc8f800, 0x7bc8ffff, REGISTRY_LACNIC     }, // 123.200.248.0   - 123.200.255.255
-	{ 0x7bc90000, 0x7bfd43ff, REGISTRY_APNIC      }, // 123.201.0.0     - 123.253.67.255
-	{ 0x7bfd4800, 0x7bfd57ff, REGISTRY_APNIC      }, // 123.253.72.0    - 123.253.87.255
-	{ 0x7bfd5c00, 0x7bfd67ff, REGISTRY_APNIC      }, // 123.253.92.0    - 123.253.103.255
+	{ 0x7bc90000, 0x7bfd67ff, REGISTRY_APNIC      }, // 123.201.0.0     - 123.253.103.255
 	{ 0x7bfd6800, 0x7bfd6bff, REGISTRY_RIPENCC    }, // 123.253.104.0   - 123.253.107.255
 	{ 0x7bfd6c00, 0x7bfd77ff, REGISTRY_APNIC      }, // 123.253.108.0   - 123.253.119.255
 	{ 0x7bfd7c00, 0x7bfdd3ff, REGISTRY_APNIC      }, // 123.253.124.0   - 123.253.211.255
@@ -8027,7 +8188,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x7c6e7000, 0x7c6e7fff, REGISTRY_ARIN       }, // 124.110.112.0   - 124.110.127.255
 	{ 0x7c6e8000, 0x7c9befff, REGISTRY_APNIC      }, // 124.110.128.0   - 124.155.239.255
 	{ 0x7c9bf000, 0x7c9bffff, REGISTRY_RIPENCC    }, // 124.155.240.0   - 124.155.255.255
-	{ 0x7c9c0000, 0x7c9e63ff, REGISTRY_APNIC      }, // 124.156.0.0     - 124.158.99.255
+	{ 0x7c9c0000, 0x7c9d7fff, REGISTRY_APNIC      }, // 124.156.0.0     - 124.157.127.255
+	{ 0x7c9e0000, 0x7c9e63ff, REGISTRY_APNIC      }, // 124.158.0.0     - 124.158.99.255
 	{ 0x7c9e6400, 0x7c9e67ff, REGISTRY_RIPENCC    }, // 124.158.100.0   - 124.158.103.255
 	{ 0x7c9e6800, 0x7c9e6fff, REGISTRY_APNIC      }, // 124.158.104.0   - 124.158.111.255
 	{ 0x7c9e7000, 0x7c9e73ff, REGISTRY_RIPENCC    }, // 124.158.112.0   - 124.158.115.255
@@ -8049,7 +8211,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x7d034000, 0x7d035fff, REGISTRY_RIPENCC    }, // 125.3.64.0      - 125.3.95.255
 	{ 0x7d036000, 0x7d3e47ff, REGISTRY_APNIC      }, // 125.3.96.0      - 125.62.71.255
 	{ 0x7d3e4800, 0x7d3e4bff, REGISTRY_RIPENCC    }, // 125.62.72.0     - 125.62.75.255
-	{ 0x7d3e4c00, 0x7dfd3fff, REGISTRY_APNIC      }, // 125.62.76.0     - 125.253.63.255
+	{ 0x7d3e4c00, 0x7d3e53ff, REGISTRY_APNIC      }, // 125.62.76.0     - 125.62.83.255
+	{ 0x7d3e5800, 0x7dfd3fff, REGISTRY_APNIC      }, // 125.62.88.0     - 125.253.63.255
 	{ 0x7dfd4000, 0x7dfd5dff, REGISTRY_ARIN       }, // 125.253.64.0    - 125.253.93.255
 	{ 0x7dfd5e00, 0x7dfd9fff, REGISTRY_APNIC      }, // 125.253.94.0    - 125.253.159.255
 	{ 0x7dfda000, 0x7dfdffff, REGISTRY_ARIN       }, // 125.253.160.0   - 125.253.255.255
@@ -8179,7 +8342,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x81600000, 0x8160ffff, REGISTRY_APNIC      }, // 129.96.0.0      - 129.96.255.255
 	{ 0x81610000, 0x81653fff, REGISTRY_ARIN       }, // 129.97.0.0      - 129.101.63.255
 	{ 0x81654000, 0x81654fff, REGISTRY_RIPENCC    }, // 129.101.64.0    - 129.101.79.255
-	{ 0x81655000, 0x81657fff, REGISTRY_RIPENCC    }, // 129.101.80.0    - 129.101.127.255
+	{ 0x81655000, 0x816557ff, REGISTRY_RIPENCC    }, // 129.101.80.0    - 129.101.87.255
+	{ 0x81655800, 0x81655fff, REGISTRY_RIPENCC    }, // 129.101.88.0    - 129.101.95.255
+	{ 0x81656000, 0x81657fff, REGISTRY_RIPENCC    }, // 129.101.96.0    - 129.101.127.255
 	{ 0x81658000, 0x8165ffff, REGISTRY_ARIN       }, // 129.101.128.0   - 129.101.255.255
 	{ 0x81660000, 0x8166ffff, REGISTRY_RIPENCC    }, // 129.102.0.0     - 129.102.255.255
 	{ 0x81670000, 0x8167ffff, REGISTRY_RIPENCC    }, // 129.103.0.0     - 129.103.255.255
@@ -8296,10 +8461,12 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x824e4000, 0x824e5fff, REGISTRY_RIPENCC    }, // 130.78.64.0     - 130.78.95.255
 	{ 0x824e6000, 0x824e6fff, REGISTRY_RIPENCC    }, // 130.78.96.0     - 130.78.111.255
 	{ 0x824e7000, 0x824eb7ff, REGISTRY_RIPENCC    }, // 130.78.112.0    - 130.78.183.255
-	{ 0x824eb800, 0x824ebfff, REGISTRY_RIPENCC    }, // 130.78.184.0    - 130.78.191.255
-	{ 0x824ec000, 0x824edbff, REGISTRY_RIPENCC    }, // 130.78.192.0    - 130.78.219.255
+	{ 0x824eb800, 0x824ed7ff, REGISTRY_RIPENCC    }, // 130.78.184.0    - 130.78.215.255
+	{ 0x824ed800, 0x824edbff, REGISTRY_RIPENCC    }, // 130.78.216.0    - 130.78.219.255
 	{ 0x824edc00, 0x824eddff, REGISTRY_RIPENCC    }, // 130.78.220.0    - 130.78.221.255
-	{ 0x824ede00, 0x824fffff, REGISTRY_RIPENCC    }, // 130.78.222.0    - 130.79.255.255
+	{ 0x824ede00, 0x824ef7ff, REGISTRY_RIPENCC    }, // 130.78.222.0    - 130.78.247.255
+	{ 0x824ef800, 0x824effff, REGISTRY_RIPENCC    }, // 130.78.248.0    - 130.78.255.255
+	{ 0x824f0000, 0x824fffff, REGISTRY_RIPENCC    }, // 130.79.0.0      - 130.79.255.255
 	{ 0x82500000, 0x8251ffff, REGISTRY_ARIN       }, // 130.80.0.0      - 130.81.255.255
 	{ 0x82520000, 0x8254ffff, REGISTRY_RIPENCC    }, // 130.82.0.0      - 130.84.255.255
 	{ 0x82550000, 0x8256ffff, REGISTRY_ARIN       }, // 130.85.0.0      - 130.86.255.255
@@ -8307,8 +8474,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x82580000, 0x8259ffff, REGISTRY_RIPENCC    }, // 130.88.0.0      - 130.89.255.255
 	{ 0x825a0000, 0x825bffff, REGISTRY_ARIN       }, // 130.90.0.0      - 130.91.255.255
 	{ 0x825c0000, 0x825cffff, REGISTRY_RIPENCC    }, // 130.92.0.0      - 130.92.255.255
-	{ 0x825d0000, 0x825dbfff, REGISTRY_RIPENCC    }, // 130.93.0.0      - 130.93.191.255
-	{ 0x825dc000, 0x825dffff, REGISTRY_RIPENCC    }, // 130.93.192.0    - 130.93.255.255
+	{ 0x825d0000, 0x825dffff, REGISTRY_RIPENCC    }, // 130.93.0.0      - 130.93.255.255
 	{ 0x825e0000, 0x825effff, REGISTRY_ARIN       }, // 130.94.0.0      - 130.94.255.255
 	{ 0x825f0000, 0x825fffff, REGISTRY_APNIC      }, // 130.95.0.0      - 130.95.255.255
 	{ 0x82600000, 0x8261ffff, REGISTRY_ARIN       }, // 130.96.0.0      - 130.97.255.255
@@ -8475,8 +8641,15 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x839a0000, 0x839bffff, REGISTRY_RIPENCC    }, // 131.154.0.0     - 131.155.255.255
 	{ 0x839c0000, 0x839effff, REGISTRY_ARIN       }, // 131.156.0.0     - 131.158.255.255
 	{ 0x839f0000, 0x83a0ffff, REGISTRY_RIPENCC    }, // 131.159.0.0     - 131.160.255.255
-	{ 0x83a10000, 0x83a1ffff, REGISTRY_LACNIC     }, // 131.161.0.0     - 131.161.255.255
-	{ 0x83a20000, 0x83a28fff, REGISTRY_ARIN       }, // 131.162.0.0     - 131.162.143.255
+	{ 0x83a10000, 0x83a1c7ff, REGISTRY_LACNIC     }, // 131.161.0.0     - 131.161.199.255
+	{ 0x83a1c800, 0x83a1cbff, REGISTRY_RIPENCC    }, // 131.161.200.0   - 131.161.203.255
+	{ 0x83a1cc00, 0x83a1ffff, REGISTRY_LACNIC     }, // 131.161.204.0   - 131.161.255.255
+	{ 0x83a20000, 0x83a207ff, REGISTRY_RIPENCC    }, // 131.162.0.0     - 131.162.7.255
+	{ 0x83a20800, 0x83a247ff, REGISTRY_ARIN       }, // 131.162.8.0     - 131.162.71.255
+	{ 0x83a24800, 0x83a24fff, REGISTRY_RIPENCC    }, // 131.162.72.0    - 131.162.79.255
+	{ 0x83a25000, 0x83a26fff, REGISTRY_ARIN       }, // 131.162.80.0    - 131.162.111.255
+	{ 0x83a27000, 0x83a277ff, REGISTRY_RIPENCC    }, // 131.162.112.0   - 131.162.119.255
+	{ 0x83a27800, 0x83a28fff, REGISTRY_ARIN       }, // 131.162.120.0   - 131.162.143.255
 	{ 0x83a29000, 0x83a297ff, REGISTRY_RIPENCC    }, // 131.162.144.0   - 131.162.151.255
 	{ 0x83a29800, 0x83a2ffff, REGISTRY_ARIN       }, // 131.162.152.0   - 131.162.255.255
 	{ 0x83a30000, 0x83a3ffff, REGISTRY_RIPENCC    }, // 131.163.0.0     - 131.163.255.255
@@ -8606,13 +8779,15 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x84edc000, 0x84edffff, REGISTRY_APNIC      }, // 132.237.192.0   - 132.237.255.255
 	{ 0x84ee0000, 0x84f2ffff, REGISTRY_ARIN       }, // 132.238.0.0     - 132.242.255.255
 	{ 0x84f30000, 0x84f30fff, REGISTRY_RIPENCC    }, // 132.243.0.0     - 132.243.15.255
-	{ 0x84f31000, 0x84f31fff, REGISTRY_RIPENCC    }, // 132.243.16.0    - 132.243.31.255
-	{ 0x84f32000, 0x84f33fff, REGISTRY_ARIN       }, // 132.243.32.0    - 132.243.63.255
+	{ 0x84f31000, 0x84f327ff, REGISTRY_RIPENCC    }, // 132.243.16.0    - 132.243.39.255
+	{ 0x84f32800, 0x84f33fff, REGISTRY_ARIN       }, // 132.243.40.0    - 132.243.63.255
 	{ 0x84f34000, 0x84f34fff, REGISTRY_RIPENCC    }, // 132.243.64.0    - 132.243.79.255
 	{ 0x84f35000, 0x84f39fff, REGISTRY_RIPENCC    }, // 132.243.80.0    - 132.243.159.255
 	{ 0x84f3a000, 0x84f3b7ff, REGISTRY_RIPENCC    }, // 132.243.160.0   - 132.243.183.255
 	{ 0x84f3b800, 0x84f3b8ff, REGISTRY_RIPENCC    }, // 132.243.184.0   - 132.243.184.255
-	{ 0x84f3b900, 0x84f4ffff, REGISTRY_RIPENCC    }, // 132.243.185.0   - 132.244.255.255
+	{ 0x84f3b900, 0x84f3bcff, REGISTRY_RIPENCC    }, // 132.243.185.0   - 132.243.188.255
+	{ 0x84f3bd00, 0x84f3bdff, REGISTRY_RIPENCC    }, // 132.243.189.0   - 132.243.189.255
+	{ 0x84f3be00, 0x84f4ffff, REGISTRY_RIPENCC    }, // 132.243.190.0   - 132.244.255.255
 	{ 0x84f50000, 0x84f6ffff, REGISTRY_ARIN       }, // 132.245.0.0     - 132.246.255.255
 	{ 0x84f70000, 0x84f8ffff, REGISTRY_LACNIC     }, // 132.247.0.0     - 132.248.255.255
 	{ 0x84f90000, 0x84faffff, REGISTRY_ARIN       }, // 132.249.0.0     - 132.250.255.255
@@ -8794,7 +8969,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x87720000, 0x8779ffff, REGISTRY_RIPENCC    }, // 135.114.0.0     - 135.121.255.255
 	{ 0x877a0000, 0x877cffff, REGISTRY_ARIN       }, // 135.122.0.0     - 135.124.255.255
 	{ 0x877d0000, 0x877dffff, REGISTRY_RIPENCC    }, // 135.125.0.0     - 135.125.255.255
-	{ 0x877e0000, 0x8781dfff, REGISTRY_ARIN       }, // 135.126.0.0     - 135.129.223.255
+	{ 0x877e0000, 0x877ebfff, REGISTRY_RIPENCC    }, // 135.126.0.0     - 135.126.191.255
+	{ 0x877ec000, 0x8781dfff, REGISTRY_ARIN       }, // 135.126.192.0   - 135.129.223.255
 	{ 0x8781e000, 0x8781efff, REGISTRY_RIPENCC    }, // 135.129.224.0   - 135.129.239.255
 	{ 0x8781f000, 0x8781ffff, REGISTRY_ARIN       }, // 135.129.240.0   - 135.129.255.255
 	{ 0x87820000, 0x8782ffff, REGISTRY_RIPENCC    }, // 135.130.0.0     - 135.130.255.255
@@ -8894,7 +9070,11 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x89000000, 0x8910ffff, REGISTRY_ARIN       }, // 137.0.0.0       - 137.16.255.255
 	{ 0x89110000, 0x8911ffff, REGISTRY_RIPENCC    }, // 137.17.0.0      - 137.17.255.255
 	{ 0x89120000, 0x89167fff, REGISTRY_ARIN       }, // 137.18.0.0      - 137.22.127.255
-	{ 0x89168000, 0x89169fff, REGISTRY_RIPENCC    }, // 137.22.128.0    - 137.22.159.255
+	{ 0x89168000, 0x89168fff, REGISTRY_RIPENCC    }, // 137.22.128.0    - 137.22.143.255
+	{ 0x89169000, 0x891697ff, REGISTRY_RIPENCC    }, // 137.22.144.0    - 137.22.151.255
+	{ 0x89169800, 0x891698ff, REGISTRY_RIPENCC    }, // 137.22.152.0    - 137.22.152.255
+	{ 0x89169900, 0x891699ff, REGISTRY_RIPENCC    }, // 137.22.153.0    - 137.22.153.255
+	{ 0x89169a00, 0x89169fff, REGISTRY_RIPENCC    }, // 137.22.154.0    - 137.22.159.255
 	{ 0x8916a000, 0x8916bfff, REGISTRY_RIPENCC    }, // 137.22.160.0    - 137.22.191.255
 	{ 0x8916c000, 0x891effff, REGISTRY_ARIN       }, // 137.22.192.0    - 137.30.255.255
 	{ 0x891f0000, 0x891fffff, REGISTRY_RIPENCC    }, // 137.31.0.0      - 137.31.255.255
@@ -8903,10 +9083,15 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x89230000, 0x8927ffff, REGISTRY_ARIN       }, // 137.35.0.0      - 137.39.255.255
 	{ 0x89280000, 0x8928ffff, REGISTRY_APNIC      }, // 137.40.0.0      - 137.40.255.255
 	{ 0x89290000, 0x892affff, REGISTRY_ARIN       }, // 137.41.0.0      - 137.42.255.255
-	{ 0x892b0000, 0x892cffff, REGISTRY_RIPENCC    }, // 137.43.0.0      - 137.44.255.255
+	{ 0x892b0000, 0x892c7fff, REGISTRY_RIPENCC    }, // 137.43.0.0      - 137.44.127.255
+	{ 0x892c8000, 0x892cbfff, REGISTRY_RIPENCC    }, // 137.44.128.0    - 137.44.191.255
+	{ 0x892cc000, 0x892cffff, REGISTRY_RIPENCC    }, // 137.44.192.0    - 137.44.255.255
 	{ 0x892d0000, 0x892effff, REGISTRY_ARIN       }, // 137.45.0.0      - 137.46.255.255
 	{ 0x892f0000, 0x892fffff, REGISTRY_RIPENCC    }, // 137.47.0.0      - 137.47.255.255
-	{ 0x89300000, 0x8931ffff, REGISTRY_ARIN       }, // 137.48.0.0      - 137.49.255.255
+	{ 0x89300000, 0x89313fff, REGISTRY_ARIN       }, // 137.48.0.0      - 137.49.63.255
+	{ 0x89314000, 0x8931bfff, REGISTRY_RIPENCC    }, // 137.49.64.0     - 137.49.191.255
+	{ 0x8931c000, 0x8931dfff, REGISTRY_RIPENCC    }, // 137.49.192.0    - 137.49.223.255
+	{ 0x8931e000, 0x8931ffff, REGISTRY_ARIN       }, // 137.49.224.0    - 137.49.255.255
 	{ 0x89320000, 0x8932ffff, REGISTRY_RIPENCC    }, // 137.50.0.0      - 137.50.255.255
 	{ 0x89330000, 0x8936ffff, REGISTRY_ARIN       }, // 137.51.0.0      - 137.54.255.255
 	{ 0x89370000, 0x8938ffff, REGISTRY_RIPENCC    }, // 137.55.0.0      - 137.56.255.255
@@ -8922,8 +9107,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x893b3c00, 0x893b3fff, REGISTRY_RIPENCC    }, // 137.59.60.0     - 137.59.63.255
 	{ 0x893b4000, 0x893b72ff, REGISTRY_APNIC      }, // 137.59.64.0     - 137.59.114.255
 	{ 0x893b7400, 0x893bd3ff, REGISTRY_APNIC      }, // 137.59.116.0    - 137.59.211.255
-	{ 0x893bd800, 0x893bebff, REGISTRY_APNIC      }, // 137.59.216.0    - 137.59.235.255
-	{ 0x893bf000, 0x893bffff, REGISTRY_APNIC      }, // 137.59.240.0    - 137.59.255.255
+	{ 0x893bd800, 0x893bffff, REGISTRY_APNIC      }, // 137.59.216.0    - 137.59.255.255
 	{ 0x893c0000, 0x893effff, REGISTRY_RIPENCC    }, // 137.60.0.0      - 137.62.255.255
 	{ 0x893f0000, 0x8940ffff, REGISTRY_AFRINIC    }, // 137.63.0.0      - 137.64.255.255
 	{ 0x89410000, 0x8943ffff, REGISTRY_ARIN       }, // 137.65.0.0      - 137.67.255.255
@@ -8940,7 +9124,6 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x89535600, 0x895356ff, REGISTRY_RIPENCC    }, // 137.83.86.0     - 137.83.86.255
 	{ 0x89535700, 0x895bffff, REGISTRY_ARIN       }, // 137.83.87.0     - 137.91.255.255
 	{ 0x895c0000, 0x895cffff, REGISTRY_APNIC      }, // 137.92.0.0      - 137.92.255.255
-	{ 0x895d0000, 0x895dffff, REGISTRY_RIPENCC    }, // 137.93.0.0      - 137.93.255.255
 	{ 0x895e0000, 0x895fffff, REGISTRY_ARIN       }, // 137.94.0.0      - 137.95.255.255
 	{ 0x89600000, 0x8960ffff, REGISTRY_RIPENCC    }, // 137.96.0.0      - 137.96.255.255
 	{ 0x89610000, 0x8961ffff, REGISTRY_APNIC      }, // 137.97.0.0      - 137.97.255.255
@@ -9042,8 +9225,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x8a10e000, 0x8a10e3ff, REGISTRY_RIPENCC    }, // 138.16.224.0    - 138.16.227.255
 	{ 0x8a10e400, 0x8a10e7ff, REGISTRY_RIPENCC    }, // 138.16.228.0    - 138.16.231.255
 	{ 0x8a10e800, 0x8a10e9ff, REGISTRY_RIPENCC    }, // 138.16.232.0    - 138.16.233.255
-	{ 0x8a10ea00, 0x8a10efff, REGISTRY_RIPENCC    }, // 138.16.234.0    - 138.16.239.255
-	{ 0x8a10f000, 0x8a10ffff, REGISTRY_RIPENCC    }, // 138.16.240.0    - 138.16.255.255
+	{ 0x8a10ea00, 0x8a10ebff, REGISTRY_RIPENCC    }, // 138.16.234.0    - 138.16.235.255
+	{ 0x8a10ec00, 0x8a10ffff, REGISTRY_RIPENCC    }, // 138.16.236.0    - 138.16.255.255
 	{ 0x8a110000, 0x8a12ffff, REGISTRY_ARIN       }, // 138.17.0.0      - 138.18.255.255
 	{ 0x8a130000, 0x8a13ffff, REGISTRY_APNIC      }, // 138.19.0.0      - 138.19.255.255
 	{ 0x8a140000, 0x8a14ffff, REGISTRY_ARIN       }, // 138.20.0.0      - 138.20.255.255
@@ -9096,7 +9279,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x8a600000, 0x8a60ffff, REGISTRY_RIPENCC    }, // 138.96.0.0      - 138.96.255.255
 	{ 0x8a610000, 0x8a61ffff, REGISTRY_LACNIC     }, // 138.97.0.0      - 138.97.255.255
 	{ 0x8a620000, 0x8a62ffff, REGISTRY_ARIN       }, // 138.98.0.0      - 138.98.255.255
-	{ 0x8a630000, 0x8a63d7ff, REGISTRY_LACNIC     }, // 138.99.0.0      - 138.99.215.255
+	{ 0x8a630000, 0x8a63afff, REGISTRY_LACNIC     }, // 138.99.0.0      - 138.99.175.255
+	{ 0x8a63b000, 0x8a63b3ff, REGISTRY_RIPENCC    }, // 138.99.176.0    - 138.99.179.255
+	{ 0x8a63b400, 0x8a63d7ff, REGISTRY_LACNIC     }, // 138.99.180.0    - 138.99.215.255
 	{ 0x8a63d800, 0x8a63dbff, REGISTRY_APNIC      }, // 138.99.216.0    - 138.99.219.255
 	{ 0x8a63dc00, 0x8a63ffff, REGISTRY_LACNIC     }, // 138.99.220.0    - 138.99.255.255
 	{ 0x8a640000, 0x8a64ffff, REGISTRY_RIPENCC    }, // 138.100.0.0     - 138.100.255.255
@@ -9105,7 +9290,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x8a690000, 0x8a69ffff, REGISTRY_RIPENCC    }, // 138.105.0.0     - 138.105.255.255
 	{ 0x8a6a0000, 0x8a6affff, REGISTRY_RIPENCC    }, // 138.106.0.0     - 138.106.255.255
 	{ 0x8a6b0000, 0x8a6bffff, REGISTRY_APNIC      }, // 138.107.0.0     - 138.107.255.255
-	{ 0x8a6c0000, 0x8a74ffff, REGISTRY_ARIN       }, // 138.108.0.0     - 138.116.255.255
+	{ 0x8a6c0000, 0x8a6e7fff, REGISTRY_ARIN       }, // 138.108.0.0     - 138.110.127.255
+	{ 0x8a6e8000, 0x8a6ebfff, REGISTRY_RIPENCC    }, // 138.110.128.0   - 138.110.191.255
+	{ 0x8a6ec000, 0x8a74ffff, REGISTRY_ARIN       }, // 138.110.192.0   - 138.116.255.255
 	{ 0x8a750000, 0x8a7673ff, REGISTRY_LACNIC     }, // 138.117.0.0     - 138.118.115.255
 	{ 0x8a767400, 0x8a7677ff, REGISTRY_ARIN       }, // 138.118.116.0   - 138.118.119.255
 	{ 0x8a767800, 0x8a76ffff, REGISTRY_LACNIC     }, // 138.118.120.0   - 138.118.255.255
@@ -9126,7 +9313,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x8a850000, 0x8a85ffff, REGISTRY_ARIN       }, // 138.133.0.0     - 138.133.255.255
 	{ 0x8a860000, 0x8a86ffff, REGISTRY_RIPENCC    }, // 138.134.0.0     - 138.134.255.255
 	{ 0x8a870000, 0x8ab8ffff, REGISTRY_ARIN       }, // 138.135.0.0     - 138.184.255.255
-	{ 0x8ab90000, 0x8abaffff, REGISTRY_LACNIC     }, // 138.185.0.0     - 138.186.255.255
+	{ 0x8ab90000, 0x8ab973ff, REGISTRY_LACNIC     }, // 138.185.0.0     - 138.185.115.255
+	{ 0x8ab97800, 0x8abaffff, REGISTRY_LACNIC     }, // 138.185.120.0   - 138.186.255.255
 	{ 0x8abb0000, 0x8abcffff, REGISTRY_RIPENCC    }, // 138.187.0.0     - 138.188.255.255
 	{ 0x8abd0000, 0x8abdffff, REGISTRY_RIPENCC    }, // 138.189.0.0     - 138.189.255.255
 	{ 0x8abe0000, 0x8abeffff, REGISTRY_RIPENCC    }, // 138.190.0.0     - 138.190.255.255
@@ -9171,7 +9359,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x8af84000, 0x8af87fff, REGISTRY_APNIC      }, // 138.248.64.0    - 138.248.127.255
 	{ 0x8af88000, 0x8afbffff, REGISTRY_RIPENCC    }, // 138.248.128.0   - 138.251.255.255
 	{ 0x8afc0000, 0x8afc46ff, REGISTRY_APNIC      }, // 138.252.0.0     - 138.252.70.255
-	{ 0x8afc4800, 0x8afc62ff, REGISTRY_APNIC      }, // 138.252.72.0    - 138.252.98.255
+	{ 0x8afc4800, 0x8afc5fff, REGISTRY_APNIC      }, // 138.252.72.0    - 138.252.95.255
+	{ 0x8afc6200, 0x8afc62ff, REGISTRY_APNIC      }, // 138.252.98.0    - 138.252.98.255
 	{ 0x8afc6400, 0x8afc6eff, REGISTRY_APNIC      }, // 138.252.100.0   - 138.252.110.255
 	{ 0x8afc7000, 0x8afca3ff, REGISTRY_APNIC      }, // 138.252.112.0   - 138.252.163.255
 	{ 0x8afca700, 0x8afcdeff, REGISTRY_APNIC      }, // 138.252.167.0   - 138.252.222.255
@@ -9353,16 +9542,22 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x8ca50000, 0x8ca5ffff, REGISTRY_ARIN       }, // 140.165.0.0     - 140.165.255.255
 	{ 0x8ca60000, 0x8ca6ffff, REGISTRY_RIPENCC    }, // 140.166.0.0     - 140.166.255.255
 	{ 0x8ca70000, 0x8ca7ffff, REGISTRY_ARIN       }, // 140.167.0.0     - 140.167.255.255
-	{ 0x8ca80000, 0x8ca8ffff, REGISTRY_APNIC      }, // 140.168.0.0     - 140.168.255.255
+	{ 0x8ca80000, 0x8ca8f7ff, REGISTRY_APNIC      }, // 140.168.0.0     - 140.168.247.255
+	{ 0x8ca8fa00, 0x8ca8ffff, REGISTRY_APNIC      }, // 140.168.250.0   - 140.168.255.255
 	{ 0x8ca90000, 0x8caaffff, REGISTRY_ARIN       }, // 140.169.0.0     - 140.170.255.255
 	{ 0x8cab0000, 0x8cabffff, REGISTRY_RIPENCC    }, // 140.171.0.0     - 140.171.255.255
 	{ 0x8cac0000, 0x8cb2ffff, REGISTRY_ARIN       }, // 140.172.0.0     - 140.178.255.255
 	{ 0x8cb30000, 0x8cb3ffff, REGISTRY_APNIC      }, // 140.179.0.0     - 140.179.255.255
 	{ 0x8cb40000, 0x8cb4ffff, REGISTRY_ARIN       }, // 140.180.0.0     - 140.180.255.255
 	{ 0x8cb50000, 0x8cb5ffff, REGISTRY_RIPENCC    }, // 140.181.0.0     - 140.181.255.255
-	{ 0x8cb60000, 0x8cb81fff, REGISTRY_ARIN       }, // 140.182.0.0     - 140.184.31.255
-	{ 0x8cb82000, 0x8cb83fff, REGISTRY_RIPENCC    }, // 140.184.32.0    - 140.184.63.255
-	{ 0x8cb84000, 0x8cbeffff, REGISTRY_ARIN       }, // 140.184.64.0    - 140.190.255.255
+	{ 0x8cb60000, 0x8cb807ff, REGISTRY_ARIN       }, // 140.182.0.0     - 140.184.7.255
+	{ 0x8cb80800, 0x8cb80fff, REGISTRY_RIPENCC    }, // 140.184.8.0     - 140.184.15.255
+	{ 0x8cb81000, 0x8cb817ff, REGISTRY_APNIC      }, // 140.184.16.0    - 140.184.23.255
+	{ 0x8cb81800, 0x8cb81bff, REGISTRY_ARIN       }, // 140.184.24.0    - 140.184.27.255
+	{ 0x8cb81c00, 0x8cb83fff, REGISTRY_RIPENCC    }, // 140.184.28.0    - 140.184.63.255
+	{ 0x8cb84000, 0x8cb85fff, REGISTRY_ARIN       }, // 140.184.64.0    - 140.184.95.255
+	{ 0x8cb86000, 0x8cb87fff, REGISTRY_RIPENCC    }, // 140.184.96.0    - 140.184.127.255
+	{ 0x8cb88000, 0x8cbeffff, REGISTRY_ARIN       }, // 140.184.128.0   - 140.190.255.255
 	{ 0x8cbf0000, 0x8cbfffff, REGISTRY_LACNIC     }, // 140.191.0.0     - 140.191.255.255
 	{ 0x8cc00000, 0x8ccaffff, REGISTRY_ARIN       }, // 140.192.0.0     - 140.202.255.255
 	{ 0x8ccb0000, 0x8ccbffff, REGISTRY_RIPENCC    }, // 140.203.0.0     - 140.203.255.255
@@ -9378,7 +9573,12 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x8ce00000, 0x8ce0ffff, REGISTRY_APNIC      }, // 140.224.0.0     - 140.224.255.255
 	{ 0x8ce10000, 0x8ce11fff, REGISTRY_ARIN       }, // 140.225.0.0     - 140.225.31.255
 	{ 0x8ce12000, 0x8ce13fff, REGISTRY_RIPENCC    }, // 140.225.32.0    - 140.225.63.255
-	{ 0x8ce14000, 0x8ce1bfff, REGISTRY_ARIN       }, // 140.225.64.0    - 140.225.191.255
+	{ 0x8ce14000, 0x8ce15fff, REGISTRY_ARIN       }, // 140.225.64.0    - 140.225.95.255
+	{ 0x8ce16000, 0x8ce16fff, REGISTRY_RIPENCC    }, // 140.225.96.0    - 140.225.111.255
+	{ 0x8ce17000, 0x8ce17fff, REGISTRY_RIPENCC    }, // 140.225.112.0   - 140.225.127.255
+	{ 0x8ce18000, 0x8ce19fff, REGISTRY_ARIN       }, // 140.225.128.0   - 140.225.159.255
+	{ 0x8ce1a000, 0x8ce1afff, REGISTRY_RIPENCC    }, // 140.225.160.0   - 140.225.175.255
+	{ 0x8ce1b000, 0x8ce1bfff, REGISTRY_RIPENCC    }, // 140.225.176.0   - 140.225.191.255
 	{ 0x8ce1c000, 0x8ce1dfff, REGISTRY_RIPENCC    }, // 140.225.192.0   - 140.225.223.255
 	{ 0x8ce1e000, 0x8ce1ffff, REGISTRY_RIPENCC    }, // 140.225.224.0   - 140.225.255.255
 	{ 0x8ce20000, 0x8ce2ffff, REGISTRY_ARIN       }, // 140.226.0.0     - 140.226.255.255
@@ -9449,8 +9649,10 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x8d858600, 0x8d8587ff, REGISTRY_RIPENCC    }, // 141.133.134.0   - 141.133.135.255
 	{ 0x8d858800, 0x8d858dff, REGISTRY_RIPENCC    }, // 141.133.136.0   - 141.133.141.255
 	{ 0x8d858e00, 0x8d8593ff, REGISTRY_RIPENCC    }, // 141.133.142.0   - 141.133.147.255
-	{ 0x8d859400, 0x8d859fff, REGISTRY_RIPENCC    }, // 141.133.148.0   - 141.133.159.255
-	{ 0x8d85a000, 0x8d88ffff, REGISTRY_RIPENCC    }, // 141.133.160.0   - 141.136.255.255
+	{ 0x8d859400, 0x8d8597ff, REGISTRY_RIPENCC    }, // 141.133.148.0   - 141.133.151.255
+	{ 0x8d859800, 0x8d859bff, REGISTRY_RIPENCC    }, // 141.133.152.0   - 141.133.155.255
+	{ 0x8d859c00, 0x8d859dff, REGISTRY_RIPENCC    }, // 141.133.156.0   - 141.133.157.255
+	{ 0x8d859e00, 0x8d88ffff, REGISTRY_RIPENCC    }, // 141.133.158.0   - 141.136.255.255
 	{ 0x8d890000, 0x8d89ffff, REGISTRY_RIPENCC    }, // 141.137.0.0     - 141.137.255.255
 	{ 0x8d8a0000, 0x8d8affff, REGISTRY_RIPENCC    }, // 141.138.0.0     - 141.138.255.255
 	{ 0x8d8b0000, 0x8d8c1fff, REGISTRY_ARIN       }, // 141.139.0.0     - 141.140.31.255
@@ -9484,7 +9686,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x8dc12800, 0x8dc12bff, REGISTRY_APNIC      }, // 141.193.40.0    - 141.193.43.255
 	{ 0x8dc12c00, 0x8dc139ff, REGISTRY_ARIN       }, // 141.193.44.0    - 141.193.57.255
 	{ 0x8dc13a00, 0x8dc13bff, REGISTRY_RIPENCC    }, // 141.193.58.0    - 141.193.59.255
-	{ 0x8dc13c00, 0x8dc16bff, REGISTRY_ARIN       }, // 141.193.60.0    - 141.193.107.255
+	{ 0x8dc13c00, 0x8dc143ff, REGISTRY_ARIN       }, // 141.193.60.0    - 141.193.67.255
+	{ 0x8dc14400, 0x8dc144ff, REGISTRY_RIPENCC    }, // 141.193.68.0    - 141.193.68.255
+	{ 0x8dc14500, 0x8dc16bff, REGISTRY_ARIN       }, // 141.193.69.0    - 141.193.107.255
 	{ 0x8dc16c00, 0x8dc16fff, REGISTRY_RIPENCC    }, // 141.193.108.0   - 141.193.111.255
 	{ 0x8dc17000, 0x8dc196ff, REGISTRY_ARIN       }, // 141.193.112.0   - 141.193.150.255
 	{ 0x8dc19700, 0x8dc197ff, REGISTRY_LACNIC     }, // 141.193.151.0   - 141.193.151.255
@@ -9527,6 +9731,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x8de2e000, 0x8de2ebff, REGISTRY_RIPENCC    }, // 141.226.224.0   - 141.226.235.255
 	{ 0x8de2ec00, 0x8de2ffff, REGISTRY_RIPENCC    }, // 141.226.236.0   - 141.226.255.255
 	{ 0x8de30000, 0x8de4ffff, REGISTRY_RIPENCC    }, // 141.227.0.0     - 141.228.255.255
+	{ 0x8de50000, 0x8de59bff, REGISTRY_APNIC      }, // 141.229.0.0     - 141.229.155.255
+	{ 0x8de59e00, 0x8de5f3ff, REGISTRY_APNIC      }, // 141.229.158.0   - 141.229.243.255
 	{ 0x8de60000, 0x8decffff, REGISTRY_ARIN       }, // 141.230.0.0     - 141.236.255.255
 	{ 0x8ded0000, 0x8dedffff, REGISTRY_RIPENCC    }, // 141.237.0.0     - 141.237.255.255
 	{ 0x8dee0000, 0x8df0ffff, REGISTRY_ARIN       }, // 141.238.0.0     - 141.240.255.255
@@ -9694,7 +9900,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x8fcb0000, 0x8fccffff, REGISTRY_ARIN       }, // 143.203.0.0     - 143.204.255.255
 	{ 0x8fcd0000, 0x8fcdffff, REGISTRY_RIPENCC    }, // 143.205.0.0     - 143.205.255.255
 	{ 0x8fce0000, 0x8fcfffff, REGISTRY_ARIN       }, // 143.206.0.0     - 143.207.255.255
-	{ 0x8fd00000, 0x8fd0ffff, REGISTRY_LACNIC     }, // 143.208.0.0     - 143.208.255.255
+	{ 0x8fd00000, 0x8fd033ff, REGISTRY_LACNIC     }, // 143.208.0.0     - 143.208.51.255
+	{ 0x8fd03400, 0x8fd037ff, REGISTRY_RIPENCC    }, // 143.208.52.0    - 143.208.55.255
+	{ 0x8fd03800, 0x8fd0ffff, REGISTRY_LACNIC     }, // 143.208.56.0    - 143.208.255.255
 	{ 0x8fd10000, 0x8fd1ffff, REGISTRY_RIPENCC    }, // 143.209.0.0     - 143.209.255.255
 	{ 0x8fd20000, 0x8fd2ffff, REGISTRY_RIPENCC    }, // 143.210.0.0     - 143.210.255.255
 	{ 0x8fd30000, 0x8fd7ffff, REGISTRY_ARIN       }, // 143.211.0.0     - 143.215.255.255
@@ -9747,7 +9955,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x8ffd0000, 0x8ffeffff, REGISTRY_ARIN       }, // 143.253.0.0     - 143.254.255.255
 	{ 0x8fff0000, 0x8fffffff, REGISTRY_LACNIC     }, // 143.255.0.0     - 143.255.255.255
 	{ 0x90000000, 0x9001ffff, REGISTRY_APNIC      }, // 144.0.0.0       - 144.1.255.255
-	{ 0x90020000, 0x9002ffff, REGISTRY_RIPENCC    }, // 144.2.0.0       - 144.2.255.255
+	{ 0x90020000, 0x9002f7ff, REGISTRY_RIPENCC    }, // 144.2.0.0       - 144.2.247.255
+	{ 0x9002f800, 0x9002fbff, REGISTRY_RIPENCC    }, // 144.2.248.0     - 144.2.251.255
+	{ 0x9002fc00, 0x9002ffff, REGISTRY_RIPENCC    }, // 144.2.252.0     - 144.2.255.255
 	{ 0x90030000, 0x9003ffff, REGISTRY_ARIN       }, // 144.3.0.0       - 144.3.255.255
 	{ 0x90040000, 0x9004ffff, REGISTRY_RIPENCC    }, // 144.4.0.0       - 144.4.255.255
 	{ 0x90050000, 0x9005ffff, REGISTRY_ARIN       }, // 144.5.0.0       - 144.5.255.255
@@ -9804,7 +10014,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x90250000, 0x9028ffff, REGISTRY_ARIN       }, // 144.37.0.0      - 144.40.255.255
 	{ 0x90290000, 0x9029ffff, REGISTRY_RIPENCC    }, // 144.41.0.0      - 144.41.255.255
 	{ 0x902a0000, 0x902affff, REGISTRY_ARIN       }, // 144.42.0.0      - 144.42.255.255
-	{ 0x902b0000, 0x902cffff, REGISTRY_RIPENCC    }, // 144.43.0.0      - 144.44.255.255
+	{ 0x902b0000, 0x902bffff, REGISTRY_RIPENCC    }, // 144.43.0.0      - 144.43.255.255
+	{ 0x902c0000, 0x902cffff, REGISTRY_RIPENCC    }, // 144.44.0.0      - 144.44.255.255
 	{ 0x902d0000, 0x902fffff, REGISTRY_ARIN       }, // 144.45.0.0      - 144.47.255.255
 	{ 0x90300000, 0x903007ff, REGISTRY_APNIC      }, // 144.48.0.0      - 144.48.7.255
 	{ 0x90300800, 0x90300bff, REGISTRY_RIPENCC    }, // 144.48.8.0      - 144.48.11.255
@@ -9839,8 +10050,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x90500000, 0x9051ffff, REGISTRY_ARIN       }, // 144.80.0.0      - 144.81.255.255
 	{ 0x90520000, 0x9052ffff, REGISTRY_RIPENCC    }, // 144.82.0.0      - 144.82.255.255
 	{ 0x90530000, 0x9053ffff, REGISTRY_ARIN       }, // 144.83.0.0      - 144.83.255.255
-	{ 0x90540000, 0x9055ffff, REGISTRY_RIPENCC    }, // 144.84.0.0      - 144.85.255.255
-	{ 0x90560000, 0x90567fff, REGISTRY_RIPENCC    }, // 144.86.0.0      - 144.86.127.255
+	{ 0x90540000, 0x9054ffff, REGISTRY_RIPENCC    }, // 144.84.0.0      - 144.84.255.255
+	{ 0x90550000, 0x90567fff, REGISTRY_RIPENCC    }, // 144.85.0.0      - 144.86.127.255
 	{ 0x90568000, 0x9056bbff, REGISTRY_ARIN       }, // 144.86.128.0    - 144.86.187.255
 	{ 0x9056bc00, 0x9056bcff, REGISTRY_RIPENCC    }, // 144.86.188.0    - 144.86.188.255
 	{ 0x9056bd00, 0x9056e3ff, REGISTRY_ARIN       }, // 144.86.189.0    - 144.86.227.255
@@ -9913,7 +10124,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x90ff0000, 0x90ffffff, REGISTRY_APNIC      }, // 144.255.0.0     - 144.255.255.255
 	{ 0x91000000, 0x910b27ff, REGISTRY_RIPENCC    }, // 145.0.0.0       - 145.11.39.255
 	{ 0x910b2800, 0x910b2fff, REGISTRY_RIPENCC    }, // 145.11.40.0     - 145.11.47.255
-	{ 0x910b3000, 0x910e3fff, REGISTRY_RIPENCC    }, // 145.11.48.0     - 145.14.63.255
+	{ 0x910b3000, 0x910b9fff, REGISTRY_RIPENCC    }, // 145.11.48.0     - 145.11.159.255
+	{ 0x910ba000, 0x910bbfff, REGISTRY_RIPENCC    }, // 145.11.160.0    - 145.11.191.255
+	{ 0x910bc000, 0x910e3fff, REGISTRY_RIPENCC    }, // 145.11.192.0    - 145.14.63.255
 	{ 0x910e4000, 0x910e7fff, REGISTRY_RIPENCC    }, // 145.14.64.0     - 145.14.127.255
 	{ 0x910e8000, 0x910ebfff, REGISTRY_RIPENCC    }, // 145.14.128.0    - 145.14.191.255
 	{ 0x910ec000, 0x910ecfff, REGISTRY_RIPENCC    }, // 145.14.192.0    - 145.14.207.255
@@ -9929,7 +10142,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x913f4000, 0x913f7fff, REGISTRY_RIPENCC    }, // 145.63.64.0     - 145.63.127.255
 	{ 0x913f8000, 0x9151ffff, REGISTRY_RIPENCC    }, // 145.63.128.0    - 145.81.255.255
 	{ 0x91520000, 0x9152ffff, REGISTRY_RIPENCC    }, // 145.82.0.0      - 145.82.255.255
-	{ 0x91530000, 0x9180ffff, REGISTRY_RIPENCC    }, // 145.83.0.0      - 145.128.255.255
+	{ 0x91530000, 0x9155ffff, REGISTRY_RIPENCC    }, // 145.83.0.0      - 145.85.255.255
+	{ 0x91560000, 0x9156ffff, REGISTRY_RIPENCC    }, // 145.86.0.0      - 145.86.255.255
+	{ 0x91570000, 0x9180ffff, REGISTRY_RIPENCC    }, // 145.87.0.0      - 145.128.255.255
 	{ 0x91810000, 0x91832fff, REGISTRY_RIPENCC    }, // 145.129.0.0     - 145.131.47.255
 	{ 0x91833000, 0x9183ffff, REGISTRY_RIPENCC    }, // 145.131.48.0    - 145.131.255.255
 	{ 0x91840000, 0x9185ffff, REGISTRY_RIPENCC    }, // 145.132.0.0     - 145.133.255.255
@@ -10017,7 +10232,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x9258e800, 0x9258efff, REGISTRY_RIPENCC    }, // 146.88.232.0    - 146.88.239.255
 	{ 0x9258f000, 0x9259ffff, REGISTRY_ARIN       }, // 146.88.240.0    - 146.89.255.255
 	{ 0x925a0000, 0x925affff, REGISTRY_RIPENCC    }, // 146.90.0.0      - 146.90.255.255
-	{ 0x925b0000, 0x9260ffff, REGISTRY_ARIN       }, // 146.91.0.0      - 146.96.255.255
+	{ 0x925b0000, 0x925ebfff, REGISTRY_ARIN       }, // 146.91.0.0      - 146.94.191.255
+	{ 0x925ec000, 0x925effff, REGISTRY_RIPENCC    }, // 146.94.192.0    - 146.94.255.255
+	{ 0x925f0000, 0x9260ffff, REGISTRY_ARIN       }, // 146.95.0.0      - 146.96.255.255
 	{ 0x92610000, 0x9261ffff, REGISTRY_RIPENCC    }, // 146.97.0.0      - 146.97.255.255
 	{ 0x92620000, 0x9262ffff, REGISTRY_ARIN       }, // 146.98.0.0      - 146.98.255.255
 	{ 0x92630000, 0x9263ffff, REGISTRY_APNIC      }, // 146.99.0.0      - 146.99.255.255
@@ -10037,7 +10254,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x927d0000, 0x9284ffff, REGISTRY_ARIN       }, // 146.125.0.0     - 146.132.255.255
 	{ 0x92850000, 0x9285ffff, REGISTRY_RIPENCC    }, // 146.133.0.0     - 146.133.255.255
 	{ 0x92860000, 0x9286ffff, REGISTRY_LACNIC     }, // 146.134.0.0     - 146.134.255.255
-	{ 0x92870000, 0x9287ffff, REGISTRY_ARIN       }, // 146.135.0.0     - 146.135.255.255
+	{ 0x92870000, 0x92877fff, REGISTRY_ARIN       }, // 146.135.0.0     - 146.135.127.255
+	{ 0x92878000, 0x9287ffff, REGISTRY_RIPENCC    }, // 146.135.128.0   - 146.135.255.255
 	{ 0x92880000, 0x9288ffff, REGISTRY_RIPENCC    }, // 146.136.0.0     - 146.136.255.255
 	{ 0x92890000, 0x928bffff, REGISTRY_ARIN       }, // 146.137.0.0     - 146.139.255.255
 	{ 0x928c0000, 0x928cffff, REGISTRY_RIPENCC    }, // 146.140.0.0     - 146.140.255.255
@@ -10188,13 +10406,20 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x93888000, 0x9388bfff, REGISTRY_APNIC      }, // 147.136.128.0   - 147.136.191.255
 	{ 0x9388c000, 0x9388fbff, REGISTRY_ARIN       }, // 147.136.192.0   - 147.136.251.255
 	{ 0x9388fc00, 0x9388fdff, REGISTRY_RIPENCC    }, // 147.136.252.0   - 147.136.253.255
-	{ 0x9388fe00, 0x938dffff, REGISTRY_ARIN       }, // 147.136.254.0   - 147.141.255.255
+	{ 0x9388fe00, 0x938abfff, REGISTRY_ARIN       }, // 147.136.254.0   - 147.138.191.255
+	{ 0x938ac000, 0x938adfff, REGISTRY_RIPENCC    }, // 147.138.192.0   - 147.138.223.255
+	{ 0x938ae000, 0x938affff, REGISTRY_RIPENCC    }, // 147.138.224.0   - 147.138.255.255
+	{ 0x938b0000, 0x938dffff, REGISTRY_ARIN       }, // 147.139.0.0     - 147.141.255.255
 	{ 0x938e0000, 0x938fffff, REGISTRY_RIPENCC    }, // 147.142.0.0     - 147.143.255.255
 	{ 0x93900000, 0x9390ffff, REGISTRY_ARIN       }, // 147.144.0.0     - 147.144.255.255
 	{ 0x93910000, 0x9391ffff, REGISTRY_APNIC      }, // 147.145.0.0     - 147.145.255.255
 	{ 0x93920000, 0x9392ffff, REGISTRY_ARIN       }, // 147.146.0.0     - 147.146.255.255
 	{ 0x93930000, 0x9398ffff, REGISTRY_RIPENCC    }, // 147.147.0.0     - 147.152.255.255
-	{ 0x93990000, 0x939bffff, REGISTRY_ARIN       }, // 147.153.0.0     - 147.155.255.255
+	{ 0x93990000, 0x9399f8ff, REGISTRY_ARIN       }, // 147.153.0.0     - 147.153.248.255
+	{ 0x9399f900, 0x9399f9ff, REGISTRY_RIPENCC    }, // 147.153.249.0   - 147.153.249.255
+	{ 0x9399fa00, 0x9399fdff, REGISTRY_ARIN       }, // 147.153.250.0   - 147.153.253.255
+	{ 0x9399fe00, 0x9399feff, REGISTRY_RIPENCC    }, // 147.153.254.0   - 147.153.254.255
+	{ 0x9399ff00, 0x939bffff, REGISTRY_ARIN       }, // 147.153.255.0   - 147.155.255.255
 	{ 0x939c0000, 0x939cffff, REGISTRY_RIPENCC    }, // 147.156.0.0     - 147.156.255.255
 	{ 0x939d0000, 0x939effff, REGISTRY_APNIC      }, // 147.157.0.0     - 147.158.255.255
 	{ 0x939f0000, 0x93a03fff, REGISTRY_ARIN       }, // 147.159.0.0     - 147.160.63.255
@@ -10219,7 +10444,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x93b40000, 0x93b5ffff, REGISTRY_RIPENCC    }, // 147.180.0.0     - 147.181.255.255
 	{ 0x93b60000, 0x93b7ffff, REGISTRY_ARIN       }, // 147.182.0.0     - 147.183.255.255
 	{ 0x93b80000, 0x93b8ffff, REGISTRY_RIPENCC    }, // 147.184.0.0     - 147.184.255.255
-	{ 0x93b90000, 0x93b969ff, REGISTRY_ARIN       }, // 147.185.0.0     - 147.185.105.255
+	{ 0x93b90000, 0x93b91bff, REGISTRY_ARIN       }, // 147.185.0.0     - 147.185.27.255
+	{ 0x93b91c00, 0x93b91fff, REGISTRY_APNIC      }, // 147.185.28.0    - 147.185.31.255
+	{ 0x93b92000, 0x93b969ff, REGISTRY_ARIN       }, // 147.185.32.0    - 147.185.105.255
 	{ 0x93b96a00, 0x93b96bff, REGISTRY_RIPENCC    }, // 147.185.106.0   - 147.185.107.255
 	{ 0x93b96c00, 0x93b9a1ff, REGISTRY_ARIN       }, // 147.185.108.0   - 147.185.161.255
 	{ 0x93b9a200, 0x93b9a3ff, REGISTRY_RIPENCC    }, // 147.185.162.0   - 147.185.163.255
@@ -10337,7 +10564,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x94500000, 0x9450ffff, REGISTRY_ARIN       }, // 148.80.0.0      - 148.80.255.255
 	{ 0x94510000, 0x9451ffff, REGISTRY_RIPENCC    }, // 148.81.0.0      - 148.81.255.255
 	{ 0x94520000, 0x9453ffff, REGISTRY_RIPENCC    }, // 148.82.0.0      - 148.83.255.255
-	{ 0x94540000, 0x9457ffff, REGISTRY_ARIN       }, // 148.84.0.0      - 148.87.255.255
+	{ 0x94540000, 0x9455a7ff, REGISTRY_ARIN       }, // 148.84.0.0      - 148.85.167.255
+	{ 0x9455a800, 0x9455abff, REGISTRY_RIPENCC    }, // 148.85.168.0    - 148.85.171.255
+	{ 0x9455ac00, 0x9457ffff, REGISTRY_ARIN       }, // 148.85.172.0    - 148.87.255.255
 	{ 0x94580000, 0x9458ffff, REGISTRY_RIPENCC    }, // 148.88.0.0      - 148.88.255.255
 	{ 0x94590000, 0x9464ffff, REGISTRY_ARIN       }, // 148.89.0.0      - 148.100.255.255
 	{ 0x94650000, 0x9467ffff, REGISTRY_LACNIC     }, // 148.101.0.0     - 148.103.255.255
@@ -10487,7 +10716,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x959e0000, 0x95a6ffff, REGISTRY_ARIN       }, // 149.158.0.0     - 149.166.255.255
 	{ 0x95a70000, 0x95a7ffff, REGISTRY_APNIC      }, // 149.167.0.0     - 149.167.255.255
 	{ 0x95a80000, 0x95a9ffff, REGISTRY_ARIN       }, // 149.168.0.0     - 149.169.255.255
-	{ 0x95aa0000, 0x95aaffff, REGISTRY_RIPENCC    }, // 149.170.0.0     - 149.170.255.255
+	{ 0x95aa0000, 0x95aa93ff, REGISTRY_RIPENCC    }, // 149.170.0.0     - 149.170.147.255
+	{ 0x95aa9400, 0x95aa94ff, REGISTRY_RIPENCC    }, // 149.170.148.0   - 149.170.148.255
+	{ 0x95aa9500, 0x95aaffff, REGISTRY_RIPENCC    }, // 149.170.149.0   - 149.170.255.255
 	{ 0x95ab0000, 0x95abffff, REGISTRY_APNIC      }, // 149.171.0.0     - 149.171.255.255
 	{ 0x95ac0000, 0x95acffff, REGISTRY_RIPENCC    }, // 149.172.0.0     - 149.172.255.255
 	{ 0x95ad0000, 0x95adffff, REGISTRY_ARIN       }, // 149.173.0.0     - 149.173.255.255
@@ -10544,7 +10775,11 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x95eaea00, 0x95eaffff, REGISTRY_ARIN       }, // 149.234.234.0   - 149.234.255.255
 	{ 0x95eb0000, 0x95f0ffff, REGISTRY_RIPENCC    }, // 149.235.0.0     - 149.240.255.255
 	{ 0x95f10000, 0x95f1ffff, REGISTRY_RIPENCC    }, // 149.241.0.0     - 149.241.255.255
-	{ 0x95f20000, 0x95f5ffff, REGISTRY_RIPENCC    }, // 149.242.0.0     - 149.245.255.255
+	{ 0x95f20000, 0x95f5e5ff, REGISTRY_RIPENCC    }, // 149.242.0.0     - 149.245.229.255
+	{ 0x95f5e600, 0x95f5ebff, REGISTRY_RIPENCC    }, // 149.245.230.0   - 149.245.235.255
+	{ 0x95f5ec00, 0x95f5ecff, REGISTRY_RIPENCC    }, // 149.245.236.0   - 149.245.236.255
+	{ 0x95f5ed00, 0x95f5edff, REGISTRY_RIPENCC    }, // 149.245.237.0   - 149.245.237.255
+	{ 0x95f5ee00, 0x95f5ffff, REGISTRY_RIPENCC    }, // 149.245.238.0   - 149.245.255.255
 	{ 0x95f60000, 0x95f6ffff, REGISTRY_RIPENCC    }, // 149.246.0.0     - 149.246.255.255
 	{ 0x95f70000, 0x95f7ffff, REGISTRY_RIPENCC    }, // 149.247.0.0     - 149.247.255.255
 	{ 0x95f80000, 0x95f8ffff, REGISTRY_ARIN       }, // 149.248.0.0     - 149.248.255.255
@@ -10560,7 +10795,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x95fc0000, 0x95fdffff, REGISTRY_ARIN       }, // 149.252.0.0     - 149.253.255.255
 	{ 0x95fe0000, 0x95feffff, REGISTRY_RIPENCC    }, // 149.254.0.0     - 149.254.255.255
 	{ 0x95ff0000, 0x95ffffff, REGISTRY_RIPENCC    }, // 149.255.0.0     - 149.255.255.255
-	{ 0x96000000, 0x9604ffff, REGISTRY_APNIC      }, // 150.0.0.0       - 150.4.255.255
+	{ 0x96000000, 0x9601ffff, REGISTRY_APNIC      }, // 150.0.0.0       - 150.1.255.255
+	{ 0x96020000, 0x9602ffff, REGISTRY_ARIN       }, // 150.2.0.0       - 150.2.255.255
+	{ 0x96030000, 0x9604ffff, REGISTRY_APNIC      }, // 150.3.0.0       - 150.4.255.255
 	{ 0x96050000, 0x96053fff, REGISTRY_RIPENCC    }, // 150.5.0.0       - 150.5.63.255
 	{ 0x96054000, 0x9609d7ff, REGISTRY_APNIC      }, // 150.5.64.0      - 150.9.215.255
 	{ 0x9609d800, 0x9609dfff, REGISTRY_ARIN       }, // 150.9.216.0     - 150.9.223.255
@@ -10746,8 +10983,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x97d28000, 0x97d2ffff, REGISTRY_APNIC      }, // 151.210.128.0   - 151.210.255.255
 	{ 0x97d30000, 0x97d4ffff, REGISTRY_RIPENCC    }, // 151.211.0.0     - 151.212.255.255
 	{ 0x97d50000, 0x97d7ffff, REGISTRY_ARIN       }, // 151.213.0.0     - 151.215.255.255
-	{ 0x97d80400, 0x97d804ff, REGISTRY_RIPENCC    }, // 151.216.4.0     - 151.216.4.255
-	{ 0x97d82000, 0x97d827ff, REGISTRY_RIPENCC    }, // 151.216.32.0    - 151.216.39.255
+	{ 0x97da0000, 0x97daffff, REGISTRY_RIPENCC    }, // 151.218.0.0     - 151.218.255.255
 	{ 0x97e00000, 0x97ffffff, REGISTRY_RIPENCC    }, // 151.224.0.0     - 151.255.255.255
 	{ 0x98000000, 0x9800ffff, REGISTRY_LACNIC     }, // 152.0.0.0       - 152.0.255.255
 	{ 0x98010000, 0x98203fff, REGISTRY_ARIN       }, // 152.1.0.0       - 152.32.63.255
@@ -10844,8 +11080,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x98d00000, 0x98e1ffff, REGISTRY_ARIN       }, // 152.208.0.0     - 152.225.255.255
 	{ 0x98e20000, 0x98e2ffff, REGISTRY_APNIC      }, // 152.226.0.0     - 152.226.255.255
 	{ 0x98e30000, 0x98e43fff, REGISTRY_ARIN       }, // 152.227.0.0     - 152.228.63.255
-	{ 0x98e44000, 0x98e45fff, REGISTRY_RIPENCC    }, // 152.228.64.0    - 152.228.95.255
-	{ 0x98e46000, 0x98e47fff, REGISTRY_ARIN       }, // 152.228.96.0    - 152.228.127.255
+	{ 0x98e44000, 0x98e46fff, REGISTRY_RIPENCC    }, // 152.228.64.0    - 152.228.111.255
+	{ 0x98e47000, 0x98e477ff, REGISTRY_RIPENCC    }, // 152.228.112.0   - 152.228.119.255
+	{ 0x98e47800, 0x98e47fff, REGISTRY_RIPENCC    }, // 152.228.120.0   - 152.228.127.255
 	{ 0x98e48000, 0x98e4ffff, REGISTRY_RIPENCC    }, // 152.228.128.0   - 152.228.255.255
 	{ 0x98e50000, 0x98e5ffff, REGISTRY_ARIN       }, // 152.229.0.0     - 152.229.255.255
 	{ 0x98e60000, 0x98e7ffff, REGISTRY_LACNIC     }, // 152.230.0.0     - 152.231.255.255
@@ -10855,14 +11092,18 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x98ea0000, 0x98ea3fff, REGISTRY_ARIN       }, // 152.234.0.0     - 152.234.63.255
 	{ 0x98ea4000, 0x98ea7fff, REGISTRY_LACNIC     }, // 152.234.64.0    - 152.234.127.255
 	{ 0x98ea8000, 0x98eaafff, REGISTRY_RIPENCC    }, // 152.234.128.0   - 152.234.175.255
-	{ 0x98eab000, 0x98eabfff, REGISTRY_LACNIC     }, // 152.234.176.0   - 152.234.191.255
+	{ 0x98eab000, 0x98eab7ff, REGISTRY_ARIN       }, // 152.234.176.0   - 152.234.183.255
+	{ 0x98eab800, 0x98eabfff, REGISTRY_LACNIC     }, // 152.234.184.0   - 152.234.191.255
 	{ 0x98eac000, 0x98eaffff, REGISTRY_RIPENCC    }, // 152.234.192.0   - 152.234.255.255
 	{ 0x98eb0000, 0x98eb7fff, REGISTRY_ARIN       }, // 152.235.0.0     - 152.235.127.255
 	{ 0x98eb8000, 0x98ebffff, REGISTRY_APNIC      }, // 152.235.128.0   - 152.235.255.255
 	{ 0x98ec0000, 0x98ecffff, REGISTRY_RIPENCC    }, // 152.236.0.0     - 152.236.255.255
-	{ 0x98ed0000, 0x98ed3fff, REGISTRY_LACNIC     }, // 152.237.0.0     - 152.237.63.255
+	{ 0x98ed0000, 0x98ed3fff, REGISTRY_ARIN       }, // 152.237.0.0     - 152.237.63.255
 	{ 0x98ed4000, 0x98ed5fff, REGISTRY_RIPENCC    }, // 152.237.64.0    - 152.237.95.255
-	{ 0x98ed6000, 0x98eddfff, REGISTRY_LACNIC     }, // 152.237.96.0    - 152.237.223.255
+	{ 0x98ed6000, 0x98edbfff, REGISTRY_ARIN       }, // 152.237.96.0    - 152.237.191.255
+	{ 0x98edc000, 0x98edcfff, REGISTRY_LACNIC     }, // 152.237.192.0   - 152.237.207.255
+	{ 0x98edd000, 0x98edd7ff, REGISTRY_ARIN       }, // 152.237.208.0   - 152.237.215.255
+	{ 0x98edd800, 0x98eddfff, REGISTRY_LACNIC     }, // 152.237.216.0   - 152.237.223.255
 	{ 0x98ede000, 0x98edffff, REGISTRY_RIPENCC    }, // 152.237.224.0   - 152.237.255.255
 	{ 0x98ee0000, 0x98eeffff, REGISTRY_ARIN       }, // 152.238.0.0     - 152.238.255.255
 	{ 0x98ef0000, 0x98ef6fff, REGISTRY_LACNIC     }, // 152.239.0.0     - 152.239.111.255
@@ -10890,8 +11131,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x99338000, 0x99339fff, REGISTRY_RIPENCC    }, // 153.51.128.0    - 153.51.159.255
 	{ 0x9933a000, 0x9933ffff, REGISTRY_RIPENCC    }, // 153.51.160.0    - 153.51.255.255
 	{ 0x99340000, 0x99343fff, REGISTRY_ARIN       }, // 153.52.0.0      - 153.52.63.255
-	{ 0x99344000, 0x99347fff, REGISTRY_RIPENCC    }, // 153.52.64.0     - 153.52.127.255
-	{ 0x99348000, 0x99349fff, REGISTRY_ARIN       }, // 153.52.128.0    - 153.52.159.255
+	{ 0x99344000, 0x99349fff, REGISTRY_RIPENCC    }, // 153.52.64.0     - 153.52.159.255
 	{ 0x9934a000, 0x9934bfff, REGISTRY_RIPENCC    }, // 153.52.160.0    - 153.52.191.255
 	{ 0x9934c000, 0x9934dfff, REGISTRY_RIPENCC    }, // 153.52.192.0    - 153.52.223.255
 	{ 0x9934e000, 0x9934ffff, REGISTRY_ARIN       }, // 153.52.224.0    - 153.52.255.255
@@ -10918,9 +11158,17 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x9938c800, 0x9938cdff, REGISTRY_RIPENCC    }, // 153.56.200.0    - 153.56.205.255
 	{ 0x9938ce00, 0x9938cfff, REGISTRY_RIPENCC    }, // 153.56.206.0    - 153.56.207.255
 	{ 0x9938d000, 0x9938d1ff, REGISTRY_RIPENCC    }, // 153.56.208.0    - 153.56.209.255
-	{ 0x9938d200, 0x9938e1ff, REGISTRY_RIPENCC    }, // 153.56.210.0    - 153.56.225.255
-	{ 0x9938e200, 0x9938e3ff, REGISTRY_RIPENCC    }, // 153.56.226.0    - 153.56.227.255
-	{ 0x9938e400, 0x9938ffff, REGISTRY_RIPENCC    }, // 153.56.228.0    - 153.56.255.255
+	{ 0x9938d200, 0x9938d3ff, REGISTRY_RIPENCC    }, // 153.56.210.0    - 153.56.211.255
+	{ 0x9938d400, 0x9938d7ff, REGISTRY_RIPENCC    }, // 153.56.212.0    - 153.56.215.255
+	{ 0x9938d800, 0x9938dfff, REGISTRY_RIPENCC    }, // 153.56.216.0    - 153.56.223.255
+	{ 0x9938e000, 0x9938e7ff, REGISTRY_RIPENCC    }, // 153.56.224.0    - 153.56.231.255
+	{ 0x9938e800, 0x9938f0ff, REGISTRY_RIPENCC    }, // 153.56.232.0    - 153.56.240.255
+	{ 0x9938f100, 0x9938f3ff, REGISTRY_RIPENCC    }, // 153.56.241.0    - 153.56.243.255
+	{ 0x9938f400, 0x9938f7ff, REGISTRY_RIPENCC    }, // 153.56.244.0    - 153.56.247.255
+	{ 0x9938f800, 0x9938f8ff, REGISTRY_RIPENCC    }, // 153.56.248.0    - 153.56.248.255
+	{ 0x9938f900, 0x9938faff, REGISTRY_RIPENCC    }, // 153.56.249.0    - 153.56.250.255
+	{ 0x9938fb00, 0x9938feff, REGISTRY_RIPENCC    }, // 153.56.251.0    - 153.56.254.255
+	{ 0x9938ff00, 0x9938ffff, REGISTRY_RIPENCC    }, // 153.56.255.0    - 153.56.255.255
 	{ 0x99390000, 0x9939ffff, REGISTRY_ARIN       }, // 153.57.0.0      - 153.57.255.255
 	{ 0x993a0000, 0x993affff, REGISTRY_RIPENCC    }, // 153.58.0.0      - 153.58.255.255
 	{ 0x993b0000, 0x993bffff, REGISTRY_RIPENCC    }, // 153.59.0.0      - 153.59.255.255
@@ -10931,7 +11179,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x993cc000, 0x993cffff, REGISTRY_RIPENCC    }, // 153.60.192.0    - 153.60.255.255
 	{ 0x993d0000, 0x993effff, REGISTRY_ARIN       }, // 153.61.0.0      - 153.62.255.255
 	{ 0x993f0000, 0x993fffff, REGISTRY_RIPENCC    }, // 153.63.0.0      - 153.63.255.255
-	{ 0x99400000, 0x994b2fff, REGISTRY_ARIN       }, // 153.64.0.0      - 153.75.47.255
+	{ 0x99400000, 0x99467fff, REGISTRY_ARIN       }, // 153.64.0.0      - 153.70.127.255
+	{ 0x99468000, 0x9946ffff, REGISTRY_RIPENCC    }, // 153.70.128.0    - 153.70.255.255
+	{ 0x99470000, 0x994b2fff, REGISTRY_ARIN       }, // 153.71.0.0      - 153.75.47.255
 	{ 0x994b3000, 0x994b3fff, REGISTRY_RIPENCC    }, // 153.75.48.0     - 153.75.63.255
 	{ 0x994b4000, 0x994b4fff, REGISTRY_ARIN       }, // 153.75.64.0     - 153.75.79.255
 	{ 0x994b5000, 0x994b5fff, REGISTRY_RIPENCC    }, // 153.75.80.0     - 153.75.95.255
@@ -10952,7 +11202,10 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x994cf400, 0x994cf7ff, REGISTRY_ARIN       }, // 153.76.244.0    - 153.76.247.255
 	{ 0x994cf800, 0x994cfbff, REGISTRY_APNIC      }, // 153.76.248.0    - 153.76.251.255
 	{ 0x994cfc00, 0x994cffff, REGISTRY_RIPENCC    }, // 153.76.252.0    - 153.76.255.255
-	{ 0x994d0000, 0x994f1fff, REGISTRY_ARIN       }, // 153.77.0.0      - 153.79.31.255
+	{ 0x994d0000, 0x994e7fff, REGISTRY_ARIN       }, // 153.77.0.0      - 153.78.127.255
+	{ 0x994e8000, 0x994effff, REGISTRY_RIPENCC    }, // 153.78.128.0    - 153.78.255.255
+	{ 0x994f0000, 0x994f07ff, REGISTRY_RIPENCC    }, // 153.79.0.0      - 153.79.7.255
+	{ 0x994f0800, 0x994f1fff, REGISTRY_ARIN       }, // 153.79.8.0      - 153.79.31.255
 	{ 0x994f2000, 0x994f3fff, REGISTRY_RIPENCC    }, // 153.79.32.0     - 153.79.63.255
 	{ 0x994f4000, 0x994f47ff, REGISTRY_ARIN       }, // 153.79.64.0     - 153.79.71.255
 	{ 0x994f4800, 0x994f4fff, REGISTRY_RIPENCC    }, // 153.79.72.0     - 153.79.79.255
@@ -10960,9 +11213,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x994f6000, 0x994f6fff, REGISTRY_ARIN       }, // 153.79.96.0     - 153.79.111.255
 	{ 0x994f7000, 0x994f7fff, REGISTRY_RIPENCC    }, // 153.79.112.0    - 153.79.127.255
 	{ 0x994f8000, 0x994f9fff, REGISTRY_RIPENCC    }, // 153.79.128.0    - 153.79.159.255
-	{ 0x994fa000, 0x994fa7ff, REGISTRY_ARIN       }, // 153.79.160.0    - 153.79.167.255
-	{ 0x994fa800, 0x994fafff, REGISTRY_RIPENCC    }, // 153.79.168.0    - 153.79.175.255
-	{ 0x994fb000, 0x994fb5ff, REGISTRY_RIPENCC    }, // 153.79.176.0    - 153.79.181.255
+	{ 0x994fa000, 0x994fa7ff, REGISTRY_APNIC      }, // 153.79.160.0    - 153.79.167.255
+	{ 0x994fa800, 0x994fb3ff, REGISTRY_RIPENCC    }, // 153.79.168.0    - 153.79.179.255
+	{ 0x994fb400, 0x994fb5ff, REGISTRY_RIPENCC    }, // 153.79.180.0    - 153.79.181.255
 	{ 0x994fb600, 0x994fdfff, REGISTRY_RIPENCC    }, // 153.79.182.0    - 153.79.223.255
 	{ 0x994fe000, 0x994fffff, REGISTRY_ARIN       }, // 153.79.224.0    - 153.79.255.255
 	{ 0x99500000, 0x9950b1ff, REGISTRY_RIPENCC    }, // 153.80.0.0      - 153.80.177.255
@@ -10980,7 +11233,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x99510000, 0x9957ffff, REGISTRY_ARIN       }, // 153.81.0.0      - 153.87.255.255
 	{ 0x99580000, 0x9958ffff, REGISTRY_RIPENCC    }, // 153.88.0.0      - 153.88.255.255
 	{ 0x99590000, 0x995bffff, REGISTRY_ARIN       }, // 153.89.0.0      - 153.91.255.255
-	{ 0x995c0000, 0x995c1bff, REGISTRY_RIPENCC    }, // 153.92.0.0      - 153.92.27.255
+	{ 0x995c0000, 0x995c0fff, REGISTRY_RIPENCC    }, // 153.92.0.0      - 153.92.15.255
+	{ 0x995c1000, 0x995c1bff, REGISTRY_RIPENCC    }, // 153.92.16.0     - 153.92.27.255
 	{ 0x995c1c00, 0x995c1fff, REGISTRY_RIPENCC    }, // 153.92.28.0     - 153.92.31.255
 	{ 0x995c2000, 0x995c2aff, REGISTRY_RIPENCC    }, // 153.92.32.0     - 153.92.42.255
 	{ 0x995c2b00, 0x995c2eff, REGISTRY_RIPENCC    }, // 153.92.43.0     - 153.92.46.255
@@ -10991,8 +11245,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x995c7c00, 0x995c7fff, REGISTRY_RIPENCC    }, // 153.92.124.0    - 153.92.127.255
 	{ 0x995c8000, 0x995c9fff, REGISTRY_RIPENCC    }, // 153.92.128.0    - 153.92.159.255
 	{ 0x995ca000, 0x995cbfff, REGISTRY_RIPENCC    }, // 153.92.160.0    - 153.92.191.255
-	{ 0x995cc000, 0x995ccfff, REGISTRY_RIPENCC    }, // 153.92.192.0    - 153.92.207.255
-	{ 0x995cd000, 0x995cffff, REGISTRY_RIPENCC    }, // 153.92.208.0    - 153.92.255.255
+	{ 0x995cc000, 0x995cdfff, REGISTRY_RIPENCC    }, // 153.92.192.0    - 153.92.223.255
+	{ 0x995ce000, 0x995cffff, REGISTRY_RIPENCC    }, // 153.92.224.0    - 153.92.255.255
 	{ 0x995d0000, 0x995dffff, REGISTRY_RIPENCC    }, // 153.93.0.0      - 153.93.255.255
 	{ 0x995e0000, 0x995e0fff, REGISTRY_RIPENCC    }, // 153.94.0.0      - 153.94.15.255
 	{ 0x995e1000, 0x995effff, REGISTRY_RIPENCC    }, // 153.94.16.0     - 153.94.255.255
@@ -11045,7 +11299,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x9a739c00, 0x9a74ffff, REGISTRY_AFRINIC    }, // 154.115.156.0   - 154.116.255.255
 	{ 0x9a754000, 0x9a76e7ff, REGISTRY_AFRINIC    }, // 154.117.64.0    - 154.118.231.255
 	{ 0x9a76f000, 0x9a76f7ff, REGISTRY_AFRINIC    }, // 154.118.240.0   - 154.118.247.255
-	{ 0x9a76fc00, 0x9a7f5fff, REGISTRY_AFRINIC    }, // 154.118.252.0   - 154.127.95.255
+	{ 0x9a76fc00, 0x9a7edfff, REGISTRY_AFRINIC    }, // 154.118.252.0   - 154.126.223.255
+	{ 0x9a7f0000, 0x9a7f5fff, REGISTRY_AFRINIC    }, // 154.127.0.0     - 154.127.95.255
 	{ 0x9a7f7000, 0x9b00ffff, REGISTRY_AFRINIC    }, // 154.127.112.0   - 155.0.255.255
 	{ 0x9b010000, 0x9b023fff, REGISTRY_ARIN       }, // 155.1.0.0       - 155.2.63.255
 	{ 0x9b024000, 0x9b02afff, REGISTRY_RIPENCC    }, // 155.2.64.0      - 155.2.175.255
@@ -11219,9 +11474,11 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x9c433000, 0x9c4337ff, REGISTRY_RIPENCC    }, // 156.67.48.0     - 156.67.55.255
 	{ 0x9c433800, 0x9c433bff, REGISTRY_RIPENCC    }, // 156.67.56.0     - 156.67.59.255
 	{ 0x9c433c00, 0x9c433cff, REGISTRY_ARIN       }, // 156.67.60.0     - 156.67.60.255
-	{ 0x9c433d00, 0x9c43c7ff, REGISTRY_RIPENCC    }, // 156.67.61.0     - 156.67.199.255
-	{ 0x9c43c800, 0x9c43cfff, REGISTRY_RIPENCC    }, // 156.67.200.0    - 156.67.207.255
-	{ 0x9c43d000, 0x9c43e7ff, REGISTRY_RIPENCC    }, // 156.67.208.0    - 156.67.231.255
+	{ 0x9c433d00, 0x9c433fff, REGISTRY_RIPENCC    }, // 156.67.61.0     - 156.67.63.255
+	{ 0x9c434000, 0x9c434fff, REGISTRY_RIPENCC    }, // 156.67.64.0     - 156.67.79.255
+	{ 0x9c435000, 0x9c43c7ff, REGISTRY_RIPENCC    }, // 156.67.80.0     - 156.67.199.255
+	{ 0x9c43c800, 0x9c43dfff, REGISTRY_RIPENCC    }, // 156.67.200.0    - 156.67.223.255
+	{ 0x9c43e000, 0x9c43e7ff, REGISTRY_RIPENCC    }, // 156.67.224.0    - 156.67.231.255
 	{ 0x9c43e800, 0x9c43efff, REGISTRY_RIPENCC    }, // 156.67.232.0    - 156.67.239.255
 	{ 0x9c43f000, 0x9c43ffff, REGISTRY_RIPENCC    }, // 156.67.240.0    - 156.67.255.255
 	{ 0x9c440000, 0x9c44ffff, REGISTRY_ARIN       }, // 156.68.0.0      - 156.68.255.255
@@ -11261,10 +11518,10 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x9d0ee000, 0x9d0ef7ff, REGISTRY_ARIN       }, // 157.14.224.0    - 157.14.247.255
 	{ 0x9d0ef800, 0x9d0f19ff, REGISTRY_APNIC      }, // 157.14.248.0    - 157.15.25.255
 	{ 0x9d0f1b00, 0x9d0fc4ff, REGISTRY_APNIC      }, // 157.15.27.0     - 157.15.196.255
-	{ 0x9d0fc600, 0x9d1407ff, REGISTRY_APNIC      }, // 157.15.198.0    - 157.20.7.255
+	{ 0x9d0fc600, 0x9d0fd4ff, REGISTRY_APNIC      }, // 157.15.198.0    - 157.15.212.255
+	{ 0x9d0fd600, 0x9d1407ff, REGISTRY_APNIC      }, // 157.15.214.0    - 157.20.7.255
 	{ 0x9d140a00, 0x9d1420ff, REGISTRY_APNIC      }, // 157.20.10.0     - 157.20.32.255
-	{ 0x9d142200, 0x9d1429ff, REGISTRY_APNIC      }, // 157.20.34.0     - 157.20.41.255
-	{ 0x9d142c00, 0x9d146dff, REGISTRY_APNIC      }, // 157.20.44.0     - 157.20.109.255
+	{ 0x9d142200, 0x9d146dff, REGISTRY_APNIC      }, // 157.20.34.0     - 157.20.109.255
 	{ 0x9d147000, 0x9d14f7ff, REGISTRY_APNIC      }, // 157.20.112.0    - 157.20.247.255
 	{ 0x9d14fa00, 0x9d14ffff, REGISTRY_APNIC      }, // 157.20.250.0    - 157.20.255.255
 	{ 0x9d150000, 0x9d15ffff, REGISTRY_ARIN       }, // 157.21.0.0      - 157.21.255.255
@@ -11423,7 +11680,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x9de30000, 0x9de3ffff, REGISTRY_APNIC      }, // 157.227.0.0     - 157.227.255.255
 	{ 0x9de40000, 0x9de40fff, REGISTRY_RIPENCC    }, // 157.228.0.0     - 157.228.15.255
 	{ 0x9de41000, 0x9de41fff, REGISTRY_RIPENCC    }, // 157.228.16.0    - 157.228.31.255
-	{ 0x9de42000, 0x9de46fff, REGISTRY_RIPENCC    }, // 157.228.32.0    - 157.228.111.255
+	{ 0x9de42000, 0x9de447ff, REGISTRY_RIPENCC    }, // 157.228.32.0    - 157.228.71.255
+	{ 0x9de44800, 0x9de45fff, REGISTRY_RIPENCC    }, // 157.228.72.0    - 157.228.95.255
+	{ 0x9de46000, 0x9de46fff, REGISTRY_RIPENCC    }, // 157.228.96.0    - 157.228.111.255
 	{ 0x9de47000, 0x9de47fff, REGISTRY_RIPENCC    }, // 157.228.112.0   - 157.228.127.255
 	{ 0x9de48000, 0x9de4ffff, REGISTRY_RIPENCC    }, // 157.228.128.0   - 157.228.255.255
 	{ 0x9de50000, 0x9de6ffff, REGISTRY_ARIN       }, // 157.229.0.0     - 157.230.255.255
@@ -11479,7 +11738,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x9e3e8000, 0x9e3fffff, REGISTRY_ARIN       }, // 158.62.128.0    - 158.63.255.255
 	{ 0x9e400000, 0x9e40ffff, REGISTRY_RIPENCC    }, // 158.64.0.0      - 158.64.255.255
 	{ 0x9e410000, 0x9e41ffff, REGISTRY_ARIN       }, // 158.65.0.0      - 158.65.255.255
-	{ 0x9e420000, 0x9e43ffff, REGISTRY_RIPENCC    }, // 158.66.0.0      - 158.67.255.255
+	{ 0x9e420000, 0x9e42ffff, REGISTRY_RIPENCC    }, // 158.66.0.0      - 158.66.255.255
+	{ 0x9e430000, 0x9e43ffff, REGISTRY_RIPENCC    }, // 158.67.0.0      - 158.67.255.255
 	{ 0x9e440000, 0x9e4affff, REGISTRY_ARIN       }, // 158.68.0.0      - 158.74.255.255
 	{ 0x9e4b0000, 0x9e4bffff, REGISTRY_RIPENCC    }, // 158.75.0.0      - 158.75.255.255
 	{ 0x9e4c0000, 0x9e4effff, REGISTRY_ARIN       }, // 158.76.0.0      - 158.78.255.255
@@ -11503,7 +11763,15 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x9e5ed900, 0x9e5eddff, REGISTRY_RIPENCC    }, // 158.94.217.0    - 158.94.221.255
 	{ 0x9e5ede00, 0x9e5edeff, REGISTRY_RIPENCC    }, // 158.94.222.0    - 158.94.222.255
 	{ 0x9e5edf00, 0x9e5effff, REGISTRY_RIPENCC    }, // 158.94.223.0    - 158.94.255.255
-	{ 0x9e5f0000, 0x9e60ffff, REGISTRY_ARIN       }, // 158.95.0.0      - 158.96.255.255
+	{ 0x9e5f0000, 0x9e5f51ff, REGISTRY_ARIN       }, // 158.95.0.0      - 158.95.81.255
+	{ 0x9e5f5200, 0x9e5f53ff, REGISTRY_RIPENCC    }, // 158.95.82.0     - 158.95.83.255
+	{ 0x9e5f5400, 0x9e5f59ff, REGISTRY_ARIN       }, // 158.95.84.0     - 158.95.89.255
+	{ 0x9e5f5a00, 0x9e5f5bff, REGISTRY_RIPENCC    }, // 158.95.90.0     - 158.95.91.255
+	{ 0x9e5f5c00, 0x9e5f6bff, REGISTRY_ARIN       }, // 158.95.92.0     - 158.95.107.255
+	{ 0x9e5f6c00, 0x9e5f6dff, REGISTRY_RIPENCC    }, // 158.95.108.0    - 158.95.109.255
+	{ 0x9e5f6e00, 0x9e5f8fff, REGISTRY_ARIN       }, // 158.95.110.0    - 158.95.143.255
+	{ 0x9e5f9000, 0x9e5f91ff, REGISTRY_RIPENCC    }, // 158.95.144.0    - 158.95.145.255
+	{ 0x9e5f9200, 0x9e60ffff, REGISTRY_ARIN       }, // 158.95.146.0    - 158.96.255.255
 	{ 0x9e610000, 0x9e61ffff, REGISTRY_LACNIC     }, // 158.97.0.0      - 158.97.255.255
 	{ 0x9e620000, 0x9e62ffff, REGISTRY_ARIN       }, // 158.98.0.0      - 158.98.255.255
 	{ 0x9e630000, 0x9e63ffff, REGISTRY_RIPENCC    }, // 158.99.0.0      - 158.99.255.255
@@ -11743,7 +12011,12 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x9fc40000, 0x9fc4ffff, REGISTRY_APNIC      }, // 159.196.0.0     - 159.196.255.255
 	{ 0x9fc50000, 0x9fc5ffff, REGISTRY_RIPENCC    }, // 159.197.0.0     - 159.197.255.255
 	{ 0x9fc60000, 0x9fc7ffff, REGISTRY_ARIN       }, // 159.198.0.0     - 159.199.255.255
-	{ 0x9fc80000, 0x9fc8d2ff, REGISTRY_RIPENCC    }, // 159.200.0.0     - 159.200.210.255
+	{ 0x9fc80000, 0x9fc81fff, REGISTRY_RIPENCC    }, // 159.200.0.0     - 159.200.31.255
+	{ 0x9fc82000, 0x9fc84fff, REGISTRY_RIPENCC    }, // 159.200.32.0    - 159.200.79.255
+	{ 0x9fc85000, 0x9fc85fff, REGISTRY_RIPENCC    }, // 159.200.80.0    - 159.200.95.255
+	{ 0x9fc86000, 0x9fc87fff, REGISTRY_RIPENCC    }, // 159.200.96.0    - 159.200.127.255
+	{ 0x9fc88000, 0x9fc8c8ff, REGISTRY_RIPENCC    }, // 159.200.128.0   - 159.200.200.255
+	{ 0x9fc8c900, 0x9fc8d2ff, REGISTRY_RIPENCC    }, // 159.200.201.0   - 159.200.210.255
 	{ 0x9fc8d300, 0x9fc8d3ff, REGISTRY_RIPENCC    }, // 159.200.211.0   - 159.200.211.255
 	{ 0x9fc8d400, 0x9fc8e3ff, REGISTRY_RIPENCC    }, // 159.200.212.0   - 159.200.227.255
 	{ 0x9fc8e400, 0x9fc8e7ff, REGISTRY_RIPENCC    }, // 159.200.228.0   - 159.200.231.255
@@ -11753,7 +12026,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0x9fc8ee00, 0x9fc8eeff, REGISTRY_RIPENCC    }, // 159.200.238.0   - 159.200.238.255
 	{ 0x9fc8ef00, 0x9fc8efff, REGISTRY_RIPENCC    }, // 159.200.239.0   - 159.200.239.255
 	{ 0x9fc8f000, 0x9fc8f7ff, REGISTRY_RIPENCC    }, // 159.200.240.0   - 159.200.247.255
-	{ 0x9fc8f800, 0x9fc8ffff, REGISTRY_RIPENCC    }, // 159.200.248.0   - 159.200.255.255
+	{ 0x9fc8f800, 0x9fc8fdff, REGISTRY_RIPENCC    }, // 159.200.248.0   - 159.200.253.255
+	{ 0x9fc8fe00, 0x9fc8feff, REGISTRY_RIPENCC    }, // 159.200.254.0   - 159.200.254.255
+	{ 0x9fc8ff00, 0x9fc8ffff, REGISTRY_RIPENCC    }, // 159.200.255.0   - 159.200.255.255
 	{ 0x9fc90000, 0x9fccffff, REGISTRY_ARIN       }, // 159.201.0.0     - 159.204.255.255
 	{ 0x9fcd0000, 0x9fcdffff, REGISTRY_RIPENCC    }, // 159.205.0.0     - 159.205.255.255
 	{ 0x9fce0000, 0x9fceffff, REGISTRY_ARIN       }, // 159.206.0.0     - 159.206.255.255
@@ -11851,7 +12126,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xa0146c00, 0xa0146fff, REGISTRY_RIPENCC    }, // 160.20.108.0    - 160.20.111.255
 	{ 0xa0147000, 0xa01473ff, REGISTRY_AFRINIC    }, // 160.20.112.0    - 160.20.115.255
 	{ 0xa0147400, 0xa01475ff, REGISTRY_APNIC      }, // 160.20.116.0    - 160.20.117.255
-	{ 0xa0147800, 0xa0148fff, REGISTRY_APNIC      }, // 160.20.120.0    - 160.20.143.255
+	{ 0xa0147800, 0xa0148dff, REGISTRY_APNIC      }, // 160.20.120.0    - 160.20.141.255
+	{ 0xa0148f00, 0xa0148fff, REGISTRY_APNIC      }, // 160.20.143.0    - 160.20.143.255
 	{ 0xa0149000, 0xa0149fff, REGISTRY_RIPENCC    }, // 160.20.144.0    - 160.20.159.255
 	{ 0xa014a000, 0xa014cfff, REGISTRY_LACNIC     }, // 160.20.160.0    - 160.20.207.255
 	{ 0xa014d000, 0xa014d3ff, REGISTRY_ARIN       }, // 160.20.208.0    - 160.20.211.255
@@ -11885,9 +12161,14 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xa015a000, 0xa015a7ff, REGISTRY_APNIC      }, // 160.21.160.0    - 160.21.167.255
 	{ 0xa015a800, 0xa015afff, REGISTRY_RIPENCC    }, // 160.21.168.0    - 160.21.175.255
 	{ 0xa015b000, 0xa0166fff, REGISTRY_APNIC      }, // 160.21.176.0    - 160.22.111.255
-	{ 0xa0167200, 0xa0190dff, REGISTRY_APNIC      }, // 160.22.114.0    - 160.25.13.255
+	{ 0xa0167200, 0xa0169aff, REGISTRY_APNIC      }, // 160.22.114.0    - 160.22.154.255
+	{ 0xa0169c00, 0xa016a5ff, REGISTRY_APNIC      }, // 160.22.156.0    - 160.22.165.255
+	{ 0xa016a800, 0xa01906ff, REGISTRY_APNIC      }, // 160.22.168.0    - 160.25.6.255
+	{ 0xa0190800, 0xa0190dff, REGISTRY_APNIC      }, // 160.25.8.0      - 160.25.13.255
 	{ 0xa0191000, 0xa01965ff, REGISTRY_APNIC      }, // 160.25.16.0     - 160.25.101.255
-	{ 0xa0196800, 0xa01ec9ff, REGISTRY_APNIC      }, // 160.25.104.0    - 160.30.201.255
+	{ 0xa0196800, 0xa01e1dff, REGISTRY_APNIC      }, // 160.25.104.0    - 160.30.29.255
+	{ 0xa01e2000, 0xa01e3fff, REGISTRY_APNIC      }, // 160.30.32.0     - 160.30.63.255
+	{ 0xa01e4200, 0xa01ec9ff, REGISTRY_APNIC      }, // 160.30.66.0     - 160.30.201.255
 	{ 0xa01ecb00, 0xa01ef9ff, REGISTRY_APNIC      }, // 160.30.203.0    - 160.30.249.255
 	{ 0xa01efc00, 0xa01effff, REGISTRY_APNIC      }, // 160.30.252.0    - 160.30.255.255
 	{ 0xa01f0000, 0xa020afff, REGISTRY_ARIN       }, // 160.31.0.0      - 160.32.175.255
@@ -11965,9 +12246,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xa0ca8400, 0xa0ca87ff, REGISTRY_RIPENCC    }, // 160.202.132.0   - 160.202.135.255
 	{ 0xa0ca8800, 0xa0ca9bff, REGISTRY_APNIC      }, // 160.202.136.0   - 160.202.155.255
 	{ 0xa0ca9c00, 0xa0ca9fff, REGISTRY_RIPENCC    }, // 160.202.156.0   - 160.202.159.255
-	{ 0xa0caa000, 0xa0cab3ff, REGISTRY_APNIC      }, // 160.202.160.0   - 160.202.179.255
-	{ 0xa0cac000, 0xa0cacfff, REGISTRY_APNIC      }, // 160.202.192.0   - 160.202.207.255
-	{ 0xa0cad400, 0xa0ccffff, REGISTRY_APNIC      }, // 160.202.212.0   - 160.204.255.255
+	{ 0xa0caa000, 0xa0ccffff, REGISTRY_APNIC      }, // 160.202.160.0   - 160.204.255.255
 	{ 0xa0cd0000, 0xa0cdffff, REGISTRY_ARIN       }, // 160.205.0.0     - 160.205.255.255
 	{ 0xa0ce0000, 0xa0ceffff, REGISTRY_APNIC      }, // 160.206.0.0     - 160.206.255.255
 	{ 0xa0cf0000, 0xa0cfffff, REGISTRY_RIPENCC    }, // 160.207.0.0     - 160.207.255.255
@@ -11998,7 +12277,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xa0da0000, 0xa0dbffff, REGISTRY_RIPENCC    }, // 160.218.0.0     - 160.219.255.255
 	{ 0xa0dc0000, 0xa0dcffff, REGISTRY_RIPENCC    }, // 160.220.0.0     - 160.220.255.255
 	{ 0xa0dd0000, 0xa0ddffff, REGISTRY_ARIN       }, // 160.221.0.0     - 160.221.255.255
-	{ 0xa0de0000, 0xa0dec1ff, REGISTRY_APNIC      }, // 160.222.0.0     - 160.222.193.255
+	{ 0xa0de0000, 0xa0dea7ff, REGISTRY_APNIC      }, // 160.222.0.0     - 160.222.167.255
+	{ 0xa0dea800, 0xa0deafff, REGISTRY_RIPENCC    }, // 160.222.168.0   - 160.222.175.255
+	{ 0xa0deb000, 0xa0dec1ff, REGISTRY_APNIC      }, // 160.222.176.0   - 160.222.193.255
 	{ 0xa0dec200, 0xa0dec3ff, REGISTRY_RIPENCC    }, // 160.222.194.0   - 160.222.195.255
 	{ 0xa0dec400, 0xa0deffff, REGISTRY_APNIC      }, // 160.222.196.0   - 160.222.255.255
 	{ 0xa0df0000, 0xa0dfb3ff, REGISTRY_ARIN       }, // 160.223.0.0     - 160.223.179.255
@@ -12190,6 +12471,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xa18d0000, 0xa18dffff, REGISTRY_ARIN       }, // 161.141.0.0     - 161.141.255.255
 	{ 0xa18e0000, 0xa18fffff, REGISTRY_APNIC      }, // 161.142.0.0     - 161.143.255.255
 	{ 0xa1900000, 0xa1915fff, REGISTRY_ARIN       }, // 161.144.0.0     - 161.145.95.255
+	{ 0xa1916000, 0xa19167ff, REGISTRY_APNIC      }, // 161.145.96.0    - 161.145.103.255
 	{ 0xa1916800, 0xa191a7ff, REGISTRY_ARIN       }, // 161.145.104.0   - 161.145.167.255
 	{ 0xa191a800, 0xa191afff, REGISTRY_RIPENCC    }, // 161.145.168.0   - 161.145.175.255
 	{ 0xa191b000, 0xa191ffff, REGISTRY_ARIN       }, // 161.145.176.0   - 161.145.255.255
@@ -12247,7 +12529,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xa2047800, 0xa204ffff, REGISTRY_APNIC      }, // 162.4.120.0     - 162.4.255.255
 	{ 0xa2050000, 0xa20ad1ff, REGISTRY_ARIN       }, // 162.5.0.0       - 162.10.209.255
 	{ 0xa20ad200, 0xa20ad2ff, REGISTRY_RIPENCC    }, // 162.10.210.0    - 162.10.210.255
-	{ 0xa20ad300, 0xa20affff, REGISTRY_ARIN       }, // 162.10.211.0    - 162.10.255.255
+	{ 0xa20ad300, 0xa20ae1ff, REGISTRY_ARIN       }, // 162.10.211.0    - 162.10.225.255
+	{ 0xa20ae200, 0xa20ae2ff, REGISTRY_RIPENCC    }, // 162.10.226.0    - 162.10.226.255
+	{ 0xa20ae300, 0xa20affff, REGISTRY_ARIN       }, // 162.10.227.0    - 162.10.255.255
 	{ 0xa20b0000, 0xa20bffff, REGISTRY_RIPENCC    }, // 162.11.0.0      - 162.11.255.255
 	{ 0xa20c0000, 0xa20cc3ff, REGISTRY_ARIN       }, // 162.12.0.0      - 162.12.195.255
 	{ 0xa20cc400, 0xa20cc7ff, REGISTRY_LACNIC     }, // 162.12.196.0    - 162.12.199.255
@@ -12274,7 +12558,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xa221c800, 0xa221d7ff, REGISTRY_RIPENCC    }, // 162.33.200.0    - 162.33.215.255
 	{ 0xa221d800, 0xa221e3ff, REGISTRY_ARIN       }, // 162.33.216.0    - 162.33.227.255
 	{ 0xa221e400, 0xa221e5ff, REGISTRY_RIPENCC    }, // 162.33.228.0    - 162.33.229.255
-	{ 0xa221e600, 0xa223dfff, REGISTRY_ARIN       }, // 162.33.230.0    - 162.35.223.255
+	{ 0xa221e600, 0xa2233fff, REGISTRY_ARIN       }, // 162.33.230.0    - 162.35.63.255
+	{ 0xa2234000, 0xa2235fff, REGISTRY_APNIC      }, // 162.35.64.0     - 162.35.95.255
+	{ 0xa2236000, 0xa223dfff, REGISTRY_ARIN       }, // 162.35.96.0     - 162.35.223.255
 	{ 0xa223e000, 0xa223ffff, REGISTRY_RIPENCC    }, // 162.35.224.0    - 162.35.255.255
 	{ 0xa2240000, 0xa225ffff, REGISTRY_ARIN       }, // 162.36.0.0      - 162.37.255.255
 	{ 0xa2260000, 0xa226ffff, REGISTRY_RIPENCC    }, // 162.38.0.0      - 162.38.255.255
@@ -12315,7 +12601,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xa2d01000, 0xa2d010ff, REGISTRY_RIPENCC    }, // 162.208.16.0    - 162.208.16.255
 	{ 0xa2d01100, 0xa2d033ff, REGISTRY_ARIN       }, // 162.208.17.0    - 162.208.51.255
 	{ 0xa2d03400, 0xa2d037ff, REGISTRY_RIPENCC    }, // 162.208.52.0    - 162.208.55.255
-	{ 0xa2d03800, 0xa2d367ff, REGISTRY_ARIN       }, // 162.208.56.0    - 162.211.103.255
+	{ 0xa2d03800, 0xa2d07dff, REGISTRY_ARIN       }, // 162.208.56.0    - 162.208.125.255
+	{ 0xa2d07e00, 0xa2d07fff, REGISTRY_RIPENCC    }, // 162.208.126.0   - 162.208.127.255
+	{ 0xa2d08000, 0xa2d367ff, REGISTRY_ARIN       }, // 162.208.128.0   - 162.211.103.255
 	{ 0xa2d36800, 0xa2d36bff, REGISTRY_RIPENCC    }, // 162.211.104.0   - 162.211.107.255
 	{ 0xa2d36c00, 0xa2d4a7ff, REGISTRY_ARIN       }, // 162.211.108.0   - 162.212.167.255
 	{ 0xa2d4a800, 0xa2d4afff, REGISTRY_RIPENCC    }, // 162.212.168.0   - 162.212.175.255
@@ -12406,10 +12694,13 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xa32f6800, 0xa32f6bff, REGISTRY_RIPENCC    }, // 163.47.104.0    - 163.47.107.255
 	{ 0xa32f6c00, 0xa32fb3ff, REGISTRY_APNIC      }, // 163.47.108.0    - 163.47.179.255
 	{ 0xa32fb400, 0xa32fb7ff, REGISTRY_ARIN       }, // 163.47.180.0    - 163.47.183.255
-	{ 0xa32fb800, 0xa3346aff, REGISTRY_APNIC      }, // 163.47.184.0    - 163.52.106.255
+	{ 0xa32fb800, 0xa33445ff, REGISTRY_APNIC      }, // 163.47.184.0    - 163.52.69.255
+	{ 0xa3344700, 0xa3346aff, REGISTRY_APNIC      }, // 163.52.71.0     - 163.52.106.255
 	{ 0xa3346c00, 0xa33485ff, REGISTRY_APNIC      }, // 163.52.108.0    - 163.52.133.255
 	{ 0xa3348700, 0xa334adff, REGISTRY_APNIC      }, // 163.52.135.0    - 163.52.173.255
-	{ 0xa334af00, 0xa334dfff, REGISTRY_APNIC      }, // 163.52.175.0    - 163.52.223.255
+	{ 0xa334af00, 0xa334baff, REGISTRY_APNIC      }, // 163.52.175.0    - 163.52.186.255
+	{ 0xa334bc00, 0xa334bfff, REGISTRY_APNIC      }, // 163.52.188.0    - 163.52.191.255
+	{ 0xa334c100, 0xa334dfff, REGISTRY_APNIC      }, // 163.52.193.0    - 163.52.223.255
 	{ 0xa334e100, 0xa33519ff, REGISTRY_APNIC      }, // 163.52.225.0    - 163.53.25.255
 	{ 0xa3351a00, 0xa3351bff, REGISTRY_RIPENCC    }, // 163.53.26.0     - 163.53.27.255
 	{ 0xa3351c00, 0xa335d3ff, REGISTRY_APNIC      }, // 163.53.28.0     - 163.53.211.255
@@ -12419,6 +12710,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xa33d0c00, 0xa33d9fff, REGISTRY_APNIC      }, // 163.61.12.0     - 163.61.159.255
 	{ 0xa33da040, 0xa33da0bf, REGISTRY_APNIC      }, // 163.61.160.64   - 163.61.160.191
 	{ 0xa33da100, 0xa33da1bf, REGISTRY_APNIC      }, // 163.61.161.0    - 163.61.161.191
+	{ 0xa33da200, 0xa33da27f, REGISTRY_APNIC      }, // 163.61.162.0    - 163.61.162.127
 	{ 0xa33db000, 0xa33dc1ff, REGISTRY_APNIC      }, // 163.61.176.0    - 163.61.193.255
 	{ 0xa33dc300, 0xa33dccff, REGISTRY_APNIC      }, // 163.61.195.0    - 163.61.204.255
 	{ 0xa33dce00, 0xa33df9ff, REGISTRY_APNIC      }, // 163.61.206.0    - 163.61.249.255
@@ -12433,19 +12725,20 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xa3790000, 0xa379ffff, REGISTRY_AFRINIC    }, // 163.121.0.0     - 163.121.255.255
 	{ 0xa37a0000, 0xa37affff, REGISTRY_APNIC      }, // 163.122.0.0     - 163.122.255.255
 	{ 0xa37b0000, 0xa37bbfff, REGISTRY_ARIN       }, // 163.123.0.0     - 163.123.191.255
-	{ 0xa37bc000, 0xa37bc0ff, REGISTRY_RIPENCC    }, // 163.123.192.0   - 163.123.192.255
-	{ 0xa37bc100, 0xa37bc1ff, REGISTRY_ARIN       }, // 163.123.193.0   - 163.123.193.255
-	{ 0xa37bc200, 0xa37bc2ff, REGISTRY_RIPENCC    }, // 163.123.194.0   - 163.123.194.255
-	{ 0xa37bc300, 0xa37cffff, REGISTRY_ARIN       }, // 163.123.195.0   - 163.124.255.255
+	{ 0xa37bc000, 0xa37bc3ff, REGISTRY_RIPENCC    }, // 163.123.192.0   - 163.123.195.255
+	{ 0xa37bc400, 0xa37cffff, REGISTRY_ARIN       }, // 163.123.196.0   - 163.124.255.255
 	{ 0xa37d0000, 0xa37dffff, REGISTRY_APNIC      }, // 163.125.0.0     - 163.125.255.255
 	{ 0xa37e0000, 0xa37effff, REGISTRY_ARIN       }, // 163.126.0.0     - 163.126.255.255
 	{ 0xa37f0000, 0xa38025ff, REGISTRY_APNIC      }, // 163.127.0.0     - 163.128.37.255
-	{ 0xa3802700, 0xa380ffff, REGISTRY_APNIC      }, // 163.128.39.0    - 163.128.255.255
+	{ 0xa3802700, 0xa38077ff, REGISTRY_APNIC      }, // 163.128.39.0    - 163.128.119.255
+	{ 0xa3807a00, 0xa380ffff, REGISTRY_APNIC      }, // 163.128.122.0   - 163.128.255.255
 	{ 0xa3810000, 0xa381ffff, REGISTRY_ARIN       }, // 163.129.0.0     - 163.129.255.255
 	{ 0xa3820000, 0xa395ffff, REGISTRY_APNIC      }, // 163.130.0.0     - 163.149.255.255
 	{ 0xa3960000, 0xa397ffff, REGISTRY_ARIN       }, // 163.150.0.0     - 163.151.255.255
 	{ 0xa3980000, 0xa398ffff, REGISTRY_APNIC      }, // 163.152.0.0     - 163.152.255.255
-	{ 0xa3990000, 0xa39bffff, REGISTRY_ARIN       }, // 163.153.0.0     - 163.155.255.255
+	{ 0xa3990000, 0xa399ffff, REGISTRY_ARIN       }, // 163.153.0.0     - 163.153.255.255
+	{ 0xa39a0000, 0xa39affff, REGISTRY_RIPENCC    }, // 163.154.0.0     - 163.154.255.255
+	{ 0xa39b0000, 0xa39bffff, REGISTRY_ARIN       }, // 163.155.0.0     - 163.155.255.255
 	{ 0xa39c0000, 0xa39dffff, REGISTRY_RIPENCC    }, // 163.156.0.0     - 163.157.255.255
 	{ 0xa39e0000, 0xa39effff, REGISTRY_ARIN       }, // 163.158.0.0     - 163.158.255.255
 	{ 0xa39f0000, 0xa3a1ffff, REGISTRY_RIPENCC    }, // 163.159.0.0     - 163.161.255.255
@@ -12478,7 +12771,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xa3e30a00, 0xa3e385ff, REGISTRY_APNIC      }, // 163.227.10.0    - 163.227.133.255
 	{ 0xa3e38700, 0xa3e3b5ff, REGISTRY_APNIC      }, // 163.227.135.0   - 163.227.181.255
 	{ 0xa3e3b700, 0xa3e3ebff, REGISTRY_APNIC      }, // 163.227.183.0   - 163.227.235.255
-	{ 0xa3e3ee00, 0xa3e5ffff, REGISTRY_APNIC      }, // 163.227.238.0   - 163.229.255.255
+	{ 0xa3e3ee00, 0xa3e3eeff, REGISTRY_APNIC      }, // 163.227.238.0   - 163.227.238.255
+	{ 0xa3e3f100, 0xa3e5ffff, REGISTRY_APNIC      }, // 163.227.241.0   - 163.229.255.255
 	{ 0xa3e60000, 0xa3e7ffff, REGISTRY_ARIN       }, // 163.230.0.0     - 163.231.255.255
 	{ 0xa3e80000, 0xa3e9ffff, REGISTRY_APNIC      }, // 163.232.0.0     - 163.233.255.255
 	{ 0xa3ea0000, 0xa3eeffff, REGISTRY_ARIN       }, // 163.234.0.0     - 163.238.255.255
@@ -12498,7 +12792,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xa4000000, 0xa400ffff, REGISTRY_RIPENCC    }, // 164.0.0.0       - 164.0.255.255
 	{ 0xa4010000, 0xa40fffff, REGISTRY_RIPENCC    }, // 164.1.0.0       - 164.15.255.255
 	{ 0xa4100000, 0xa423ffff, REGISTRY_RIPENCC    }, // 164.16.0.0      - 164.35.255.255
-	{ 0xa4240000, 0xa425bfff, REGISTRY_RIPENCC    }, // 164.36.0.0      - 164.37.191.255
+	{ 0xa4240000, 0xa42533ff, REGISTRY_RIPENCC    }, // 164.36.0.0      - 164.37.51.255
+	{ 0xa4253400, 0xa42537ff, REGISTRY_RIPENCC    }, // 164.37.52.0     - 164.37.55.255
+	{ 0xa4253800, 0xa425bfff, REGISTRY_RIPENCC    }, // 164.37.56.0     - 164.37.191.255
 	{ 0xa425c000, 0xa425ffff, REGISTRY_RIPENCC    }, // 164.37.192.0    - 164.37.255.255
 	{ 0xa4260000, 0xa426ffff, REGISTRY_RIPENCC    }, // 164.38.0.0      - 164.38.255.255
 	{ 0xa4270000, 0xa4277fff, REGISTRY_RIPENCC    }, // 164.39.0.0      - 164.39.127.255
@@ -12589,8 +12885,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xa4a10000, 0xa4a2ffff, REGISTRY_APNIC      }, // 164.161.0.0     - 164.162.255.255
 	{ 0xa4a30000, 0xa4a36bff, REGISTRY_LACNIC     }, // 164.163.0.0     - 164.163.107.255
 	{ 0xa4a36c00, 0xa4a36fff, REGISTRY_ARIN       }, // 164.163.108.0   - 164.163.111.255
-	{ 0xa4a37000, 0xa4a3f2ff, REGISTRY_LACNIC     }, // 164.163.112.0   - 164.163.242.255
-	{ 0xa4a3f400, 0xa4a3ffff, REGISTRY_LACNIC     }, // 164.163.244.0   - 164.163.255.255
+	{ 0xa4a37000, 0xa4a3ffff, REGISTRY_LACNIC     }, // 164.163.112.0   - 164.163.255.255
 	{ 0xa4a40000, 0xa4a4ffff, REGISTRY_APNIC      }, // 164.164.0.0     - 164.164.255.255
 	{ 0xa4a50000, 0xa4b0ffff, REGISTRY_ARIN       }, // 164.165.0.0     - 164.176.255.255
 	{ 0xa4b10000, 0xa4b1ffff, REGISTRY_RIPENCC    }, // 164.177.0.0     - 164.177.255.255
@@ -12656,10 +12951,11 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xa563fa00, 0xa5649fff, REGISTRY_APNIC      }, // 165.99.250.0    - 165.100.159.255
 	{ 0xa564a000, 0xa564afff, REGISTRY_ARIN       }, // 165.100.160.0   - 165.100.175.255
 	{ 0xa564b000, 0xa56505ff, REGISTRY_APNIC      }, // 165.100.176.0   - 165.101.5.255
-	{ 0xa5650700, 0xa5653dff, REGISTRY_APNIC      }, // 165.101.7.0     - 165.101.61.255
-	{ 0xa5654000, 0xa56547ff, REGISTRY_APNIC      }, // 165.101.64.0    - 165.101.71.255
+	{ 0xa5650700, 0xa56547ff, REGISTRY_APNIC      }, // 165.101.7.0     - 165.101.71.255
 	{ 0xa5654900, 0xa5658dff, REGISTRY_APNIC      }, // 165.101.73.0    - 165.101.141.255
-	{ 0xa5658f00, 0xa565c3ff, REGISTRY_APNIC      }, // 165.101.143.0   - 165.101.195.255
+	{ 0xa5658f00, 0xa565afff, REGISTRY_APNIC      }, // 165.101.143.0   - 165.101.175.255
+	{ 0xa565b200, 0xa565baff, REGISTRY_APNIC      }, // 165.101.178.0   - 165.101.186.255
+	{ 0xa565bc00, 0xa565c3ff, REGISTRY_APNIC      }, // 165.101.188.0   - 165.101.195.255
 	{ 0xa565c700, 0xa566ffff, REGISTRY_APNIC      }, // 165.101.199.0   - 165.102.255.255
 	{ 0xa5670000, 0xa56bffff, REGISTRY_ARIN       }, // 165.103.0.0     - 165.107.255.255
 	{ 0xa56c0000, 0xa56cffff, REGISTRY_APNIC      }, // 165.108.0.0     - 165.108.255.255
@@ -12682,8 +12978,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xa5ab0000, 0xa5ab7fff, REGISTRY_RIPENCC    }, // 165.171.0.0     - 165.171.127.255
 	{ 0xa5ab8000, 0xa5acffff, REGISTRY_ARIN       }, // 165.171.128.0   - 165.172.255.255
 	{ 0xa5ad0000, 0xa5ad3fff, REGISTRY_APNIC      }, // 165.173.0.0     - 165.173.63.255
-	{ 0xa5ad4000, 0xa5ad9fff, REGISTRY_ARIN       }, // 165.173.64.0    - 165.173.159.255
-	{ 0xa5ada000, 0xa5ada3ff, REGISTRY_APNIC      }, // 165.173.160.0   - 165.173.163.255
+	{ 0xa5ad4000, 0xa5ad97ff, REGISTRY_ARIN       }, // 165.173.64.0    - 165.173.151.255
+	{ 0xa5ad9800, 0xa5ada3ff, REGISTRY_APNIC      }, // 165.173.152.0   - 165.173.163.255
 	{ 0xa5ada400, 0xa5adb7ff, REGISTRY_ARIN       }, // 165.173.164.0   - 165.173.183.255
 	{ 0xa5adb800, 0xa5adb9ff, REGISTRY_APNIC      }, // 165.173.184.0   - 165.173.185.255
 	{ 0xa5adba00, 0xa5adbdff, REGISTRY_ARIN       }, // 165.173.186.0   - 165.173.189.255
@@ -12734,7 +13030,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xa6080000, 0xa60fffff, REGISTRY_RIPENCC    }, // 166.8.0.0       - 166.15.255.255
 	{ 0xa6100000, 0xa6317fff, REGISTRY_ARIN       }, // 166.16.0.0      - 166.49.127.255
 	{ 0xa6318000, 0xa631ffff, REGISTRY_RIPENCC    }, // 166.49.128.0    - 166.49.255.255
-	{ 0xa6320000, 0xa63fffff, REGISTRY_ARIN       }, // 166.50.0.0      - 166.63.255.255
+	{ 0xa6320000, 0xa63f9fff, REGISTRY_ARIN       }, // 166.50.0.0      - 166.63.159.255
+	{ 0xa63fa000, 0xa63fdfff, REGISTRY_RIPENCC    }, // 166.63.160.0    - 166.63.223.255
+	{ 0xa63fe000, 0xa63fffff, REGISTRY_ARIN       }, // 166.63.224.0    - 166.63.255.255
 	{ 0xa6400000, 0xa641ffff, REGISTRY_APNIC      }, // 166.64.0.0      - 166.65.255.255
 	{ 0xa6420000, 0xa64affff, REGISTRY_ARIN       }, // 166.66.0.0      - 166.74.255.255
 	{ 0xa64b0000, 0xa64bffff, REGISTRY_APNIC      }, // 166.75.0.0      - 166.75.255.255
@@ -12785,7 +13083,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xa71e0000, 0xa71effff, REGISTRY_APNIC      }, // 167.30.0.0      - 167.30.255.255
 	{ 0xa71f0000, 0xa737ffff, REGISTRY_ARIN       }, // 167.31.0.0      - 167.55.255.255
 	{ 0xa7380000, 0xa73fffff, REGISTRY_LACNIC     }, // 167.56.0.0      - 167.63.255.255
-	{ 0xa7400000, 0xa750ffff, REGISTRY_ARIN       }, // 167.64.0.0      - 167.80.255.255
+	{ 0xa7400000, 0xa742ffff, REGISTRY_ARIN       }, // 167.64.0.0      - 167.66.255.255
+	{ 0xa7430000, 0xa743ffff, REGISTRY_RIPENCC    }, // 167.67.0.0      - 167.67.255.255
+	{ 0xa7440000, 0xa750ffff, REGISTRY_ARIN       }, // 167.68.0.0      - 167.80.255.255
 	{ 0xa7510000, 0xa751ffff, REGISTRY_RIPENCC    }, // 167.81.0.0      - 167.81.255.255
 	{ 0xa7520000, 0xa7561fff, REGISTRY_ARIN       }, // 167.82.0.0      - 167.86.31.255
 	{ 0xa7562000, 0xa7563fff, REGISTRY_RIPENCC    }, // 167.86.32.0     - 167.86.63.255
@@ -12958,7 +13258,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xa7fef400, 0xa7ffffff, REGISTRY_ARIN       }, // 167.254.244.0   - 167.255.255.255
 	{ 0xa8000000, 0xa800ffff, REGISTRY_LACNIC     }, // 168.0.0.0       - 168.0.255.255
 	{ 0xa8010000, 0xa801ffff, REGISTRY_RIPENCC    }, // 168.1.0.0       - 168.1.255.255
-	{ 0xa8020000, 0xa845ffff, REGISTRY_ARIN       }, // 168.2.0.0       - 168.69.255.255
+	{ 0xa8020000, 0xa841bfff, REGISTRY_ARIN       }, // 168.2.0.0       - 168.65.191.255
+	{ 0xa841c000, 0xa841dfff, REGISTRY_RIPENCC    }, // 168.65.192.0    - 168.65.223.255
+	{ 0xa841e000, 0xa845ffff, REGISTRY_ARIN       }, // 168.65.224.0    - 168.69.255.255
 	{ 0xa8460000, 0xa846ffff, REGISTRY_APNIC      }, // 168.70.0.0      - 168.70.255.255
 	{ 0xa8470000, 0xa84affff, REGISTRY_ARIN       }, // 168.71.0.0      - 168.74.255.255
 	{ 0xa84b0000, 0xa84b3fff, REGISTRY_APNIC      }, // 168.75.0.0      - 168.75.63.255
@@ -12992,7 +13294,11 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xa8718000, 0xa8718fff, REGISTRY_RIPENCC    }, // 168.113.128.0   - 168.113.143.255
 	{ 0xa8719000, 0xa87199ff, REGISTRY_RIPENCC    }, // 168.113.144.0   - 168.113.153.255
 	{ 0xa8719a00, 0xa8719fff, REGISTRY_RIPENCC    }, // 168.113.154.0   - 168.113.159.255
-	{ 0xa871a000, 0xa871cfff, REGISTRY_RIPENCC    }, // 168.113.160.0   - 168.113.207.255
+	{ 0xa871a000, 0xa871a1ff, REGISTRY_RIPENCC    }, // 168.113.160.0   - 168.113.161.255
+	{ 0xa871a200, 0xa871a2ff, REGISTRY_RIPENCC    }, // 168.113.162.0   - 168.113.162.255
+	{ 0xa871a300, 0xa871a7ff, REGISTRY_RIPENCC    }, // 168.113.163.0   - 168.113.167.255
+	{ 0xa871a800, 0xa871afff, REGISTRY_RIPENCC    }, // 168.113.168.0   - 168.113.175.255
+	{ 0xa871b000, 0xa871cfff, REGISTRY_RIPENCC    }, // 168.113.176.0   - 168.113.207.255
 	{ 0xa871d000, 0xa871d3ff, REGISTRY_RIPENCC    }, // 168.113.208.0   - 168.113.211.255
 	{ 0xa871d400, 0xa871d5ff, REGISTRY_RIPENCC    }, // 168.113.212.0   - 168.113.213.255
 	{ 0xa871d600, 0xa871d7ff, REGISTRY_RIPENCC    }, // 168.113.214.0   - 168.113.215.255
@@ -13001,8 +13307,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xa871e400, 0xa871e6ff, REGISTRY_RIPENCC    }, // 168.113.228.0   - 168.113.230.255
 	{ 0xa871e700, 0xa871e7ff, REGISTRY_RIPENCC    }, // 168.113.231.0   - 168.113.231.255
 	{ 0xa871e800, 0xa871efff, REGISTRY_RIPENCC    }, // 168.113.232.0   - 168.113.239.255
-	{ 0xa871f000, 0xa871f3ff, REGISTRY_RIPENCC    }, // 168.113.240.0   - 168.113.243.255
-	{ 0xa871f400, 0xa871fbff, REGISTRY_RIPENCC    }, // 168.113.244.0   - 168.113.251.255
+	{ 0xa871f000, 0xa871f7ff, REGISTRY_RIPENCC    }, // 168.113.240.0   - 168.113.247.255
+	{ 0xa871f800, 0xa871fbff, REGISTRY_RIPENCC    }, // 168.113.248.0   - 168.113.251.255
 	{ 0xa871fc00, 0xa871ffff, REGISTRY_RIPENCC    }, // 168.113.252.0   - 168.113.255.255
 	{ 0xa8720000, 0xa872ffff, REGISTRY_ARIN       }, // 168.114.0.0     - 168.114.255.255
 	{ 0xa8730000, 0xa873ffff, REGISTRY_APNIC      }, // 168.115.0.0     - 168.115.255.255
@@ -13166,14 +13472,13 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xa9e00000, 0xa9e07fff, REGISTRY_RIPENCC    }, // 169.224.0.0     - 169.224.127.255
 	{ 0xa9e08000, 0xa9eeffff, REGISTRY_ARIN       }, // 169.224.128.0   - 169.238.255.255
 	{ 0xa9ef0000, 0xa9ef33ff, REGISTRY_AFRINIC    }, // 169.239.0.0     - 169.239.51.255
-	{ 0xa9ef3c00, 0xa9ef57ff, REGISTRY_AFRINIC    }, // 169.239.60.0    - 169.239.87.255
+	{ 0xa9ef4000, 0xa9ef57ff, REGISTRY_AFRINIC    }, // 169.239.64.0    - 169.239.87.255
 	{ 0xa9ef5c00, 0xa9ef8fff, REGISTRY_AFRINIC    }, // 169.239.92.0    - 169.239.143.255
 	{ 0xa9ef9400, 0xa9ef97ff, REGISTRY_AFRINIC    }, // 169.239.148.0   - 169.239.151.255
 	{ 0xa9ef9c00, 0xa9efabff, REGISTRY_AFRINIC    }, // 169.239.156.0   - 169.239.171.255
 	{ 0xa9efb000, 0xa9effbff, REGISTRY_AFRINIC    }, // 169.239.176.0   - 169.239.251.255
 	{ 0xa9f00000, 0xa9fdffff, REGISTRY_ARIN       }, // 169.240.0.0     - 169.253.255.255
 	{ 0xa9ff0000, 0xa9ff07ff, REGISTRY_AFRINIC    }, // 169.255.0.0     - 169.255.7.255
-	{ 0xa9ff0900, 0xa9ff09ff, REGISTRY_AFRINIC    }, // 169.255.9.0     - 169.255.9.255
 	{ 0xa9ff0c00, 0xa9ff5bff, REGISTRY_AFRINIC    }, // 169.255.12.0    - 169.255.91.255
 	{ 0xa9ff6800, 0xa9ff6bff, REGISTRY_AFRINIC    }, // 169.255.104.0   - 169.255.107.255
 	{ 0xa9ff7000, 0xa9ff8bff, REGISTRY_AFRINIC    }, // 169.255.112.0   - 169.255.139.255
@@ -13204,7 +13509,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xaa25cb00, 0xaa25ceff, REGISTRY_RIPENCC    }, // 170.37.203.0    - 170.37.206.255
 	{ 0xaa25cf00, 0xaa25ffff, REGISTRY_ARIN       }, // 170.37.207.0    - 170.37.255.255
 	{ 0xaa260000, 0xaa26ffff, REGISTRY_APNIC      }, // 170.38.0.0      - 170.38.255.255
-	{ 0xaa270000, 0xaa32ffff, REGISTRY_ARIN       }, // 170.39.0.0      - 170.50.255.255
+	{ 0xaa270000, 0xaa27d7ff, REGISTRY_ARIN       }, // 170.39.0.0      - 170.39.215.255
+	{ 0xaa27d800, 0xaa27dbff, REGISTRY_RIPENCC    }, // 170.39.216.0    - 170.39.219.255
+	{ 0xaa27dc00, 0xaa32ffff, REGISTRY_ARIN       }, // 170.39.220.0    - 170.50.255.255
 	{ 0xaa330000, 0xaa33ffff, REGISTRY_LACNIC     }, // 170.51.0.0      - 170.51.255.255
 	{ 0xaa340000, 0xaa3bffff, REGISTRY_ARIN       }, // 170.52.0.0      - 170.59.255.255
 	{ 0xaa3c0000, 0xaa3cffff, REGISTRY_RIPENCC    }, // 170.60.0.0      - 170.60.255.255
@@ -13237,7 +13544,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xaa513400, 0xaa5137ff, REGISTRY_RIPENCC    }, // 170.81.52.0     - 170.81.55.255
 	{ 0xaa513800, 0xaa517bff, REGISTRY_LACNIC     }, // 170.81.56.0     - 170.81.123.255
 	{ 0xaa517c00, 0xaa517fff, REGISTRY_ARIN       }, // 170.81.124.0    - 170.81.127.255
-	{ 0xaa518000, 0xaa5337ff, REGISTRY_LACNIC     }, // 170.81.128.0    - 170.83.55.255
+	{ 0xaa518000, 0xaa52dfff, REGISTRY_LACNIC     }, // 170.81.128.0    - 170.82.223.255
+	{ 0xaa52e000, 0xaa52e3ff, REGISTRY_RIPENCC    }, // 170.82.224.0    - 170.82.227.255
+	{ 0xaa52e400, 0xaa5337ff, REGISTRY_LACNIC     }, // 170.82.228.0    - 170.83.55.255
 	{ 0xaa533a00, 0xaa54e3ff, REGISTRY_LACNIC     }, // 170.83.58.0     - 170.84.227.255
 	{ 0xaa54e400, 0xaa54e7ff, REGISTRY_RIPENCC    }, // 170.84.228.0    - 170.84.231.255
 	{ 0xaa54e800, 0xaa54fbff, REGISTRY_LACNIC     }, // 170.84.232.0    - 170.84.251.255
@@ -13286,7 +13595,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xaace0000, 0xaad1ffff, REGISTRY_ARIN       }, // 170.206.0.0     - 170.209.255.255
 	{ 0xaad20000, 0xaad2ffff, REGISTRY_LACNIC     }, // 170.210.0.0     - 170.210.255.255
 	{ 0xaad30000, 0xaae6ffff, REGISTRY_ARIN       }, // 170.211.0.0     - 170.230.255.255
-	{ 0xaae70000, 0xaae7ffff, REGISTRY_LACNIC     }, // 170.231.0.0     - 170.231.255.255
+	{ 0xaae70000, 0xaae793ff, REGISTRY_LACNIC     }, // 170.231.0.0     - 170.231.147.255
+	{ 0xaae79500, 0xaae7ffff, REGISTRY_LACNIC     }, // 170.231.149.0   - 170.231.255.255
 	{ 0xaae80000, 0xaae8ffff, REGISTRY_ARIN       }, // 170.232.0.0     - 170.232.255.255
 	{ 0xaae90000, 0xaae9ffff, REGISTRY_LACNIC     }, // 170.233.0.0     - 170.233.255.255
 	{ 0xaaea0000, 0xaaebffff, REGISTRY_ARIN       }, // 170.234.0.0     - 170.235.255.255
@@ -13399,8 +13709,10 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xac676000, 0xac6ecfff, REGISTRY_ARIN       }, // 172.103.96.0    - 172.110.207.255
 	{ 0xac6ed000, 0xac6edfff, REGISTRY_RIPENCC    }, // 172.110.208.0   - 172.110.223.255
 	{ 0xac6ee000, 0xac6f1fff, REGISTRY_ARIN       }, // 172.110.224.0   - 172.111.31.255
-	{ 0xac6f2000, 0xac6f20ff, REGISTRY_RIPENCC    }, // 172.111.32.0    - 172.111.32.255
-	{ 0xac6f2100, 0xac79ffff, REGISTRY_ARIN       }, // 172.111.33.0    - 172.121.255.255
+	{ 0xac6f2000, 0xac6f21ff, REGISTRY_RIPENCC    }, // 172.111.32.0    - 172.111.33.255
+	{ 0xac6f2200, 0xac6f22ff, REGISTRY_ARIN       }, // 172.111.34.0    - 172.111.34.255
+	{ 0xac6f2300, 0xac6f23ff, REGISTRY_RIPENCC    }, // 172.111.35.0    - 172.111.35.255
+	{ 0xac6f2400, 0xac79ffff, REGISTRY_ARIN       }, // 172.111.36.0    - 172.121.255.255
 	{ 0xac7a0000, 0xac7bffff, REGISTRY_APNIC      }, // 172.122.0.0     - 172.123.255.255
 	{ 0xac7c0000, 0xac7fffff, REGISTRY_ARIN       }, // 172.124.0.0     - 172.127.255.255
 	{ 0xac800000, 0xacd8ffff, REGISTRY_RIPENCC    }, // 172.128.0.0     - 172.216.255.255
@@ -13429,7 +13741,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xacffe000, 0xacffefff, REGISTRY_RIPENCC    }, // 172.255.224.0   - 172.255.239.255
 	{ 0xacfff000, 0xacfff7ff, REGISTRY_ARIN       }, // 172.255.240.0   - 172.255.247.255
 	{ 0xacfff800, 0xacffffff, REGISTRY_RIPENCC    }, // 172.255.248.0   - 172.255.255.255
-	{ 0xad000000, 0xadc7ffff, REGISTRY_ARIN       }, // 173.0.0.0       - 173.199.255.255
+	{ 0xad000000, 0xad2c0fff, REGISTRY_ARIN       }, // 173.0.0.0       - 173.44.15.255
+	{ 0xad2c1000, 0xad2c1fff, REGISTRY_RIPENCC    }, // 173.44.16.0     - 173.44.31.255
+	{ 0xad2c2000, 0xadc7ffff, REGISTRY_ARIN       }, // 173.44.32.0     - 173.199.255.255
 	{ 0xadc80000, 0xadc8ffff, REGISTRY_RIPENCC    }, // 173.200.0.0     - 173.200.255.255
 	{ 0xadc90000, 0xadd02fff, REGISTRY_ARIN       }, // 173.201.0.0     - 173.208.47.255
 	{ 0xadd03000, 0xadd037ff, REGISTRY_RIPENCC    }, // 173.208.48.0    - 173.208.55.255
@@ -13439,7 +13753,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xadd1e600, 0xadd1e7ff, REGISTRY_RIPENCC    }, // 173.209.230.0   - 173.209.231.255
 	{ 0xadd1e800, 0xadd4bfff, REGISTRY_ARIN       }, // 173.209.232.0   - 173.212.191.255
 	{ 0xadd4c000, 0xadd4ffff, REGISTRY_RIPENCC    }, // 173.212.192.0   - 173.212.255.255
-	{ 0xadd50000, 0xadd6c7ff, REGISTRY_ARIN       }, // 173.213.0.0     - 173.214.199.255
+	{ 0xadd50000, 0xadd66fff, REGISTRY_ARIN       }, // 173.213.0.0     - 173.214.111.255
+	{ 0xadd67000, 0xadd67fff, REGISTRY_RIPENCC    }, // 173.214.112.0   - 173.214.127.255
+	{ 0xadd68000, 0xadd6c7ff, REGISTRY_ARIN       }, // 173.214.128.0   - 173.214.199.255
 	{ 0xadd6c800, 0xadd6cbff, REGISTRY_RIPENCC    }, // 173.214.200.0   - 173.214.203.255
 	{ 0xadd6cc00, 0xade08fff, REGISTRY_ARIN       }, // 173.214.204.0   - 173.224.143.255
 	{ 0xade09000, 0xade09fff, REGISTRY_RIPENCC    }, // 173.224.144.0   - 173.224.159.255
@@ -13453,7 +13769,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xadea6800, 0xadea6fff, REGISTRY_APNIC      }, // 173.234.104.0   - 173.234.111.255
 	{ 0xadea7000, 0xadea7fff, REGISTRY_ARIN       }, // 173.234.112.0   - 173.234.127.255
 	{ 0xadea8000, 0xadea8fff, REGISTRY_RIPENCC    }, // 173.234.128.0   - 173.234.143.255
-	{ 0xadea9000, 0xadf22fff, REGISTRY_ARIN       }, // 173.234.144.0   - 173.242.47.255
+	{ 0xadea9000, 0xadeac7ff, REGISTRY_ARIN       }, // 173.234.144.0   - 173.234.199.255
+	{ 0xadeac800, 0xadeacfff, REGISTRY_RIPENCC    }, // 173.234.200.0   - 173.234.207.255
+	{ 0xadead000, 0xadf22fff, REGISTRY_ARIN       }, // 173.234.208.0   - 173.242.47.255
 	{ 0xadf23000, 0xadf23fff, REGISTRY_RIPENCC    }, // 173.242.48.0    - 173.242.63.255
 	{ 0xadf24000, 0xadf31fff, REGISTRY_ARIN       }, // 173.242.64.0    - 173.243.31.255
 	{ 0xadf32000, 0xadf32fff, REGISTRY_RIPENCC    }, // 173.243.32.0    - 173.243.47.255
@@ -13474,7 +13792,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xadff9000, 0xadff97ff, REGISTRY_RIPENCC    }, // 173.255.144.0   - 173.255.151.255
 	{ 0xadff9800, 0xae80cbff, REGISTRY_ARIN       }, // 173.255.152.0   - 174.128.203.255
 	{ 0xae80cc00, 0xae80cfff, REGISTRY_APNIC      }, // 174.128.204.0   - 174.128.207.255
-	{ 0xae80d000, 0xae83ffff, REGISTRY_ARIN       }, // 174.128.208.0   - 174.131.255.255
+	{ 0xae80d000, 0xae80d7ff, REGISTRY_ARIN       }, // 174.128.208.0   - 174.128.215.255
+	{ 0xae80d800, 0xae80dfff, REGISTRY_RIPENCC    }, // 174.128.216.0   - 174.128.223.255
+	{ 0xae80e000, 0xae83ffff, REGISTRY_ARIN       }, // 174.128.224.0   - 174.131.255.255
 	{ 0xae840000, 0xae84ffff, REGISTRY_RIPENCC    }, // 174.132.0.0     - 174.132.255.255
 	{ 0xae850000, 0xae8a8fff, REGISTRY_ARIN       }, // 174.133.0.0     - 174.138.143.255
 	{ 0xae8a9000, 0xae8a9fff, REGISTRY_APNIC      }, // 174.138.144.0   - 174.138.159.255
@@ -13532,7 +13852,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xb0631000, 0xb0632fff, REGISTRY_RIPENCC    }, // 176.99.16.0     - 176.99.47.255
 	{ 0xb0633000, 0xb0641fff, REGISTRY_RIPENCC    }, // 176.99.48.0     - 176.100.31.255
 	{ 0xb0642000, 0xb06437ff, REGISTRY_RIPENCC    }, // 176.100.32.0    - 176.100.55.255
-	{ 0xb0643800, 0xb064c7ff, REGISTRY_RIPENCC    }, // 176.100.56.0    - 176.100.199.255
+	{ 0xb0643800, 0xb0647fff, REGISTRY_RIPENCC    }, // 176.100.56.0    - 176.100.127.255
+	{ 0xb0648000, 0xb0649fff, REGISTRY_RIPENCC    }, // 176.100.128.0   - 176.100.159.255
+	{ 0xb064a000, 0xb064c7ff, REGISTRY_RIPENCC    }, // 176.100.160.0   - 176.100.199.255
 	{ 0xb064c800, 0xb064cfff, REGISTRY_RIPENCC    }, // 176.100.200.0   - 176.100.207.255
 	{ 0xb064d000, 0xb064fbff, REGISTRY_RIPENCC    }, // 176.100.208.0   - 176.100.251.255
 	{ 0xb064fc00, 0xb064ffff, REGISTRY_RIPENCC    }, // 176.100.252.0   - 176.100.255.255
@@ -13648,7 +13970,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xb0747f00, 0xb0747fff, REGISTRY_APNIC      }, // 176.116.127.0   - 176.116.127.255
 	{ 0xb0748000, 0xb074dfff, REGISTRY_RIPENCC    }, // 176.116.128.0   - 176.116.223.255
 	{ 0xb074e000, 0xb074efff, REGISTRY_RIPENCC    }, // 176.116.224.0   - 176.116.239.255
-	{ 0xb074f000, 0xb07539ff, REGISTRY_RIPENCC    }, // 176.116.240.0   - 176.117.57.255
+	{ 0xb074f000, 0xb07507ff, REGISTRY_RIPENCC    }, // 176.116.240.0   - 176.117.7.255
+	{ 0xb0750800, 0xb0750fff, REGISTRY_RIPENCC    }, // 176.117.8.0     - 176.117.15.255
+	{ 0xb0751000, 0xb07539ff, REGISTRY_RIPENCC    }, // 176.117.16.0    - 176.117.57.255
 	{ 0xb0753a00, 0xb0753bff, REGISTRY_RIPENCC    }, // 176.117.58.0    - 176.117.59.255
 	{ 0xb0753c00, 0xb07567ff, REGISTRY_RIPENCC    }, // 176.117.60.0    - 176.117.103.255
 	{ 0xb0756b00, 0xb0756fff, REGISTRY_RIPENCC    }, // 176.117.107.0   - 176.117.111.255
@@ -13665,7 +13989,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xb077a000, 0xb077bfff, REGISTRY_RIPENCC    }, // 176.119.160.0   - 176.119.191.255
 	{ 0xb077c000, 0xb077e7ff, REGISTRY_RIPENCC    }, // 176.119.192.0   - 176.119.231.255
 	{ 0xb077e800, 0xb0780fff, REGISTRY_RIPENCC    }, // 176.119.232.0   - 176.120.15.255
-	{ 0xb0781000, 0xb07817ff, REGISTRY_RIPENCC    }, // 176.120.16.0    - 176.120.23.255
+	{ 0xb0781000, 0xb07813ff, REGISTRY_RIPENCC    }, // 176.120.16.0    - 176.120.19.255
+	{ 0xb0781400, 0xb07814ff, REGISTRY_ARIN       }, // 176.120.20.0    - 176.120.20.255
+	{ 0xb0781500, 0xb07817ff, REGISTRY_RIPENCC    }, // 176.120.21.0    - 176.120.23.255
 	{ 0xb0781800, 0xb0783fff, REGISTRY_RIPENCC    }, // 176.120.24.0    - 176.120.63.255
 	{ 0xb0784000, 0xb07843ff, REGISTRY_RIPENCC    }, // 176.120.64.0    - 176.120.67.255
 	{ 0xb0784400, 0xb07847ff, REGISTRY_RIPENCC    }, // 176.120.68.0    - 176.120.71.255
@@ -13682,7 +14008,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xb0794000, 0xb07947ff, REGISTRY_RIPENCC    }, // 176.121.64.0    - 176.121.71.255
 	{ 0xb0794800, 0xb0795fff, REGISTRY_RIPENCC    }, // 176.121.72.0    - 176.121.95.255
 	{ 0xb0796000, 0xb0796fff, REGISTRY_RIPENCC    }, // 176.121.96.0    - 176.121.111.255
-	{ 0xb0797000, 0xb07a7fff, REGISTRY_RIPENCC    }, // 176.121.112.0   - 176.122.127.255
+	{ 0xb0797000, 0xb07a11ff, REGISTRY_RIPENCC    }, // 176.121.112.0   - 176.122.17.255
+	{ 0xb07a1200, 0xb07a12ff, REGISTRY_RIPENCC    }, // 176.122.18.0    - 176.122.18.255
+	{ 0xb07a1300, 0xb07a7fff, REGISTRY_RIPENCC    }, // 176.122.19.0    - 176.122.127.255
 	{ 0xb07a8000, 0xb07abfff, REGISTRY_ARIN       }, // 176.122.128.0   - 176.122.191.255
 	{ 0xb07ac000, 0xb07acfff, REGISTRY_RIPENCC    }, // 176.122.192.0   - 176.122.207.255
 	{ 0xb07ad000, 0xb07ad1ff, REGISTRY_RIPENCC    }, // 176.122.208.0   - 176.122.209.255
@@ -13726,50 +14054,118 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xb07ea800, 0xb0df6eff, REGISTRY_RIPENCC    }, // 176.126.168.0   - 176.223.110.255
 	{ 0xb0df7200, 0xb0dfa4ff, REGISTRY_RIPENCC    }, // 176.223.114.0   - 176.223.164.255
 	{ 0xb0dfa600, 0xb0ffffff, REGISTRY_RIPENCC    }, // 176.223.166.0   - 176.255.255.255
-	{ 0xb1000000, 0xb1003fff, REGISTRY_LACNIC     }, // 177.0.0.0       - 177.0.63.255
+	{ 0xb1000000, 0xb10017ff, REGISTRY_LACNIC     }, // 177.0.0.0       - 177.0.23.255
+	{ 0xb1001800, 0xb1001fff, REGISTRY_ARIN       }, // 177.0.24.0      - 177.0.31.255
+	{ 0xb1002000, 0xb1003fff, REGISTRY_LACNIC     }, // 177.0.32.0      - 177.0.63.255
 	{ 0xb1004000, 0xb1005fff, REGISTRY_ARIN       }, // 177.0.64.0      - 177.0.95.255
 	{ 0xb1006000, 0xb1007fff, REGISTRY_LACNIC     }, // 177.0.96.0      - 177.0.127.255
 	{ 0xb1008000, 0xb1008fff, REGISTRY_APNIC      }, // 177.0.128.0     - 177.0.143.255
-	{ 0xb1009000, 0xb1012fff, REGISTRY_LACNIC     }, // 177.0.144.0     - 177.1.47.255
+	{ 0xb1009000, 0xb1009fff, REGISTRY_LACNIC     }, // 177.0.144.0     - 177.0.159.255
+	{ 0xb100a000, 0xb100a7ff, REGISTRY_ARIN       }, // 177.0.160.0     - 177.0.167.255
+	{ 0xb100a800, 0xb100bfff, REGISTRY_LACNIC     }, // 177.0.168.0     - 177.0.191.255
+	{ 0xb100c000, 0xb100c7ff, REGISTRY_ARIN       }, // 177.0.192.0     - 177.0.199.255
+	{ 0xb100c800, 0xb100ffff, REGISTRY_LACNIC     }, // 177.0.200.0     - 177.0.255.255
+	{ 0xb1010000, 0xb10107ff, REGISTRY_ARIN       }, // 177.1.0.0       - 177.1.7.255
+	{ 0xb1010800, 0xb1012fff, REGISTRY_LACNIC     }, // 177.1.8.0       - 177.1.47.255
 	{ 0xb1013000, 0xb1013fff, REGISTRY_RIPENCC    }, // 177.1.48.0      - 177.1.63.255
-	{ 0xb1014000, 0xb101afff, REGISTRY_LACNIC     }, // 177.1.64.0      - 177.1.175.255
+	{ 0xb1014000, 0xb10147ff, REGISTRY_LACNIC     }, // 177.1.64.0      - 177.1.71.255
+	{ 0xb1014800, 0xb1014fff, REGISTRY_ARIN       }, // 177.1.72.0      - 177.1.79.255
+	{ 0xb1015000, 0xb1015fff, REGISTRY_LACNIC     }, // 177.1.80.0      - 177.1.95.255
+	{ 0xb1016000, 0xb10167ff, REGISTRY_ARIN       }, // 177.1.96.0      - 177.1.103.255
+	{ 0xb1016800, 0xb10177ff, REGISTRY_LACNIC     }, // 177.1.104.0     - 177.1.119.255
+	{ 0xb1017800, 0xb1017fff, REGISTRY_ARIN       }, // 177.1.120.0     - 177.1.127.255
+	{ 0xb1018000, 0xb1018fff, REGISTRY_LACNIC     }, // 177.1.128.0     - 177.1.143.255
+	{ 0xb1019000, 0xb10197ff, REGISTRY_ARIN       }, // 177.1.144.0     - 177.1.151.255
+	{ 0xb1019800, 0xb101a7ff, REGISTRY_LACNIC     }, // 177.1.152.0     - 177.1.167.255
+	{ 0xb101a800, 0xb101afff, REGISTRY_ARIN       }, // 177.1.168.0     - 177.1.175.255
 	{ 0xb101b000, 0xb101cfff, REGISTRY_RIPENCC    }, // 177.1.176.0     - 177.1.207.255
 	{ 0xb101d000, 0xb101dfff, REGISTRY_LACNIC     }, // 177.1.208.0     - 177.1.223.255
 	{ 0xb101e000, 0xb101efff, REGISTRY_ARIN       }, // 177.1.224.0     - 177.1.239.255
-	{ 0xb101f000, 0xb1020fff, REGISTRY_LACNIC     }, // 177.1.240.0     - 177.2.15.255
+	{ 0xb101f000, 0xb101f7ff, REGISTRY_LACNIC     }, // 177.1.240.0     - 177.1.247.255
+	{ 0xb101f800, 0xb101ffff, REGISTRY_ARIN       }, // 177.1.248.0     - 177.1.255.255
+	{ 0xb1020000, 0xb1020fff, REGISTRY_LACNIC     }, // 177.2.0.0       - 177.2.15.255
 	{ 0xb1021000, 0xb1021fff, REGISTRY_APNIC      }, // 177.2.16.0      - 177.2.31.255
-	{ 0xb1022000, 0xb102afff, REGISTRY_LACNIC     }, // 177.2.32.0      - 177.2.175.255
+	{ 0xb1022000, 0xb10227ff, REGISTRY_LACNIC     }, // 177.2.32.0      - 177.2.39.255
+	{ 0xb1022800, 0xb1022fff, REGISTRY_ARIN       }, // 177.2.40.0      - 177.2.47.255
+	{ 0xb1023000, 0xb10247ff, REGISTRY_LACNIC     }, // 177.2.48.0      - 177.2.71.255
+	{ 0xb1024800, 0xb1024fff, REGISTRY_ARIN       }, // 177.2.72.0      - 177.2.79.255
+	{ 0xb1025000, 0xb10257ff, REGISTRY_LACNIC     }, // 177.2.80.0      - 177.2.87.255
+	{ 0xb1025800, 0xb10267ff, REGISTRY_ARIN       }, // 177.2.88.0      - 177.2.103.255
+	{ 0xb1026800, 0xb10277ff, REGISTRY_LACNIC     }, // 177.2.104.0     - 177.2.119.255
+	{ 0xb1027800, 0xb10287ff, REGISTRY_ARIN       }, // 177.2.120.0     - 177.2.135.255
+	{ 0xb1028800, 0xb102afff, REGISTRY_LACNIC     }, // 177.2.136.0     - 177.2.175.255
 	{ 0xb102b000, 0xb102bfff, REGISTRY_APNIC      }, // 177.2.176.0     - 177.2.191.255
 	{ 0xb102c000, 0xb1031fff, REGISTRY_LACNIC     }, // 177.2.192.0     - 177.3.31.255
 	{ 0xb1032000, 0xb1032fff, REGISTRY_APNIC      }, // 177.3.32.0      - 177.3.47.255
-	{ 0xb1033000, 0xb1034fff, REGISTRY_LACNIC     }, // 177.3.48.0      - 177.3.79.255
+	{ 0xb1033000, 0xb10337ff, REGISTRY_ARIN       }, // 177.3.48.0      - 177.3.55.255
+	{ 0xb1033800, 0xb1033fff, REGISTRY_LACNIC     }, // 177.3.56.0      - 177.3.63.255
+	{ 0xb1034000, 0xb10347ff, REGISTRY_ARIN       }, // 177.3.64.0      - 177.3.71.255
+	{ 0xb1034800, 0xb1034fff, REGISTRY_LACNIC     }, // 177.3.72.0      - 177.3.79.255
 	{ 0xb1035000, 0xb1035fff, REGISTRY_APNIC      }, // 177.3.80.0      - 177.3.95.255
-	{ 0xb1036000, 0xb1038fff, REGISTRY_LACNIC     }, // 177.3.96.0      - 177.3.143.255
+	{ 0xb1036000, 0xb1037fff, REGISTRY_LACNIC     }, // 177.3.96.0      - 177.3.127.255
+	{ 0xb1038000, 0xb1038fff, REGISTRY_ARIN       }, // 177.3.128.0     - 177.3.143.255
 	{ 0xb1039000, 0xb1039fff, REGISTRY_RIPENCC    }, // 177.3.144.0     - 177.3.159.255
-	{ 0xb103a000, 0xb103bfff, REGISTRY_LACNIC     }, // 177.3.160.0     - 177.3.191.255
+	{ 0xb103a000, 0xb103afff, REGISTRY_LACNIC     }, // 177.3.160.0     - 177.3.175.255
+	{ 0xb103b000, 0xb103b7ff, REGISTRY_ARIN       }, // 177.3.176.0     - 177.3.183.255
+	{ 0xb103b800, 0xb103bfff, REGISTRY_LACNIC     }, // 177.3.184.0     - 177.3.191.255
 	{ 0xb103c000, 0xb103ffff, REGISTRY_RIPENCC    }, // 177.3.192.0     - 177.3.255.255
 	{ 0xb1040000, 0xb1040fff, REGISTRY_APNIC      }, // 177.4.0.0       - 177.4.15.255
-	{ 0xb1041000, 0xb1041fff, REGISTRY_LACNIC     }, // 177.4.16.0      - 177.4.31.255
+	{ 0xb1041000, 0xb10417ff, REGISTRY_ARIN       }, // 177.4.16.0      - 177.4.23.255
+	{ 0xb1041800, 0xb1041fff, REGISTRY_LACNIC     }, // 177.4.24.0      - 177.4.31.255
 	{ 0xb1042000, 0xb1042fff, REGISTRY_APNIC      }, // 177.4.32.0      - 177.4.47.255
-	{ 0xb1043000, 0xb1044fff, REGISTRY_LACNIC     }, // 177.4.48.0      - 177.4.79.255
+	{ 0xb1043000, 0xb10437ff, REGISTRY_LACNIC     }, // 177.4.48.0      - 177.4.55.255
+	{ 0xb1043800, 0xb1043fff, REGISTRY_ARIN       }, // 177.4.56.0      - 177.4.63.255
+	{ 0xb1044000, 0xb10447ff, REGISTRY_LACNIC     }, // 177.4.64.0      - 177.4.71.255
+	{ 0xb1044800, 0xb1044fff, REGISTRY_ARIN       }, // 177.4.72.0      - 177.4.79.255
 	{ 0xb1045000, 0xb1046fff, REGISTRY_APNIC      }, // 177.4.80.0      - 177.4.111.255
-	{ 0xb1047000, 0xb1052fff, REGISTRY_LACNIC     }, // 177.4.112.0     - 177.5.47.255
+	{ 0xb1047000, 0xb10477ff, REGISTRY_LACNIC     }, // 177.4.112.0     - 177.4.119.255
+	{ 0xb1047800, 0xb1049fff, REGISTRY_ARIN       }, // 177.4.120.0     - 177.4.159.255
+	{ 0xb104a000, 0xb104afff, REGISTRY_LACNIC     }, // 177.4.160.0     - 177.4.175.255
+	{ 0xb104b000, 0xb104b7ff, REGISTRY_ARIN       }, // 177.4.176.0     - 177.4.183.255
+	{ 0xb104b800, 0xb104c7ff, REGISTRY_LACNIC     }, // 177.4.184.0     - 177.4.199.255
+	{ 0xb104c800, 0xb104cfff, REGISTRY_ARIN       }, // 177.4.200.0     - 177.4.207.255
+	{ 0xb104d000, 0xb104d7ff, REGISTRY_LACNIC     }, // 177.4.208.0     - 177.4.215.255
+	{ 0xb104d800, 0xb104e7ff, REGISTRY_ARIN       }, // 177.4.216.0     - 177.4.231.255
+	{ 0xb104e800, 0xb104efff, REGISTRY_LACNIC     }, // 177.4.232.0     - 177.4.239.255
+	{ 0xb104f000, 0xb104f7ff, REGISTRY_ARIN       }, // 177.4.240.0     - 177.4.247.255
+	{ 0xb104f800, 0xb1052fff, REGISTRY_LACNIC     }, // 177.4.248.0     - 177.5.47.255
 	{ 0xb1053000, 0xb1054fff, REGISTRY_APNIC      }, // 177.5.48.0      - 177.5.79.255
-	{ 0xb1055000, 0xb1056fff, REGISTRY_LACNIC     }, // 177.5.80.0      - 177.5.111.255
+	{ 0xb1055000, 0xb10557ff, REGISTRY_ARIN       }, // 177.5.80.0      - 177.5.87.255
+	{ 0xb1055800, 0xb10567ff, REGISTRY_LACNIC     }, // 177.5.88.0      - 177.5.103.255
+	{ 0xb1056800, 0xb1056fff, REGISTRY_ARIN       }, // 177.5.104.0     - 177.5.111.255
 	{ 0xb1057000, 0xb1057fff, REGISTRY_APNIC      }, // 177.5.112.0     - 177.5.127.255
 	{ 0xb1058000, 0xb105afff, REGISTRY_LACNIC     }, // 177.5.128.0     - 177.5.175.255
 	{ 0xb105b000, 0xb105bfff, REGISTRY_APNIC      }, // 177.5.176.0     - 177.5.191.255
-	{ 0xb105c000, 0xb1061fff, REGISTRY_LACNIC     }, // 177.5.192.0     - 177.6.31.255
+	{ 0xb105c000, 0xb105c7ff, REGISTRY_ARIN       }, // 177.5.192.0     - 177.5.199.255
+	{ 0xb105c800, 0xb105cfff, REGISTRY_LACNIC     }, // 177.5.200.0     - 177.5.207.255
+	{ 0xb105d000, 0xb105d7ff, REGISTRY_ARIN       }, // 177.5.208.0     - 177.5.215.255
+	{ 0xb105d800, 0xb105ffff, REGISTRY_LACNIC     }, // 177.5.216.0     - 177.5.255.255
+	{ 0xb1060000, 0xb10607ff, REGISTRY_ARIN       }, // 177.6.0.0       - 177.6.7.255
+	{ 0xb1060800, 0xb1061fff, REGISTRY_LACNIC     }, // 177.6.8.0       - 177.6.31.255
 	{ 0xb1062000, 0xb1062fff, REGISTRY_APNIC      }, // 177.6.32.0      - 177.6.47.255
-	{ 0xb1063000, 0xb106afff, REGISTRY_LACNIC     }, // 177.6.48.0      - 177.6.175.255
+	{ 0xb1063000, 0xb10637ff, REGISTRY_ARIN       }, // 177.6.48.0      - 177.6.55.255
+	{ 0xb1063800, 0xb10647ff, REGISTRY_LACNIC     }, // 177.6.56.0      - 177.6.71.255
+	{ 0xb1064800, 0xb10657ff, REGISTRY_ARIN       }, // 177.6.72.0      - 177.6.87.255
+	{ 0xb1065800, 0xb106afff, REGISTRY_LACNIC     }, // 177.6.88.0      - 177.6.175.255
 	{ 0xb106b000, 0xb106bfff, REGISTRY_APNIC      }, // 177.6.176.0     - 177.6.191.255
-	{ 0xb106c000, 0xb1071fff, REGISTRY_LACNIC     }, // 177.6.192.0     - 177.7.31.255
+	{ 0xb106c000, 0xb106c7ff, REGISTRY_LACNIC     }, // 177.6.192.0     - 177.6.199.255
+	{ 0xb106c800, 0xb106cfff, REGISTRY_ARIN       }, // 177.6.200.0     - 177.6.207.255
+	{ 0xb106d000, 0xb10707ff, REGISTRY_LACNIC     }, // 177.6.208.0     - 177.7.7.255
+	{ 0xb1070800, 0xb1070fff, REGISTRY_ARIN       }, // 177.7.8.0       - 177.7.15.255
+	{ 0xb1071000, 0xb1071fff, REGISTRY_LACNIC     }, // 177.7.16.0      - 177.7.31.255
 	{ 0xb1072000, 0xb1073fff, REGISTRY_RIPENCC    }, // 177.7.32.0      - 177.7.63.255
-	{ 0xb1074000, 0xb1077fff, REGISTRY_LACNIC     }, // 177.7.64.0      - 177.7.127.255
+	{ 0xb1074000, 0xb10747ff, REGISTRY_ARIN       }, // 177.7.64.0      - 177.7.71.255
+	{ 0xb1074800, 0xb10757ff, REGISTRY_LACNIC     }, // 177.7.72.0      - 177.7.87.255
+	{ 0xb1075800, 0xb1075fff, REGISTRY_ARIN       }, // 177.7.88.0      - 177.7.95.255
+	{ 0xb1076000, 0xb10767ff, REGISTRY_LACNIC     }, // 177.7.96.0      - 177.7.103.255
+	{ 0xb1076800, 0xb10777ff, REGISTRY_ARIN       }, // 177.7.104.0     - 177.7.119.255
+	{ 0xb1077800, 0xb1077fff, REGISTRY_LACNIC     }, // 177.7.120.0     - 177.7.127.255
 	{ 0xb1078000, 0xb1078fff, REGISTRY_APNIC      }, // 177.7.128.0     - 177.7.143.255
 	{ 0xb1079000, 0xb1079fff, REGISTRY_LACNIC     }, // 177.7.144.0     - 177.7.159.255
 	{ 0xb107a000, 0xb107afff, REGISTRY_APNIC      }, // 177.7.160.0     - 177.7.175.255
-	{ 0xb107b000, 0xb107dfff, REGISTRY_LACNIC     }, // 177.7.176.0     - 177.7.223.255
+	{ 0xb107b000, 0xb107cfff, REGISTRY_LACNIC     }, // 177.7.176.0     - 177.7.207.255
+	{ 0xb107d000, 0xb107d7ff, REGISTRY_ARIN       }, // 177.7.208.0     - 177.7.215.255
+	{ 0xb107d800, 0xb107dfff, REGISTRY_LACNIC     }, // 177.7.216.0     - 177.7.223.255
 	{ 0xb107e000, 0xb107efff, REGISTRY_APNIC      }, // 177.7.224.0     - 177.7.239.255
 	{ 0xb107f000, 0xb10843ff, REGISTRY_LACNIC     }, // 177.7.240.0     - 177.8.67.255
 	{ 0xb1084400, 0xb10844ff, REGISTRY_RIPENCC    }, // 177.8.68.0      - 177.8.68.255
@@ -13791,31 +14187,56 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xb1b00000, 0xb1b0ffff, REGISTRY_ARIN       }, // 177.176.0.0     - 177.176.255.255
 	{ 0xb1b10000, 0xb1b11fff, REGISTRY_RIPENCC    }, // 177.177.0.0     - 177.177.31.255
 	{ 0xb1b12000, 0xb1b12fff, REGISTRY_APNIC      }, // 177.177.32.0    - 177.177.47.255
-	{ 0xb1b13000, 0xb1b13fff, REGISTRY_LACNIC     }, // 177.177.48.0    - 177.177.63.255
+	{ 0xb1b13000, 0xb1b137ff, REGISTRY_ARIN       }, // 177.177.48.0    - 177.177.55.255
+	{ 0xb1b13800, 0xb1b13fff, REGISTRY_LACNIC     }, // 177.177.56.0    - 177.177.63.255
 	{ 0xb1b14000, 0xb1b15fff, REGISTRY_RIPENCC    }, // 177.177.64.0    - 177.177.95.255
-	{ 0xb1b16000, 0xb1b16fff, REGISTRY_LACNIC     }, // 177.177.96.0    - 177.177.111.255
+	{ 0xb1b16000, 0xb1b167ff, REGISTRY_LACNIC     }, // 177.177.96.0    - 177.177.103.255
+	{ 0xb1b16800, 0xb1b16fff, REGISTRY_ARIN       }, // 177.177.104.0   - 177.177.111.255
 	{ 0xb1b17000, 0xb1b17fff, REGISTRY_APNIC      }, // 177.177.112.0   - 177.177.127.255
 	{ 0xb1b18000, 0xb1b1bfff, REGISTRY_RIPENCC    }, // 177.177.128.0   - 177.177.191.255
-	{ 0xb1b1c000, 0xb1b1cfff, REGISTRY_LACNIC     }, // 177.177.192.0   - 177.177.207.255
+	{ 0xb1b1c000, 0xb1b1c7ff, REGISTRY_ARIN       }, // 177.177.192.0   - 177.177.199.255
+	{ 0xb1b1c800, 0xb1b1cfff, REGISTRY_LACNIC     }, // 177.177.200.0   - 177.177.207.255
 	{ 0xb1b1d000, 0xb1b1ffff, REGISTRY_RIPENCC    }, // 177.177.208.0   - 177.177.255.255
 	{ 0xb1b20000, 0xb1b3ffff, REGISTRY_ARIN       }, // 177.178.0.0     - 177.179.255.255
-	{ 0xb1b40000, 0xb1c99fff, REGISTRY_LACNIC     }, // 177.180.0.0     - 177.201.159.255
+	{ 0xb1b40000, 0xb1c937ff, REGISTRY_LACNIC     }, // 177.180.0.0     - 177.201.55.255
+	{ 0xb1c93800, 0xb1c93fff, REGISTRY_ARIN       }, // 177.201.56.0    - 177.201.63.255
+	{ 0xb1c94000, 0xb1c947ff, REGISTRY_LACNIC     }, // 177.201.64.0    - 177.201.71.255
+	{ 0xb1c94800, 0xb1c957ff, REGISTRY_ARIN       }, // 177.201.72.0    - 177.201.87.255
+	{ 0xb1c95800, 0xb1c98fff, REGISTRY_LACNIC     }, // 177.201.88.0    - 177.201.143.255
+	{ 0xb1c99000, 0xb1c997ff, REGISTRY_ARIN       }, // 177.201.144.0   - 177.201.151.255
+	{ 0xb1c99800, 0xb1c99fff, REGISTRY_LACNIC     }, // 177.201.152.0   - 177.201.159.255
 	{ 0xb1c9a000, 0xb1c9dfff, REGISTRY_RIPENCC    }, // 177.201.160.0   - 177.201.223.255
 	{ 0xb1c9e000, 0xb1c9efff, REGISTRY_APNIC      }, // 177.201.224.0   - 177.201.239.255
-	{ 0xb1c9f000, 0xb1ca3fff, REGISTRY_LACNIC     }, // 177.201.240.0   - 177.202.63.255
+	{ 0xb1c9f000, 0xb1ca07ff, REGISTRY_LACNIC     }, // 177.201.240.0   - 177.202.7.255
+	{ 0xb1ca0800, 0xb1ca17ff, REGISTRY_ARIN       }, // 177.202.8.0     - 177.202.23.255
+	{ 0xb1ca1800, 0xb1ca1fff, REGISTRY_LACNIC     }, // 177.202.24.0    - 177.202.31.255
+	{ 0xb1ca2000, 0xb1ca27ff, REGISTRY_ARIN       }, // 177.202.32.0    - 177.202.39.255
+	{ 0xb1ca2800, 0xb1ca3fff, REGISTRY_LACNIC     }, // 177.202.40.0    - 177.202.63.255
 	{ 0xb1ca4000, 0xb1ca7fff, REGISTRY_RIPENCC    }, // 177.202.64.0    - 177.202.127.255
-	{ 0xb1ca8000, 0xb1cabfff, REGISTRY_LACNIC     }, // 177.202.128.0   - 177.202.191.255
+	{ 0xb1ca8000, 0xb1caa7ff, REGISTRY_LACNIC     }, // 177.202.128.0   - 177.202.167.255
+	{ 0xb1caa800, 0xb1cab7ff, REGISTRY_ARIN       }, // 177.202.168.0   - 177.202.183.255
+	{ 0xb1cab800, 0xb1cabfff, REGISTRY_LACNIC     }, // 177.202.184.0   - 177.202.191.255
 	{ 0xb1cac000, 0xb1cacfff, REGISTRY_RIPENCC    }, // 177.202.192.0   - 177.202.207.255
-	{ 0xb1cad000, 0xb1caefff, REGISTRY_LACNIC     }, // 177.202.208.0   - 177.202.239.255
+	{ 0xb1cad000, 0xb1cad7ff, REGISTRY_LACNIC     }, // 177.202.208.0   - 177.202.215.255
+	{ 0xb1cad800, 0xb1cae7ff, REGISTRY_ARIN       }, // 177.202.216.0   - 177.202.231.255
+	{ 0xb1cae800, 0xb1caefff, REGISTRY_LACNIC     }, // 177.202.232.0   - 177.202.239.255
 	{ 0xb1caf000, 0xb1caffff, REGISTRY_RIPENCC    }, // 177.202.240.0   - 177.202.255.255
-	{ 0xb1cb0000, 0xb1cb2fff, REGISTRY_LACNIC     }, // 177.203.0.0     - 177.203.47.255
+	{ 0xb1cb0000, 0xb1cb0fff, REGISTRY_LACNIC     }, // 177.203.0.0     - 177.203.15.255
+	{ 0xb1cb1000, 0xb1cb17ff, REGISTRY_ARIN       }, // 177.203.16.0    - 177.203.23.255
+	{ 0xb1cb1800, 0xb1cb27ff, REGISTRY_LACNIC     }, // 177.203.24.0    - 177.203.39.255
+	{ 0xb1cb2800, 0xb1cb2fff, REGISTRY_ARIN       }, // 177.203.40.0    - 177.203.47.255
 	{ 0xb1cb3000, 0xb1cb3fff, REGISTRY_RIPENCC    }, // 177.203.48.0    - 177.203.63.255
-	{ 0xb1cb4000, 0xb1cb4fff, REGISTRY_LACNIC     }, // 177.203.64.0    - 177.203.79.255
+	{ 0xb1cb4000, 0xb1cb47ff, REGISTRY_ARIN       }, // 177.203.64.0    - 177.203.71.255
+	{ 0xb1cb4800, 0xb1cb4fff, REGISTRY_LACNIC     }, // 177.203.72.0    - 177.203.79.255
 	{ 0xb1cb5000, 0xb1cb5fff, REGISTRY_APNIC      }, // 177.203.80.0    - 177.203.95.255
 	{ 0xb1cb6000, 0xb1cb7fff, REGISTRY_RIPENCC    }, // 177.203.96.0    - 177.203.127.255
 	{ 0xb1cb8000, 0xb1cb9fff, REGISTRY_LACNIC     }, // 177.203.128.0   - 177.203.159.255
 	{ 0xb1cba000, 0xb1cbafff, REGISTRY_APNIC      }, // 177.203.160.0   - 177.203.175.255
-	{ 0xb1cbb000, 0xb1cbdfff, REGISTRY_LACNIC     }, // 177.203.176.0   - 177.203.223.255
+	{ 0xb1cbb000, 0xb1cbb7ff, REGISTRY_LACNIC     }, // 177.203.176.0   - 177.203.183.255
+	{ 0xb1cbb800, 0xb1cbbfff, REGISTRY_ARIN       }, // 177.203.184.0   - 177.203.191.255
+	{ 0xb1cbc000, 0xb1cbcfff, REGISTRY_LACNIC     }, // 177.203.192.0   - 177.203.207.255
+	{ 0xb1cbd000, 0xb1cbd7ff, REGISTRY_ARIN       }, // 177.203.208.0   - 177.203.215.255
+	{ 0xb1cbd800, 0xb1cbdfff, REGISTRY_LACNIC     }, // 177.203.216.0   - 177.203.223.255
 	{ 0xb1cbe000, 0xb1cbffff, REGISTRY_RIPENCC    }, // 177.203.224.0   - 177.203.255.255
 	{ 0xb1cc0000, 0xb1cfffff, REGISTRY_LACNIC     }, // 177.204.0.0     - 177.207.255.255
 	{ 0xb1d00000, 0xb1d1ffff, REGISTRY_ARIN       }, // 177.208.0.0     - 177.209.255.255
@@ -13919,16 +14340,21 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xb3000000, 0xb300caff, REGISTRY_LACNIC     }, // 179.0.0.0       - 179.0.202.255
 	{ 0xb300cc00, 0xb33d7fff, REGISTRY_LACNIC     }, // 179.0.204.0     - 179.61.127.255
 	{ 0xb33d8000, 0xb33dffff, REGISTRY_RIPENCC    }, // 179.61.128.0    - 179.61.255.255
-	{ 0xb33e0000, 0xb33fffff, REGISTRY_LACNIC     }, // 179.62.0.0      - 179.63.255.255
+	{ 0xb33e0000, 0xb33ff3ff, REGISTRY_LACNIC     }, // 179.62.0.0      - 179.63.243.255
+	{ 0xb33ff400, 0xb33ff7ff, REGISTRY_RIPENCC    }, // 179.63.244.0    - 179.63.247.255
+	{ 0xb33ff800, 0xb33fffff, REGISTRY_LACNIC     }, // 179.63.248.0    - 179.63.255.255
 	{ 0xb3400000, 0xb340ffff, REGISTRY_ARIN       }, // 179.64.0.0      - 179.64.255.255
 	{ 0xb3410000, 0xb341ffff, REGISTRY_APNIC      }, // 179.65.0.0      - 179.65.255.255
 	{ 0xb3420000, 0xb3427fff, REGISTRY_ARIN       }, // 179.66.0.0      - 179.66.127.255
 	{ 0xb3428000, 0xb3429fff, REGISTRY_RIPENCC    }, // 179.66.128.0    - 179.66.159.255
-	{ 0xb342a000, 0xb342afff, REGISTRY_LACNIC     }, // 179.66.160.0    - 179.66.175.255
+	{ 0xb342a000, 0xb342a7ff, REGISTRY_LACNIC     }, // 179.66.160.0    - 179.66.167.255
+	{ 0xb342a800, 0xb342afff, REGISTRY_ARIN       }, // 179.66.168.0    - 179.66.175.255
 	{ 0xb342b000, 0xb342ffff, REGISTRY_RIPENCC    }, // 179.66.176.0    - 179.66.255.255
 	{ 0xb3430000, 0xb3437fff, REGISTRY_ARIN       }, // 179.67.0.0      - 179.67.127.255
 	{ 0xb3438000, 0xb343efff, REGISTRY_RIPENCC    }, // 179.67.128.0    - 179.67.239.255
-	{ 0xb343f000, 0xb3453fff, REGISTRY_LACNIC     }, // 179.67.240.0    - 179.69.63.255
+	{ 0xb343f000, 0xb343f7ff, REGISTRY_LACNIC     }, // 179.67.240.0    - 179.67.247.255
+	{ 0xb343f800, 0xb343ffff, REGISTRY_ARIN       }, // 179.67.248.0    - 179.67.255.255
+	{ 0xb3440000, 0xb3453fff, REGISTRY_LACNIC     }, // 179.68.0.0      - 179.69.63.255
 	{ 0xb3454000, 0xb3457fff, REGISTRY_RIPENCC    }, // 179.69.64.0     - 179.69.127.255
 	{ 0xb3458000, 0xb345ffff, REGISTRY_ARIN       }, // 179.69.128.0    - 179.69.255.255
 	{ 0xb3460000, 0xb347ffff, REGISTRY_APNIC      }, // 179.70.0.0      - 179.71.255.255
@@ -13941,32 +14367,40 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xb3c10000, 0xb3c17fff, REGISTRY_LACNIC     }, // 179.193.0.0     - 179.193.127.255
 	{ 0xb3c18000, 0xb3c3ffff, REGISTRY_ARIN       }, // 179.193.128.0   - 179.195.255.255
 	{ 0xb3c40000, 0xb3c4ffff, REGISTRY_APNIC      }, // 179.196.0.0     - 179.196.255.255
-	{ 0xb3c50000, 0xb3c53fff, REGISTRY_ARIN       }, // 179.197.0.0     - 179.197.63.255
-	{ 0xb3c54000, 0xb3c55fff, REGISTRY_RIPENCC    }, // 179.197.64.0    - 179.197.95.255
-	{ 0xb3c56000, 0xb3c56fff, REGISTRY_LACNIC     }, // 179.197.96.0    - 179.197.111.255
+	{ 0xb3c50000, 0xb3c55fff, REGISTRY_RIPENCC    }, // 179.197.0.0     - 179.197.95.255
+	{ 0xb3c56000, 0xb3c567ff, REGISTRY_ARIN       }, // 179.197.96.0    - 179.197.103.255
+	{ 0xb3c56800, 0xb3c56fff, REGISTRY_LACNIC     }, // 179.197.104.0   - 179.197.111.255
 	{ 0xb3c57000, 0xb3c58fff, REGISTRY_APNIC      }, // 179.197.112.0   - 179.197.143.255
-	{ 0xb3c59000, 0xb3c59fff, REGISTRY_LACNIC     }, // 179.197.144.0   - 179.197.159.255
+	{ 0xb3c59000, 0xb3c597ff, REGISTRY_ARIN       }, // 179.197.144.0   - 179.197.151.255
+	{ 0xb3c59800, 0xb3c59fff, REGISTRY_LACNIC     }, // 179.197.152.0   - 179.197.159.255
 	{ 0xb3c5a000, 0xb3c5cfff, REGISTRY_ARIN       }, // 179.197.160.0   - 179.197.207.255
-	{ 0xb3c5d000, 0xb3c5dfff, REGISTRY_LACNIC     }, // 179.197.208.0   - 179.197.223.255
+	{ 0xb3c5d000, 0xb3c5d7ff, REGISTRY_LACNIC     }, // 179.197.208.0   - 179.197.215.255
+	{ 0xb3c5d800, 0xb3c5dfff, REGISTRY_ARIN       }, // 179.197.216.0   - 179.197.223.255
 	{ 0xb3c5e000, 0xb3c63fff, REGISTRY_RIPENCC    }, // 179.197.224.0   - 179.198.63.255
-	{ 0xb3c64000, 0xb3c64fff, REGISTRY_LACNIC     }, // 179.198.64.0    - 179.198.79.255
+	{ 0xb3c64000, 0xb3c647ff, REGISTRY_ARIN       }, // 179.198.64.0    - 179.198.71.255
+	{ 0xb3c64800, 0xb3c64fff, REGISTRY_LACNIC     }, // 179.198.72.0    - 179.198.79.255
 	{ 0xb3c65000, 0xb3c67fff, REGISTRY_RIPENCC    }, // 179.198.80.0    - 179.198.127.255
 	{ 0xb3c68000, 0xb3c6bfff, REGISTRY_ARIN       }, // 179.198.128.0   - 179.198.191.255
 	{ 0xb3c6c000, 0xb3c6dfff, REGISTRY_RIPENCC    }, // 179.198.192.0   - 179.198.223.255
-	{ 0xb3c6e000, 0xb3c6efff, REGISTRY_LACNIC     }, // 179.198.224.0   - 179.198.239.255
-	{ 0xb3c6f000, 0xb3c77fff, REGISTRY_ARIN       }, // 179.198.240.0   - 179.199.127.255
+	{ 0xb3c6e000, 0xb3c6e7ff, REGISTRY_ARIN       }, // 179.198.224.0   - 179.198.231.255
+	{ 0xb3c6e800, 0xb3c6efff, REGISTRY_LACNIC     }, // 179.198.232.0   - 179.198.239.255
+	{ 0xb3c6f000, 0xb3c6ffff, REGISTRY_APNIC      }, // 179.198.240.0   - 179.198.255.255
+	{ 0xb3c70000, 0xb3c77fff, REGISTRY_ARIN       }, // 179.199.0.0     - 179.199.127.255
 	{ 0xb3c78000, 0xb3c79fff, REGISTRY_RIPENCC    }, // 179.199.128.0   - 179.199.159.255
 	{ 0xb3c7a000, 0xb3c7afff, REGISTRY_APNIC      }, // 179.199.160.0   - 179.199.175.255
-	{ 0xb3c7b000, 0xb3c7bfff, REGISTRY_LACNIC     }, // 179.199.176.0   - 179.199.191.255
-	{ 0xb3c7c000, 0xb3c7ffff, REGISTRY_ARIN       }, // 179.199.192.0   - 179.199.255.255
+	{ 0xb3c7b000, 0xb3c7b7ff, REGISTRY_LACNIC     }, // 179.199.176.0   - 179.199.183.255
+	{ 0xb3c7b800, 0xb3c7ffff, REGISTRY_ARIN       }, // 179.199.184.0   - 179.199.255.255
 	{ 0xb3c80000, 0xb3ebffff, REGISTRY_LACNIC     }, // 179.200.0.0     - 179.235.255.255
 	{ 0xb3ec0000, 0xb3ec2fff, REGISTRY_RIPENCC    }, // 179.236.0.0     - 179.236.47.255
-	{ 0xb3ec3000, 0xb3ec3fff, REGISTRY_LACNIC     }, // 179.236.48.0    - 179.236.63.255
+	{ 0xb3ec3000, 0xb3ec37ff, REGISTRY_ARIN       }, // 179.236.48.0    - 179.236.55.255
+	{ 0xb3ec3800, 0xb3ec3fff, REGISTRY_LACNIC     }, // 179.236.56.0    - 179.236.63.255
 	{ 0xb3ec4000, 0xb3ec5fff, REGISTRY_RIPENCC    }, // 179.236.64.0    - 179.236.95.255
 	{ 0xb3ec6000, 0xb3ec6fff, REGISTRY_APNIC      }, // 179.236.96.0    - 179.236.111.255
 	{ 0xb3ec7000, 0xb3ec7fff, REGISTRY_LACNIC     }, // 179.236.112.0   - 179.236.127.255
 	{ 0xb3ec8000, 0xb3ecbfff, REGISTRY_RIPENCC    }, // 179.236.128.0   - 179.236.191.255
-	{ 0xb3ecc000, 0xb3ecdfff, REGISTRY_LACNIC     }, // 179.236.192.0   - 179.236.223.255
+	{ 0xb3ecc000, 0xb3ecc7ff, REGISTRY_ARIN       }, // 179.236.192.0   - 179.236.199.255
+	{ 0xb3ecc800, 0xb3ecd7ff, REGISTRY_LACNIC     }, // 179.236.200.0   - 179.236.215.255
+	{ 0xb3ecd800, 0xb3ecdfff, REGISTRY_ARIN       }, // 179.236.216.0   - 179.236.223.255
 	{ 0xb3ece000, 0xb3ecffff, REGISTRY_RIPENCC    }, // 179.236.224.0   - 179.236.255.255
 	{ 0xb3ed0000, 0xb3ed3fff, REGISTRY_LACNIC     }, // 179.237.0.0     - 179.237.63.255
 	{ 0xb3ed4000, 0xb3ed7fff, REGISTRY_RIPENCC    }, // 179.237.64.0    - 179.237.127.255
@@ -13974,13 +14408,25 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xb3ef0000, 0xb3efffff, REGISTRY_APNIC      }, // 179.239.0.0     - 179.239.255.255
 	{ 0xb3f00000, 0xb3fbffff, REGISTRY_LACNIC     }, // 179.240.0.0     - 179.251.255.255
 	{ 0xb3fc0000, 0xb3fc0fff, REGISTRY_APNIC      }, // 179.252.0.0     - 179.252.15.255
-	{ 0xb3fc1000, 0xb3fc3fff, REGISTRY_LACNIC     }, // 179.252.16.0    - 179.252.63.255
+	{ 0xb3fc1000, 0xb3fc17ff, REGISTRY_LACNIC     }, // 179.252.16.0    - 179.252.23.255
+	{ 0xb3fc1800, 0xb3fc27ff, REGISTRY_ARIN       }, // 179.252.24.0    - 179.252.39.255
+	{ 0xb3fc2800, 0xb3fc37ff, REGISTRY_LACNIC     }, // 179.252.40.0    - 179.252.55.255
+	{ 0xb3fc3800, 0xb3fc3fff, REGISTRY_ARIN       }, // 179.252.56.0    - 179.252.63.255
 	{ 0xb3fc4000, 0xb3fc4fff, REGISTRY_APNIC      }, // 179.252.64.0    - 179.252.79.255
-	{ 0xb3fc5000, 0xb3fc9fff, REGISTRY_LACNIC     }, // 179.252.80.0    - 179.252.159.255
+	{ 0xb3fc5000, 0xb3fc57ff, REGISTRY_LACNIC     }, // 179.252.80.0    - 179.252.87.255
+	{ 0xb3fc5800, 0xb3fc5fff, REGISTRY_ARIN       }, // 179.252.88.0    - 179.252.95.255
+	{ 0xb3fc6000, 0xb3fc87ff, REGISTRY_LACNIC     }, // 179.252.96.0    - 179.252.135.255
+	{ 0xb3fc8800, 0xb3fc8fff, REGISTRY_ARIN       }, // 179.252.136.0   - 179.252.143.255
+	{ 0xb3fc9000, 0xb3fc97ff, REGISTRY_LACNIC     }, // 179.252.144.0   - 179.252.151.255
+	{ 0xb3fc9800, 0xb3fc9fff, REGISTRY_ARIN       }, // 179.252.152.0   - 179.252.159.255
 	{ 0xb3fca000, 0xb3fcafff, REGISTRY_APNIC      }, // 179.252.160.0   - 179.252.175.255
-	{ 0xb3fcb000, 0xb3fccfff, REGISTRY_LACNIC     }, // 179.252.176.0   - 179.252.207.255
+	{ 0xb3fcb000, 0xb3fcb7ff, REGISTRY_LACNIC     }, // 179.252.176.0   - 179.252.183.255
+	{ 0xb3fcb800, 0xb3fcbfff, REGISTRY_ARIN       }, // 179.252.184.0   - 179.252.191.255
+	{ 0xb3fcc000, 0xb3fccfff, REGISTRY_LACNIC     }, // 179.252.192.0   - 179.252.207.255
 	{ 0xb3fcd000, 0xb3fcdfff, REGISTRY_RIPENCC    }, // 179.252.208.0   - 179.252.223.255
-	{ 0xb3fce000, 0xb3fd1fff, REGISTRY_LACNIC     }, // 179.252.224.0   - 179.253.31.255
+	{ 0xb3fce000, 0xb3fcffff, REGISTRY_LACNIC     }, // 179.252.224.0   - 179.252.255.255
+	{ 0xb3fd0000, 0xb3fd07ff, REGISTRY_ARIN       }, // 179.253.0.0     - 179.253.7.255
+	{ 0xb3fd0800, 0xb3fd1fff, REGISTRY_LACNIC     }, // 179.253.8.0     - 179.253.31.255
 	{ 0xb3fd2000, 0xb3fdbfff, REGISTRY_RIPENCC    }, // 179.253.32.0    - 179.253.191.255
 	{ 0xb3fdc000, 0xb3fddfff, REGISTRY_LACNIC     }, // 179.253.192.0   - 179.253.223.255
 	{ 0xb3fde000, 0xb3fdffff, REGISTRY_ARIN       }, // 179.253.224.0   - 179.253.255.255
@@ -13988,12 +14434,21 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xb3fe1000, 0xb3fe3fff, REGISTRY_LACNIC     }, // 179.254.16.0    - 179.254.63.255
 	{ 0xb3fe4000, 0xb3fedfff, REGISTRY_RIPENCC    }, // 179.254.64.0    - 179.254.223.255
 	{ 0xb3fee000, 0xb3feefff, REGISTRY_APNIC      }, // 179.254.224.0   - 179.254.239.255
-	{ 0xb3fef000, 0xb3ff4fff, REGISTRY_LACNIC     }, // 179.254.240.0   - 179.255.79.255
-	{ 0xb3ff5000, 0xb3ff9fff, REGISTRY_ARIN       }, // 179.255.80.0    - 179.255.159.255
-	{ 0xb3ffa000, 0xb3ffafff, REGISTRY_LACNIC     }, // 179.255.160.0   - 179.255.175.255
+	{ 0xb3fef000, 0xb3ff0fff, REGISTRY_LACNIC     }, // 179.254.240.0   - 179.255.15.255
+	{ 0xb3ff1000, 0xb3ff17ff, REGISTRY_ARIN       }, // 179.255.16.0    - 179.255.23.255
+	{ 0xb3ff1800, 0xb3ff27ff, REGISTRY_LACNIC     }, // 179.255.24.0    - 179.255.39.255
+	{ 0xb3ff2800, 0xb3ff37ff, REGISTRY_ARIN       }, // 179.255.40.0    - 179.255.55.255
+	{ 0xb3ff3800, 0xb3ff47ff, REGISTRY_LACNIC     }, // 179.255.56.0    - 179.255.71.255
+	{ 0xb3ff4800, 0xb3ff4fff, REGISTRY_ARIN       }, // 179.255.72.0    - 179.255.79.255
+	{ 0xb3ff5000, 0xb3ff5fff, REGISTRY_APNIC      }, // 179.255.80.0    - 179.255.95.255
+	{ 0xb3ff6000, 0xb3ffa7ff, REGISTRY_ARIN       }, // 179.255.96.0    - 179.255.167.255
+	{ 0xb3ffa800, 0xb3ffafff, REGISTRY_LACNIC     }, // 179.255.168.0   - 179.255.175.255
 	{ 0xb3ffb000, 0xb3ffbfff, REGISTRY_RIPENCC    }, // 179.255.176.0   - 179.255.191.255
-	{ 0xb3ffc000, 0xb3ffcfff, REGISTRY_ARIN       }, // 179.255.192.0   - 179.255.207.255
-	{ 0xb3ffd000, 0xb3ffffff, REGISTRY_LACNIC     }, // 179.255.208.0   - 179.255.255.255
+	{ 0xb3ffc000, 0xb3ffcfff, REGISTRY_APNIC      }, // 179.255.192.0   - 179.255.207.255
+	{ 0xb3ffd000, 0xb3ffd7ff, REGISTRY_ARIN       }, // 179.255.208.0   - 179.255.215.255
+	{ 0xb3ffd800, 0xb3ffdfff, REGISTRY_LACNIC     }, // 179.255.216.0   - 179.255.223.255
+	{ 0xb3ffe000, 0xb3ffe7ff, REGISTRY_ARIN       }, // 179.255.224.0   - 179.255.231.255
+	{ 0xb3ffe800, 0xb3ffffff, REGISTRY_LACNIC     }, // 179.255.232.0   - 179.255.255.255
 	{ 0xb4000000, 0xb45c7fff, REGISTRY_APNIC      }, // 180.0.0.0       - 180.92.127.255
 	{ 0xb45c8000, 0xb45c9fff, REGISTRY_RIPENCC    }, // 180.92.128.0    - 180.92.159.255
 	{ 0xb45ca000, 0xb45e04ff, REGISTRY_APNIC      }, // 180.92.160.0    - 180.94.4.255
@@ -14012,7 +14467,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xb4b58000, 0xb4b59fff, REGISTRY_APNIC      }, // 180.181.128.0   - 180.181.159.255
 	{ 0xb4b5a000, 0xb4b5bfff, REGISTRY_ARIN       }, // 180.181.160.0   - 180.181.191.255
 	{ 0xb4b5c000, 0xb4d33fff, REGISTRY_APNIC      }, // 180.181.192.0   - 180.211.63.255
-	{ 0xb4d34800, 0xb4d69fff, REGISTRY_APNIC      }, // 180.211.72.0    - 180.214.159.255
+	{ 0xb4d34800, 0xb4d6a7ff, REGISTRY_APNIC      }, // 180.211.72.0    - 180.214.167.255
 	{ 0xb4d6b000, 0xb4dec3ff, REGISTRY_APNIC      }, // 180.214.176.0   - 180.222.195.255
 	{ 0xb4dec800, 0xb4e9ffff, REGISTRY_APNIC      }, // 180.222.200.0   - 180.233.255.255
 	{ 0xb4ea0000, 0xb4eaffff, REGISTRY_RIPENCC    }, // 180.234.0.0     - 180.234.255.255
@@ -14038,7 +14493,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xb5e08000, 0xb5e09fff, REGISTRY_ARIN       }, // 181.224.128.0   - 181.224.159.255
 	{ 0xb5e0a000, 0xb5e0a5ff, REGISTRY_LACNIC     }, // 181.224.160.0   - 181.224.165.255
 	{ 0xb5e0a600, 0xb5e0a7ff, REGISTRY_RIPENCC    }, // 181.224.166.0   - 181.224.167.255
-	{ 0xb5e0a800, 0xb5ffffff, REGISTRY_LACNIC     }, // 181.224.168.0   - 181.255.255.255
+	{ 0xb5e0a800, 0xb5e7ffff, REGISTRY_LACNIC     }, // 181.224.168.0   - 181.231.255.255
+	{ 0xb5e80000, 0xb5e83fff, REGISTRY_APNIC      }, // 181.232.0.0     - 181.232.63.255
+	{ 0xb5e84000, 0xb5ffffff, REGISTRY_LACNIC     }, // 181.232.64.0    - 181.255.255.255
 	{ 0xb6000000, 0xb6108bff, REGISTRY_APNIC      }, // 182.0.0.0       - 182.16.139.255
 	{ 0xb6109000, 0xb617ffff, REGISTRY_APNIC      }, // 182.16.144.0    - 182.23.255.255
 	{ 0xb6180000, 0xb61effff, REGISTRY_ARIN       }, // 182.24.0.0      - 182.30.255.255
@@ -14057,19 +14514,16 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xb8520000, 0xb852ffff, REGISTRY_APNIC      }, // 184.82.0.0      - 184.82.255.255
 	{ 0xb8530000, 0xb8ffffff, REGISTRY_ARIN       }, // 184.83.0.0      - 184.255.255.255
 	{ 0xb9000000, 0xb90000ff, REGISTRY_RIPENCC    }, // 185.0.0.0       - 185.0.0.255
-	{ 0xb9000200, 0xb90019ff, REGISTRY_RIPENCC    }, // 185.0.2.0       - 185.0.25.255
-	{ 0xb9001b00, 0xb90021ff, REGISTRY_RIPENCC    }, // 185.0.27.0      - 185.0.33.255
+	{ 0xb9000200, 0xb90021ff, REGISTRY_RIPENCC    }, // 185.0.2.0       - 185.0.33.255
 	{ 0xb9002300, 0xb90026ff, REGISTRY_RIPENCC    }, // 185.0.35.0      - 185.0.38.255
 	{ 0xb9002800, 0xb900283f, REGISTRY_RIPENCC    }, // 185.0.40.0      - 185.0.40.63
-	{ 0xb9002a00, 0xb90035ff, REGISTRY_RIPENCC    }, // 185.0.42.0      - 185.0.53.255
-	{ 0xb9010000, 0xb90102ff, REGISTRY_RIPENCC    }, // 185.1.0.0       - 185.1.2.255
-	{ 0xb9010400, 0xb90114ff, REGISTRY_RIPENCC    }, // 185.1.4.0       - 185.1.20.255
-	{ 0xb9011600, 0xb9011bff, REGISTRY_RIPENCC    }, // 185.1.22.0      - 185.1.27.255
+	{ 0xb9002900, 0xb90035ff, REGISTRY_RIPENCC    }, // 185.0.41.0      - 185.0.53.255
+	{ 0xb9010000, 0xb9011bff, REGISTRY_RIPENCC    }, // 185.1.0.0       - 185.1.27.255
 	{ 0xb9011d00, 0xb90130ff, REGISTRY_RIPENCC    }, // 185.1.29.0      - 185.1.48.255
 	{ 0xb9013200, 0xb90133ff, REGISTRY_RIPENCC    }, // 185.1.50.0      - 185.1.51.255
 	{ 0xb9013500, 0xb90137ff, REGISTRY_RIPENCC    }, // 185.1.53.0      - 185.1.55.255
 	{ 0xb9013900, 0xb9014eff, REGISTRY_RIPENCC    }, // 185.1.57.0      - 185.1.78.255
-	{ 0xb9015000, 0xb9015bff, REGISTRY_RIPENCC    }, // 185.1.80.0      - 185.1.91.255
+	{ 0xb9015100, 0xb9015bff, REGISTRY_RIPENCC    }, // 185.1.81.0      - 185.1.91.255
 	{ 0xb9015d00, 0xb9018bff, REGISTRY_RIPENCC    }, // 185.1.93.0      - 185.1.139.255
 	{ 0xb9018d00, 0xb90193ff, REGISTRY_RIPENCC    }, // 185.1.141.0     - 185.1.147.255
 	{ 0xb9019500, 0xb90197ff, REGISTRY_RIPENCC    }, // 185.1.149.0     - 185.1.151.255
@@ -14086,8 +14540,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xb901fc00, 0xb901fdff, REGISTRY_RIPENCC    }, // 185.1.252.0     - 185.1.253.255
 	{ 0xb9020000, 0xb9070bff, REGISTRY_RIPENCC    }, // 185.2.0.0       - 185.7.11.255
 	{ 0xb9070c00, 0xb9070eff, REGISTRY_ARIN       }, // 185.7.12.0      - 185.7.14.255
-	{ 0xb9070f00, 0xb907acff, REGISTRY_RIPENCC    }, // 185.7.15.0      - 185.7.172.255
-	{ 0xb907ae00, 0xb90863ff, REGISTRY_RIPENCC    }, // 185.7.174.0     - 185.8.99.255
+	{ 0xb9070f00, 0xb90863ff, REGISTRY_RIPENCC    }, // 185.7.15.0      - 185.8.99.255
 	{ 0xb9086400, 0xb90867ff, REGISTRY_APNIC      }, // 185.8.100.0     - 185.8.103.255
 	{ 0xb9086800, 0xb90c06ff, REGISTRY_RIPENCC    }, // 185.8.104.0     - 185.12.6.255
 	{ 0xb90c0700, 0xb90c07ff, REGISTRY_LACNIC     }, // 185.12.7.0      - 185.12.7.255
@@ -14107,8 +14560,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xb91c5600, 0xb91c57ff, REGISTRY_ARIN       }, // 185.28.86.0     - 185.28.87.255
 	{ 0xb91c5800, 0xb91cd7ff, REGISTRY_RIPENCC    }, // 185.28.88.0     - 185.28.215.255
 	{ 0xb91cd800, 0xb91cdbff, REGISTRY_LACNIC     }, // 185.28.216.0    - 185.28.219.255
-	{ 0xb91cdc00, 0xb91d86ff, REGISTRY_RIPENCC    }, // 185.28.220.0    - 185.29.134.255
-	{ 0xb91d8800, 0xb91e47ff, REGISTRY_RIPENCC    }, // 185.29.136.0    - 185.30.71.255
+	{ 0xb91cdc00, 0xb91e47ff, REGISTRY_RIPENCC    }, // 185.28.220.0    - 185.30.71.255
 	{ 0xb91e4800, 0xb91e4bff, REGISTRY_ARIN       }, // 185.30.72.0     - 185.30.75.255
 	{ 0xb91e4c00, 0xb91ee8ff, REGISTRY_RIPENCC    }, // 185.30.76.0     - 185.30.232.255
 	{ 0xb91eec00, 0xb9212bff, REGISTRY_RIPENCC    }, // 185.30.236.0    - 185.33.43.255
@@ -14116,7 +14568,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xb9212d00, 0xb923f3ff, REGISTRY_RIPENCC    }, // 185.33.45.0     - 185.35.243.255
 	{ 0xb923f400, 0xb923f7ff, REGISTRY_ARIN       }, // 185.35.244.0    - 185.35.247.255
 	{ 0xb923f800, 0xb924dfff, REGISTRY_RIPENCC    }, // 185.35.248.0    - 185.36.223.255
-	{ 0xb924e400, 0xb926d1ff, REGISTRY_RIPENCC    }, // 185.36.228.0    - 185.38.209.255
+	{ 0xb924e400, 0xb925abff, REGISTRY_RIPENCC    }, // 185.36.228.0    - 185.37.171.255
+	{ 0xb925b000, 0xb926d1ff, REGISTRY_RIPENCC    }, // 185.37.176.0    - 185.38.209.255
 	{ 0xb926d200, 0xb926d3ff, REGISTRY_ARIN       }, // 185.38.210.0    - 185.38.211.255
 	{ 0xb926d400, 0xb92733ff, REGISTRY_RIPENCC    }, // 185.38.212.0    - 185.39.51.255
 	{ 0xb9273400, 0xb92737ff, REGISTRY_ARIN       }, // 185.39.52.0     - 185.39.55.255
@@ -14128,15 +14581,19 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xb9393c00, 0xb9393fff, REGISTRY_ARIN       }, // 185.57.60.0     - 185.57.63.255
 	{ 0xb9394000, 0xb93b77ff, REGISTRY_RIPENCC    }, // 185.57.64.0     - 185.59.119.255
 	{ 0xb93b7c00, 0xb93bc3ff, REGISTRY_RIPENCC    }, // 185.59.124.0    - 185.59.195.255
-	{ 0xb93bc800, 0xb93cabff, REGISTRY_RIPENCC    }, // 185.59.200.0    - 185.60.171.255
+	{ 0xb93bc800, 0xb93c3bff, REGISTRY_RIPENCC    }, // 185.59.200.0    - 185.60.59.255
+	{ 0xb93c4000, 0xb93cabff, REGISTRY_RIPENCC    }, // 185.60.64.0     - 185.60.171.255
 	{ 0xb93cac00, 0xb93cafff, REGISTRY_LACNIC     }, // 185.60.172.0    - 185.60.175.255
 	{ 0xb93cb000, 0xb93d8bff, REGISTRY_RIPENCC    }, // 185.60.176.0    - 185.61.139.255
 	{ 0xb93d8c00, 0xb93d8fff, REGISTRY_APNIC      }, // 185.61.140.0    - 185.61.143.255
 	{ 0xb93d9000, 0xb93f54ff, REGISTRY_RIPENCC    }, // 185.61.144.0    - 185.63.84.255
-	{ 0xb93f5600, 0xb94191ff, REGISTRY_RIPENCC    }, // 185.63.86.0     - 185.65.145.255
+	{ 0xb93f5600, 0xb93f56ff, REGISTRY_RIPENCC    }, // 185.63.86.0     - 185.63.86.255
+	{ 0xb93f5800, 0xb94004ff, REGISTRY_RIPENCC    }, // 185.63.88.0     - 185.64.4.255
+	{ 0xb9400600, 0xb94191ff, REGISTRY_RIPENCC    }, // 185.64.6.0      - 185.65.145.255
 	{ 0xb9419200, 0xb94193ff, REGISTRY_ARIN       }, // 185.65.146.0    - 185.65.147.255
 	{ 0xb9419400, 0xb94207ff, REGISTRY_RIPENCC    }, // 185.65.148.0    - 185.66.7.255
-	{ 0xb9420c00, 0xb94557ff, REGISTRY_RIPENCC    }, // 185.66.12.0     - 185.69.87.255
+	{ 0xb9420c00, 0xb9453fff, REGISTRY_RIPENCC    }, // 185.66.12.0     - 185.69.63.255
+	{ 0xb9454400, 0xb94557ff, REGISTRY_RIPENCC    }, // 185.69.68.0     - 185.69.87.255
 	{ 0xb9455800, 0xb9455bff, REGISTRY_ARIN       }, // 185.69.88.0     - 185.69.91.255
 	{ 0xb9455c00, 0xb9456fff, REGISTRY_RIPENCC    }, // 185.69.92.0     - 185.69.111.255
 	{ 0xb9457400, 0xb94707ff, REGISTRY_RIPENCC    }, // 185.69.116.0    - 185.71.7.255
@@ -14159,8 +14616,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xb9514600, 0xb95146ff, REGISTRY_APNIC      }, // 185.81.70.0     - 185.81.70.255
 	{ 0xb9514700, 0xb95187ff, REGISTRY_RIPENCC    }, // 185.81.71.0     - 185.81.135.255
 	{ 0xb9518800, 0xb9518bff, REGISTRY_ARIN       }, // 185.81.136.0    - 185.81.139.255
-	{ 0xb9518c00, 0xb9539eff, REGISTRY_RIPENCC    }, // 185.81.140.0    - 185.83.158.255
-	{ 0xb9539f00, 0xb9539fff, REGISTRY_ARIN       }, // 185.83.159.0    - 185.83.159.255
+	{ 0xb9518c00, 0xb9539dff, REGISTRY_RIPENCC    }, // 185.81.140.0    - 185.83.157.255
+	{ 0xb9539e00, 0xb9539fff, REGISTRY_ARIN       }, // 185.83.158.0    - 185.83.159.255
 	{ 0xb953a000, 0xb955c3ff, REGISTRY_RIPENCC    }, // 185.83.160.0    - 185.85.195.255
 	{ 0xb955c400, 0xb955c7ff, REGISTRY_ARIN       }, // 185.85.196.0    - 185.85.199.255
 	{ 0xb955c800, 0xb95af3ff, REGISTRY_RIPENCC    }, // 185.85.200.0    - 185.90.243.255
@@ -14195,9 +14652,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xb9739800, 0xb9739bff, REGISTRY_ARIN       }, // 185.115.152.0   - 185.115.155.255
 	{ 0xb9739c00, 0xb973a3ff, REGISTRY_RIPENCC    }, // 185.115.156.0   - 185.115.163.255
 	{ 0xb973a400, 0xb973a7ff, REGISTRY_APNIC      }, // 185.115.164.0   - 185.115.167.255
-	{ 0xb973a800, 0xb9763bff, REGISTRY_RIPENCC    }, // 185.115.168.0   - 185.118.59.255
-	{ 0xb9764000, 0xb977cbff, REGISTRY_RIPENCC    }, // 185.118.64.0    - 185.119.203.255
-	{ 0xb977d000, 0xb97903ff, REGISTRY_RIPENCC    }, // 185.119.208.0   - 185.121.3.255
+	{ 0xb973a800, 0xb97903ff, REGISTRY_RIPENCC    }, // 185.115.168.0   - 185.121.3.255
 	{ 0xb9790400, 0xb97907ff, REGISTRY_ARIN       }, // 185.121.4.0     - 185.121.7.255
 	{ 0xb9790800, 0xb97aefff, REGISTRY_RIPENCC    }, // 185.121.8.0     - 185.122.239.255
 	{ 0xb97af000, 0xb97af3ff, REGISTRY_LACNIC     }, // 185.122.240.0   - 185.122.243.255
@@ -14217,7 +14672,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xb9818c00, 0xb9818fff, REGISTRY_APNIC      }, // 185.129.140.0   - 185.129.143.255
 	{ 0xb9819000, 0xb98230ff, REGISTRY_RIPENCC    }, // 185.129.144.0   - 185.130.48.255
 	{ 0xb9823100, 0xb98231ff, REGISTRY_APNIC      }, // 185.130.49.0    - 185.130.49.255
-	{ 0xb9823200, 0xb9842fff, REGISTRY_RIPENCC    }, // 185.130.50.0    - 185.132.47.255
+	{ 0xb9823200, 0xb98263ff, REGISTRY_RIPENCC    }, // 185.130.50.0    - 185.130.99.255
+	{ 0xb9826500, 0xb9842fff, REGISTRY_RIPENCC    }, // 185.130.101.0   - 185.132.47.255
 	{ 0xb9843000, 0xb98433ff, REGISTRY_ARIN       }, // 185.132.48.0    - 185.132.51.255
 	{ 0xb9843400, 0xb98522ff, REGISTRY_RIPENCC    }, // 185.132.52.0    - 185.133.34.255
 	{ 0xb9852300, 0xb98523ff, REGISTRY_LACNIC     }, // 185.133.35.0    - 185.133.35.255
@@ -14249,12 +14705,15 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xb997b800, 0xb997bbff, REGISTRY_ARIN       }, // 185.151.184.0   - 185.151.187.255
 	{ 0xb997bc00, 0xb99f58ff, REGISTRY_RIPENCC    }, // 185.151.188.0   - 185.159.88.255
 	{ 0xb99f5900, 0xb99f59ff, REGISTRY_ARIN       }, // 185.159.89.0    - 185.159.89.255
-	{ 0xb99f5a00, 0xb9a3f7ff, REGISTRY_RIPENCC    }, // 185.159.90.0    - 185.163.247.255
+	{ 0xb99f5a00, 0xb9a053ff, REGISTRY_RIPENCC    }, // 185.159.90.0    - 185.160.83.255
+	{ 0xb9a05800, 0xb9a347ff, REGISTRY_RIPENCC    }, // 185.160.88.0    - 185.163.71.255
+	{ 0xb9a34800, 0xb9a34bff, REGISTRY_ARIN       }, // 185.163.72.0    - 185.163.75.255
+	{ 0xb9a34c00, 0xb9a3f7ff, REGISTRY_RIPENCC    }, // 185.163.76.0    - 185.163.247.255
 	{ 0xb9a3fc00, 0xb9a4f3ff, REGISTRY_RIPENCC    }, // 185.163.252.0   - 185.164.243.255
 	{ 0xb9a4f400, 0xb9a4f7ff, REGISTRY_APNIC      }, // 185.164.244.0   - 185.164.247.255
 	{ 0xb9a4f800, 0xb9a59bff, REGISTRY_RIPENCC    }, // 185.164.248.0   - 185.165.155.255
 	{ 0xb9a5a000, 0xb9a5bbff, REGISTRY_RIPENCC    }, // 185.165.160.0   - 185.165.187.255
-	{ 0xb9a5c000, 0xb9a5d3ff, REGISTRY_RIPENCC    }, // 185.165.192.0   - 185.165.211.255
+	{ 0xb9a5c100, 0xb9a5d3ff, REGISTRY_RIPENCC    }, // 185.165.193.0   - 185.165.211.255
 	{ 0xb9a5d400, 0xb9a5d7ff, REGISTRY_ARIN       }, // 185.165.212.0   - 185.165.215.255
 	{ 0xb9a5d800, 0xb9a70bff, REGISTRY_RIPENCC    }, // 185.165.216.0   - 185.167.11.255
 	{ 0xb9a71000, 0xb9a73bff, REGISTRY_RIPENCC    }, // 185.167.16.0    - 185.167.59.255
@@ -14280,7 +14739,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xb9b03800, 0xb9b117ff, REGISTRY_RIPENCC    }, // 185.176.56.0    - 185.177.23.255
 	{ 0xb9b11800, 0xb9b11bff, REGISTRY_ARIN       }, // 185.177.24.0    - 185.177.27.255
 	{ 0xb9b11c00, 0xb9b1afff, REGISTRY_RIPENCC    }, // 185.177.28.0    - 185.177.175.255
-	{ 0xb9b1b400, 0xb9b28fff, REGISTRY_RIPENCC    }, // 185.177.180.0   - 185.178.143.255
+	{ 0xb9b1b400, 0xb9b26bff, REGISTRY_RIPENCC    }, // 185.177.180.0   - 185.178.107.255
+	{ 0xb9b27000, 0xb9b28fff, REGISTRY_RIPENCC    }, // 185.178.112.0   - 185.178.143.255
 	{ 0xb9b29000, 0xb9b293ff, REGISTRY_APNIC      }, // 185.178.144.0   - 185.178.147.255
 	{ 0xb9b29400, 0xb9b297ff, REGISTRY_RIPENCC    }, // 185.178.148.0   - 185.178.151.255
 	{ 0xb9b29800, 0xb9b299ff, REGISTRY_ARIN       }, // 185.178.152.0   - 185.178.153.255
@@ -14296,7 +14756,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xb9bda000, 0xb9bda3ff, REGISTRY_APNIC      }, // 185.189.160.0   - 185.189.163.255
 	{ 0xb9bda400, 0xb9bdefff, REGISTRY_RIPENCC    }, // 185.189.164.0   - 185.189.239.255
 	{ 0xb9bdf000, 0xb9bdf3ff, REGISTRY_APNIC      }, // 185.189.240.0   - 185.189.243.255
-	{ 0xb9bdf400, 0xb9be17ff, REGISTRY_RIPENCC    }, // 185.189.244.0   - 185.190.23.255
+	{ 0xb9bdf400, 0xb9be10ff, REGISTRY_RIPENCC    }, // 185.189.244.0   - 185.190.16.255
+	{ 0xb9be1100, 0xb9be12ff, REGISTRY_APNIC      }, // 185.190.17.0    - 185.190.18.255
+	{ 0xb9be1300, 0xb9be17ff, REGISTRY_RIPENCC    }, // 185.190.19.0    - 185.190.23.255
 	{ 0xb9be1900, 0xb9be2cff, REGISTRY_RIPENCC    }, // 185.190.25.0    - 185.190.44.255
 	{ 0xb9be2d00, 0xb9be2dff, REGISTRY_ARIN       }, // 185.190.45.0    - 185.190.45.255
 	{ 0xb9be2e00, 0xb9bf7fff, REGISTRY_RIPENCC    }, // 185.190.46.0    - 185.191.127.255
@@ -14309,13 +14771,12 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xb9c27400, 0xb9c277ff, REGISTRY_ARIN       }, // 185.194.116.0   - 185.194.119.255
 	{ 0xb9c27800, 0xb9c2e3ff, REGISTRY_RIPENCC    }, // 185.194.120.0   - 185.194.227.255
 	{ 0xb9c2e400, 0xb9c2e7ff, REGISTRY_ARIN       }, // 185.194.228.0   - 185.194.231.255
-	{ 0xb9c2e800, 0xb9c407ff, REGISTRY_RIPENCC    }, // 185.194.232.0   - 185.196.7.255
-	{ 0xb9c40c00, 0xb9c42dff, REGISTRY_RIPENCC    }, // 185.196.12.0    - 185.196.45.255
-	{ 0xb9c42f00, 0xb9c50fff, REGISTRY_RIPENCC    }, // 185.196.47.0    - 185.197.15.255
+	{ 0xb9c2e800, 0xb9c50fff, REGISTRY_RIPENCC    }, // 185.194.232.0   - 185.197.15.255
 	{ 0xb9c51000, 0xb9c513ff, REGISTRY_ARIN       }, // 185.197.16.0    - 185.197.19.255
 	{ 0xb9c51400, 0xb9c57fff, REGISTRY_RIPENCC    }, // 185.197.20.0    - 185.197.127.255
 	{ 0xb9c58000, 0xb9c583ff, REGISTRY_LACNIC     }, // 185.197.128.0   - 185.197.131.255
-	{ 0xb9c58400, 0xb9c75bff, REGISTRY_RIPENCC    }, // 185.197.132.0   - 185.199.91.255
+	{ 0xb9c58400, 0xb9c5cbff, REGISTRY_RIPENCC    }, // 185.197.132.0   - 185.197.203.255
+	{ 0xb9c5d000, 0xb9c75bff, REGISTRY_RIPENCC    }, // 185.197.208.0   - 185.199.91.255
 	{ 0xb9c75c00, 0xb9c75fff, REGISTRY_ARIN       }, // 185.199.92.0    - 185.199.95.255
 	{ 0xb9c76000, 0xb9c7efff, REGISTRY_RIPENCC    }, // 185.199.96.0    - 185.199.239.255
 	{ 0xb9c7f000, 0xb9c7f3ff, REGISTRY_ARIN       }, // 185.199.240.0   - 185.199.243.255
@@ -14331,7 +14792,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xb9cb2400, 0xb9cb27ff, REGISTRY_APNIC      }, // 185.203.36.0    - 185.203.39.255
 	{ 0xb9cb2800, 0xb9cbceff, REGISTRY_RIPENCC    }, // 185.203.40.0    - 185.203.206.255
 	{ 0xb9cbcf00, 0xb9cbcfff, REGISTRY_ARIN       }, // 185.203.207.0   - 185.203.207.255
-	{ 0xb9cbd000, 0xb9cd8bff, REGISTRY_RIPENCC    }, // 185.203.208.0   - 185.205.139.255
+	{ 0xb9cbd000, 0xb9cc0bff, REGISTRY_RIPENCC    }, // 185.203.208.0   - 185.204.11.255
+	{ 0xb9cc0c00, 0xb9cc0fff, REGISTRY_ARIN       }, // 185.204.12.0    - 185.204.15.255
+	{ 0xb9cc1000, 0xb9cd8bff, REGISTRY_RIPENCC    }, // 185.204.16.0    - 185.205.139.255
 	{ 0xb9cd8c00, 0xb9cd8fff, REGISTRY_APNIC      }, // 185.205.140.0   - 185.205.143.255
 	{ 0xb9cd9000, 0xb9cdb3ff, REGISTRY_RIPENCC    }, // 185.205.144.0   - 185.205.179.255
 	{ 0xb9cdb400, 0xb9cdb7ff, REGISTRY_ARIN       }, // 185.205.180.0   - 185.205.183.255
@@ -14343,8 +14806,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xb9cf0800, 0xb9cf0bff, REGISTRY_APNIC      }, // 185.207.8.0     - 185.207.11.255
 	{ 0xb9cf0c00, 0xb9cf5fff, REGISTRY_RIPENCC    }, // 185.207.12.0    - 185.207.95.255
 	{ 0xb9cf6000, 0xb9cf63ff, REGISTRY_ARIN       }, // 185.207.96.0    - 185.207.99.255
-	{ 0xb9cf6400, 0xb9d09bff, REGISTRY_RIPENCC    }, // 185.207.100.0   - 185.208.155.255
-	{ 0xb9d0a000, 0xb9d1afff, REGISTRY_RIPENCC    }, // 185.208.160.0   - 185.209.175.255
+	{ 0xb9cf6400, 0xb9d1afff, REGISTRY_RIPENCC    }, // 185.207.100.0   - 185.209.175.255
 	{ 0xb9d1b000, 0xb9d1b3ff, REGISTRY_ARIN       }, // 185.209.176.0   - 185.209.179.255
 	{ 0xb9d1b400, 0xb9d217ff, REGISTRY_RIPENCC    }, // 185.209.180.0   - 185.210.23.255
 	{ 0xb9d21c00, 0xb9d24bff, REGISTRY_RIPENCC    }, // 185.210.28.0    - 185.210.75.255
@@ -14379,7 +14841,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xb9e3c800, 0xb9e3cbff, REGISTRY_ARIN       }, // 185.227.200.0   - 185.227.203.255
 	{ 0xb9e3cc00, 0xb9e611ff, REGISTRY_RIPENCC    }, // 185.227.204.0   - 185.230.17.255
 	{ 0xb9e61300, 0xb9eaf3ff, REGISTRY_RIPENCC    }, // 185.230.19.0    - 185.234.243.255
-	{ 0xb9eaf500, 0xb9ec87ff, REGISTRY_RIPENCC    }, // 185.234.245.0   - 185.236.135.255
+	{ 0xb9eaf500, 0xb9eaffff, REGISTRY_RIPENCC    }, // 185.234.245.0   - 185.234.255.255
+	{ 0xb9eb0400, 0xb9ec87ff, REGISTRY_RIPENCC    }, // 185.235.4.0     - 185.236.135.255
 	{ 0xb9ec8800, 0xb9ec8bff, REGISTRY_ARIN       }, // 185.236.136.0   - 185.236.139.255
 	{ 0xb9ec8c00, 0xb9ede7ff, REGISTRY_RIPENCC    }, // 185.236.140.0   - 185.237.231.255
 	{ 0xb9ede800, 0xb9ede8ff, REGISTRY_LACNIC     }, // 185.237.232.0   - 185.237.232.255
@@ -14405,133 +14868,234 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xbabed000, 0xbabedfff, REGISTRY_ARIN       }, // 186.190.208.0   - 186.190.223.255
 	{ 0xbabee000, 0xbaefffff, REGISTRY_LACNIC     }, // 186.190.224.0   - 186.239.255.255
 	{ 0xbaf00000, 0xbaf07fff, REGISTRY_RIPENCC    }, // 186.240.0.0     - 186.240.127.255
-	{ 0xbaf08000, 0xbaf08fff, REGISTRY_LACNIC     }, // 186.240.128.0   - 186.240.143.255
+	{ 0xbaf08000, 0xbaf087ff, REGISTRY_LACNIC     }, // 186.240.128.0   - 186.240.135.255
+	{ 0xbaf08800, 0xbaf08fff, REGISTRY_ARIN       }, // 186.240.136.0   - 186.240.143.255
 	{ 0xbaf09000, 0xbaf09fff, REGISTRY_RIPENCC    }, // 186.240.144.0   - 186.240.159.255
-	{ 0xbaf0a000, 0xbaf0afff, REGISTRY_LACNIC     }, // 186.240.160.0   - 186.240.175.255
+	{ 0xbaf0a000, 0xbaf0a7ff, REGISTRY_LACNIC     }, // 186.240.160.0   - 186.240.167.255
+	{ 0xbaf0a800, 0xbaf0afff, REGISTRY_ARIN       }, // 186.240.168.0   - 186.240.175.255
 	{ 0xbaf0b000, 0xbaf0bfff, REGISTRY_RIPENCC    }, // 186.240.176.0   - 186.240.191.255
 	{ 0xbaf0c000, 0xbaf0ffff, REGISTRY_APNIC      }, // 186.240.192.0   - 186.240.255.255
-	{ 0xbaf10000, 0xbaf10fff, REGISTRY_LACNIC     }, // 186.241.0.0     - 186.241.15.255
+	{ 0xbaf10000, 0xbaf107ff, REGISTRY_ARIN       }, // 186.241.0.0     - 186.241.7.255
+	{ 0xbaf10800, 0xbaf10fff, REGISTRY_LACNIC     }, // 186.241.8.0     - 186.241.15.255
 	{ 0xbaf11000, 0xbaf11fff, REGISTRY_RIPENCC    }, // 186.241.16.0    - 186.241.31.255
 	{ 0xbaf12000, 0xbaf13fff, REGISTRY_APNIC      }, // 186.241.32.0    - 186.241.63.255
-	{ 0xbaf14000, 0xbaf17fff, REGISTRY_ARIN       }, // 186.241.64.0    - 186.241.127.255
-	{ 0xbaf18000, 0xbaf18fff, REGISTRY_LACNIC     }, // 186.241.128.0   - 186.241.143.255
+	{ 0xbaf14000, 0xbaf187ff, REGISTRY_ARIN       }, // 186.241.64.0    - 186.241.135.255
+	{ 0xbaf18800, 0xbaf18fff, REGISTRY_LACNIC     }, // 186.241.136.0   - 186.241.143.255
 	{ 0xbaf19000, 0xbaf19fff, REGISTRY_APNIC      }, // 186.241.144.0   - 186.241.159.255
 	{ 0xbaf1a000, 0xbaf1ffff, REGISTRY_RIPENCC    }, // 186.241.160.0   - 186.241.255.255
 	{ 0xbaf20000, 0xbaf27fff, REGISTRY_ARIN       }, // 186.242.0.0     - 186.242.127.255
 	{ 0xbaf28000, 0xbaf28fff, REGISTRY_RIPENCC    }, // 186.242.128.0   - 186.242.143.255
-	{ 0xbaf29000, 0xbaf29fff, REGISTRY_LACNIC     }, // 186.242.144.0   - 186.242.159.255
+	{ 0xbaf29000, 0xbaf297ff, REGISTRY_ARIN       }, // 186.242.144.0   - 186.242.151.255
+	{ 0xbaf29800, 0xbaf29fff, REGISTRY_LACNIC     }, // 186.242.152.0   - 186.242.159.255
 	{ 0xbaf2a000, 0xbaf2bfff, REGISTRY_APNIC      }, // 186.242.160.0   - 186.242.191.255
-	{ 0xbaf2c000, 0xbaf2cfff, REGISTRY_LACNIC     }, // 186.242.192.0   - 186.242.207.255
+	{ 0xbaf2c000, 0xbaf2c7ff, REGISTRY_ARIN       }, // 186.242.192.0   - 186.242.199.255
+	{ 0xbaf2c800, 0xbaf2cfff, REGISTRY_LACNIC     }, // 186.242.200.0   - 186.242.207.255
 	{ 0xbaf2d000, 0xbaf2dfff, REGISTRY_RIPENCC    }, // 186.242.208.0   - 186.242.223.255
 	{ 0xbaf2e000, 0xbaf2ffff, REGISTRY_APNIC      }, // 186.242.224.0   - 186.242.255.255
-	{ 0xbaf30000, 0xbaf33fff, REGISTRY_LACNIC     }, // 186.243.0.0     - 186.243.63.255
+	{ 0xbaf30000, 0xbaf33fff, REGISTRY_ARIN       }, // 186.243.0.0     - 186.243.63.255
 	{ 0xbaf34000, 0xbaf3ffff, REGISTRY_RIPENCC    }, // 186.243.64.0    - 186.243.255.255
 	{ 0xbaf40000, 0xbaf40fff, REGISTRY_APNIC      }, // 186.244.0.0     - 186.244.15.255
-	{ 0xbaf41000, 0xbaf41fff, REGISTRY_LACNIC     }, // 186.244.16.0    - 186.244.31.255
+	{ 0xbaf41000, 0xbaf417ff, REGISTRY_LACNIC     }, // 186.244.16.0    - 186.244.23.255
+	{ 0xbaf41800, 0xbaf41fff, REGISTRY_ARIN       }, // 186.244.24.0    - 186.244.31.255
 	{ 0xbaf42000, 0xbaf45fff, REGISTRY_APNIC      }, // 186.244.32.0    - 186.244.95.255
-	{ 0xbaf46000, 0xbaf46fff, REGISTRY_ARIN       }, // 186.244.96.0    - 186.244.111.255
-	{ 0xbaf47000, 0xbaf48fff, REGISTRY_LACNIC     }, // 186.244.112.0   - 186.244.143.255
+	{ 0xbaf46000, 0xbaf477ff, REGISTRY_ARIN       }, // 186.244.96.0    - 186.244.119.255
+	{ 0xbaf47800, 0xbaf47fff, REGISTRY_LACNIC     }, // 186.244.120.0   - 186.244.127.255
+	{ 0xbaf48000, 0xbaf487ff, REGISTRY_ARIN       }, // 186.244.128.0   - 186.244.135.255
+	{ 0xbaf48800, 0xbaf48fff, REGISTRY_LACNIC     }, // 186.244.136.0   - 186.244.143.255
 	{ 0xbaf49000, 0xbaf49fff, REGISTRY_RIPENCC    }, // 186.244.144.0   - 186.244.159.255
 	{ 0xbaf4a000, 0xbaf4bfff, REGISTRY_APNIC      }, // 186.244.160.0   - 186.244.191.255
 	{ 0xbaf4c000, 0xbaf5ffff, REGISTRY_ARIN       }, // 186.244.192.0   - 186.245.255.255
 	{ 0xbaf60000, 0xbaf67fff, REGISTRY_RIPENCC    }, // 186.246.0.0     - 186.246.127.255
 	{ 0xbaf68000, 0xbaf6ffff, REGISTRY_LACNIC     }, // 186.246.128.0   - 186.246.255.255
 	{ 0xbaf70000, 0xbaf70fff, REGISTRY_RIPENCC    }, // 186.247.0.0     - 186.247.15.255
-	{ 0xbaf71000, 0xbaf71fff, REGISTRY_LACNIC     }, // 186.247.16.0    - 186.247.31.255
+	{ 0xbaf71000, 0xbaf717ff, REGISTRY_LACNIC     }, // 186.247.16.0    - 186.247.23.255
+	{ 0xbaf71800, 0xbaf71fff, REGISTRY_ARIN       }, // 186.247.24.0    - 186.247.31.255
 	{ 0xbaf72000, 0xbaf74fff, REGISTRY_RIPENCC    }, // 186.247.32.0    - 186.247.79.255
-	{ 0xbaf75000, 0xbaf76fff, REGISTRY_LACNIC     }, // 186.247.80.0    - 186.247.111.255
+	{ 0xbaf75000, 0xbaf757ff, REGISTRY_LACNIC     }, // 186.247.80.0    - 186.247.87.255
+	{ 0xbaf75800, 0xbaf767ff, REGISTRY_ARIN       }, // 186.247.88.0    - 186.247.103.255
+	{ 0xbaf76800, 0xbaf76fff, REGISTRY_LACNIC     }, // 186.247.104.0   - 186.247.111.255
 	{ 0xbaf77000, 0xbaf77fff, REGISTRY_APNIC      }, // 186.247.112.0   - 186.247.127.255
-	{ 0xbaf78000, 0xbaf78fff, REGISTRY_LACNIC     }, // 186.247.128.0   - 186.247.143.255
+	{ 0xbaf78000, 0xbaf787ff, REGISTRY_LACNIC     }, // 186.247.128.0   - 186.247.135.255
+	{ 0xbaf78800, 0xbaf78fff, REGISTRY_ARIN       }, // 186.247.136.0   - 186.247.143.255
 	{ 0xbaf79000, 0xbaf79fff, REGISTRY_APNIC      }, // 186.247.144.0   - 186.247.159.255
 	{ 0xbaf7a000, 0xbaf7bfff, REGISTRY_RIPENCC    }, // 186.247.160.0   - 186.247.191.255
-	{ 0xbaf7c000, 0xbaf7cfff, REGISTRY_LACNIC     }, // 186.247.192.0   - 186.247.207.255
+	{ 0xbaf7c000, 0xbaf7c7ff, REGISTRY_LACNIC     }, // 186.247.192.0   - 186.247.199.255
+	{ 0xbaf7c800, 0xbaf7cfff, REGISTRY_ARIN       }, // 186.247.200.0   - 186.247.207.255
 	{ 0xbaf7d000, 0xbaf7dfff, REGISTRY_RIPENCC    }, // 186.247.208.0   - 186.247.223.255
-	{ 0xbaf7e000, 0xbb04cfff, REGISTRY_LACNIC     }, // 186.247.224.0   - 187.4.207.255
+	{ 0xbaf7e000, 0xbaf7e7ff, REGISTRY_ARIN       }, // 186.247.224.0   - 186.247.231.255
+	{ 0xbaf7e800, 0xbaf7f7ff, REGISTRY_LACNIC     }, // 186.247.232.0   - 186.247.247.255
+	{ 0xbaf7f800, 0xbaf7ffff, REGISTRY_ARIN       }, // 186.247.248.0   - 186.247.255.255
+	{ 0xbaf80000, 0xbb0407ff, REGISTRY_LACNIC     }, // 186.248.0.0     - 187.4.7.255
+	{ 0xbb040800, 0xbb040fff, REGISTRY_ARIN       }, // 187.4.8.0       - 187.4.15.255
+	{ 0xbb041000, 0xbb0417ff, REGISTRY_LACNIC     }, // 187.4.16.0      - 187.4.23.255
+	{ 0xbb041800, 0xbb0427ff, REGISTRY_ARIN       }, // 187.4.24.0      - 187.4.39.255
+	{ 0xbb042800, 0xbb0457ff, REGISTRY_LACNIC     }, // 187.4.40.0      - 187.4.87.255
+	{ 0xbb045800, 0xbb045fff, REGISTRY_ARIN       }, // 187.4.88.0      - 187.4.95.255
+	{ 0xbb046000, 0xbb04b7ff, REGISTRY_LACNIC     }, // 187.4.96.0      - 187.4.183.255
+	{ 0xbb04b800, 0xbb04bfff, REGISTRY_ARIN       }, // 187.4.184.0     - 187.4.191.255
+	{ 0xbb04c000, 0xbb04cfff, REGISTRY_LACNIC     }, // 187.4.192.0     - 187.4.207.255
 	{ 0xbb04d000, 0xbb04dfff, REGISTRY_RIPENCC    }, // 187.4.208.0     - 187.4.223.255
 	{ 0xbb04e000, 0xbb04ffff, REGISTRY_LACNIC     }, // 187.4.224.0     - 187.4.255.255
 	{ 0xbb050000, 0xbb050fff, REGISTRY_RIPENCC    }, // 187.5.0.0       - 187.5.15.255
-	{ 0xbb051000, 0xbb059fff, REGISTRY_LACNIC     }, // 187.5.16.0      - 187.5.159.255
+	{ 0xbb051000, 0xbb053fff, REGISTRY_LACNIC     }, // 187.5.16.0      - 187.5.63.255
+	{ 0xbb054000, 0xbb0547ff, REGISTRY_ARIN       }, // 187.5.64.0      - 187.5.71.255
+	{ 0xbb054800, 0xbb054fff, REGISTRY_LACNIC     }, // 187.5.72.0      - 187.5.79.255
+	{ 0xbb055000, 0xbb0557ff, REGISTRY_ARIN       }, // 187.5.80.0      - 187.5.87.255
+	{ 0xbb055800, 0xbb0577ff, REGISTRY_LACNIC     }, // 187.5.88.0      - 187.5.119.255
+	{ 0xbb057800, 0xbb057fff, REGISTRY_ARIN       }, // 187.5.120.0     - 187.5.127.255
+	{ 0xbb058000, 0xbb0587ff, REGISTRY_LACNIC     }, // 187.5.128.0     - 187.5.135.255
+	{ 0xbb058800, 0xbb058fff, REGISTRY_ARIN       }, // 187.5.136.0     - 187.5.143.255
+	{ 0xbb059000, 0xbb059fff, REGISTRY_LACNIC     }, // 187.5.144.0     - 187.5.159.255
 	{ 0xbb05a000, 0xbb05afff, REGISTRY_APNIC      }, // 187.5.160.0     - 187.5.175.255
-	{ 0xbb05b000, 0xbb05dfff, REGISTRY_LACNIC     }, // 187.5.176.0     - 187.5.223.255
+	{ 0xbb05b000, 0xbb05bfff, REGISTRY_LACNIC     }, // 187.5.176.0     - 187.5.191.255
+	{ 0xbb05c000, 0xbb05c7ff, REGISTRY_ARIN       }, // 187.5.192.0     - 187.5.199.255
+	{ 0xbb05c800, 0xbb05dfff, REGISTRY_LACNIC     }, // 187.5.200.0     - 187.5.223.255
 	{ 0xbb05e000, 0xbb05efff, REGISTRY_RIPENCC    }, // 187.5.224.0     - 187.5.239.255
-	{ 0xbb05f000, 0xbb069fff, REGISTRY_LACNIC     }, // 187.5.240.0     - 187.6.159.255
+	{ 0xbb05f000, 0xbb05f7ff, REGISTRY_ARIN       }, // 187.5.240.0     - 187.5.247.255
+	{ 0xbb05f800, 0xbb0647ff, REGISTRY_LACNIC     }, // 187.5.248.0     - 187.6.71.255
+	{ 0xbb064800, 0xbb064fff, REGISTRY_ARIN       }, // 187.6.72.0      - 187.6.79.255
+	{ 0xbb065000, 0xbb065fff, REGISTRY_LACNIC     }, // 187.6.80.0      - 187.6.95.255
+	{ 0xbb066000, 0xbb0667ff, REGISTRY_ARIN       }, // 187.6.96.0      - 187.6.103.255
+	{ 0xbb066800, 0xbb067fff, REGISTRY_LACNIC     }, // 187.6.104.0     - 187.6.127.255
+	{ 0xbb068000, 0xbb0687ff, REGISTRY_ARIN       }, // 187.6.128.0     - 187.6.135.255
+	{ 0xbb068800, 0xbb0697ff, REGISTRY_LACNIC     }, // 187.6.136.0     - 187.6.151.255
+	{ 0xbb069800, 0xbb069fff, REGISTRY_ARIN       }, // 187.6.152.0     - 187.6.159.255
 	{ 0xbb06a000, 0xbb06bfff, REGISTRY_RIPENCC    }, // 187.6.160.0     - 187.6.191.255
-	{ 0xbb06c000, 0xbb070fff, REGISTRY_LACNIC     }, // 187.6.192.0     - 187.7.15.255
+	{ 0xbb06c000, 0xbb06c7ff, REGISTRY_ARIN       }, // 187.6.192.0     - 187.6.199.255
+	{ 0xbb06c800, 0xbb06efff, REGISTRY_LACNIC     }, // 187.6.200.0     - 187.6.239.255
+	{ 0xbb06f000, 0xbb06f7ff, REGISTRY_ARIN       }, // 187.6.240.0     - 187.6.247.255
+	{ 0xbb06f800, 0xbb070fff, REGISTRY_LACNIC     }, // 187.6.248.0     - 187.7.15.255
 	{ 0xbb071000, 0xbb071fff, REGISTRY_RIPENCC    }, // 187.7.16.0      - 187.7.31.255
 	{ 0xbb072000, 0xbb073fff, REGISTRY_APNIC      }, // 187.7.32.0      - 187.7.63.255
 	{ 0xbb074000, 0xbb074fff, REGISTRY_RIPENCC    }, // 187.7.64.0      - 187.7.79.255
-	{ 0xbb075000, 0xbb07bfff, REGISTRY_LACNIC     }, // 187.7.80.0      - 187.7.191.255
-	{ 0xbb07c000, 0xbb07cfff, REGISTRY_ARIN       }, // 187.7.192.0     - 187.7.207.255
-	{ 0xbb07d000, 0xbb0cffff, REGISTRY_LACNIC     }, // 187.7.208.0     - 187.12.255.255
+	{ 0xbb075000, 0xbb075fff, REGISTRY_LACNIC     }, // 187.7.80.0      - 187.7.95.255
+	{ 0xbb076000, 0xbb0767ff, REGISTRY_ARIN       }, // 187.7.96.0      - 187.7.103.255
+	{ 0xbb076800, 0xbb0787ff, REGISTRY_LACNIC     }, // 187.7.104.0     - 187.7.135.255
+	{ 0xbb078800, 0xbb078fff, REGISTRY_ARIN       }, // 187.7.136.0     - 187.7.143.255
+	{ 0xbb079000, 0xbb0797ff, REGISTRY_LACNIC     }, // 187.7.144.0     - 187.7.151.255
+	{ 0xbb079800, 0xbb07afff, REGISTRY_ARIN       }, // 187.7.152.0     - 187.7.175.255
+	{ 0xbb07b000, 0xbb07bfff, REGISTRY_LACNIC     }, // 187.7.176.0     - 187.7.191.255
+	{ 0xbb07c000, 0xbb07cfff, REGISTRY_RIPENCC    }, // 187.7.192.0     - 187.7.207.255
+	{ 0xbb07d000, 0xbb07e7ff, REGISTRY_LACNIC     }, // 187.7.208.0     - 187.7.231.255
+	{ 0xbb07e800, 0xbb07f7ff, REGISTRY_ARIN       }, // 187.7.232.0     - 187.7.247.255
+	{ 0xbb07f800, 0xbb0cffff, REGISTRY_LACNIC     }, // 187.7.248.0     - 187.12.255.255
 	{ 0xbb0d0000, 0xbb0d1fff, REGISTRY_RIPENCC    }, // 187.13.0.0      - 187.13.31.255
 	{ 0xbb0d2000, 0xbb0d2fff, REGISTRY_ARIN       }, // 187.13.32.0     - 187.13.47.255
 	{ 0xbb0d3000, 0xbb0d3fff, REGISTRY_LACNIC     }, // 187.13.48.0     - 187.13.63.255
 	{ 0xbb0d4000, 0xbb0d8fff, REGISTRY_RIPENCC    }, // 187.13.64.0     - 187.13.143.255
-	{ 0xbb0d9000, 0xbb0dafff, REGISTRY_LACNIC     }, // 187.13.144.0    - 187.13.175.255
+	{ 0xbb0d9000, 0xbb0d97ff, REGISTRY_LACNIC     }, // 187.13.144.0    - 187.13.151.255
+	{ 0xbb0d9800, 0xbb0da7ff, REGISTRY_ARIN       }, // 187.13.152.0    - 187.13.167.255
+	{ 0xbb0da800, 0xbb0dafff, REGISTRY_LACNIC     }, // 187.13.168.0    - 187.13.175.255
 	{ 0xbb0db000, 0xbb0ddfff, REGISTRY_RIPENCC    }, // 187.13.176.0    - 187.13.223.255
-	{ 0xbb0de000, 0xbb0defff, REGISTRY_LACNIC     }, // 187.13.224.0    - 187.13.239.255
+	{ 0xbb0de000, 0xbb0de7ff, REGISTRY_ARIN       }, // 187.13.224.0    - 187.13.231.255
+	{ 0xbb0de800, 0xbb0defff, REGISTRY_LACNIC     }, // 187.13.232.0    - 187.13.239.255
 	{ 0xbb0df000, 0xbb0dffff, REGISTRY_RIPENCC    }, // 187.13.240.0    - 187.13.255.255
 	{ 0xbb0e0000, 0xbb0e1fff, REGISTRY_APNIC      }, // 187.14.0.0      - 187.14.31.255
-	{ 0xbb0e2000, 0xbb0e2fff, REGISTRY_LACNIC     }, // 187.14.32.0     - 187.14.47.255
+	{ 0xbb0e2000, 0xbb0e27ff, REGISTRY_LACNIC     }, // 187.14.32.0     - 187.14.39.255
+	{ 0xbb0e2800, 0xbb0e2fff, REGISTRY_ARIN       }, // 187.14.40.0     - 187.14.47.255
 	{ 0xbb0e3000, 0xbb0e3fff, REGISTRY_RIPENCC    }, // 187.14.48.0     - 187.14.63.255
-	{ 0xbb0e4000, 0xbb0e4fff, REGISTRY_LACNIC     }, // 187.14.64.0     - 187.14.79.255
+	{ 0xbb0e4000, 0xbb0e47ff, REGISTRY_ARIN       }, // 187.14.64.0     - 187.14.71.255
+	{ 0xbb0e4800, 0xbb0e4fff, REGISTRY_LACNIC     }, // 187.14.72.0     - 187.14.79.255
 	{ 0xbb0e5000, 0xbb0ebfff, REGISTRY_RIPENCC    }, // 187.14.80.0     - 187.14.191.255
-	{ 0xbb0ec000, 0xbb0edfff, REGISTRY_LACNIC     }, // 187.14.192.0    - 187.14.223.255
+	{ 0xbb0ec000, 0xbb0ec7ff, REGISTRY_LACNIC     }, // 187.14.192.0    - 187.14.199.255
+	{ 0xbb0ec800, 0xbb0ed7ff, REGISTRY_ARIN       }, // 187.14.200.0    - 187.14.215.255
+	{ 0xbb0ed800, 0xbb0edfff, REGISTRY_LACNIC     }, // 187.14.216.0    - 187.14.223.255
 	{ 0xbb0ee000, 0xbb0f3fff, REGISTRY_RIPENCC    }, // 187.14.224.0    - 187.15.63.255
-	{ 0xbb0f4000, 0xbb0f4fff, REGISTRY_LACNIC     }, // 187.15.64.0     - 187.15.79.255
+	{ 0xbb0f4000, 0xbb0f47ff, REGISTRY_LACNIC     }, // 187.15.64.0     - 187.15.71.255
+	{ 0xbb0f4800, 0xbb0f4fff, REGISTRY_ARIN       }, // 187.15.72.0     - 187.15.79.255
 	{ 0xbb0f5000, 0xbb0fafff, REGISTRY_RIPENCC    }, // 187.15.80.0     - 187.15.175.255
-	{ 0xbb0fb000, 0xbb0fbfff, REGISTRY_LACNIC     }, // 187.15.176.0    - 187.15.191.255
+	{ 0xbb0fb000, 0xbb0fb7ff, REGISTRY_ARIN       }, // 187.15.176.0    - 187.15.183.255
+	{ 0xbb0fb800, 0xbb0fbfff, REGISTRY_LACNIC     }, // 187.15.184.0    - 187.15.191.255
 	{ 0xbb0fc000, 0xbb0fffff, REGISTRY_RIPENCC    }, // 187.15.192.0    - 187.15.255.255
 	{ 0xbb100000, 0xbb218fff, REGISTRY_LACNIC     }, // 187.16.0.0      - 187.33.143.255
 	{ 0xbb219000, 0xbb219fff, REGISTRY_RIPENCC    }, // 187.33.144.0    - 187.33.159.255
-	{ 0xbb21a000, 0xbb280fff, REGISTRY_LACNIC     }, // 187.33.160.0    - 187.40.15.255
+	{ 0xbb21a000, 0xbb2807ff, REGISTRY_LACNIC     }, // 187.33.160.0    - 187.40.7.255
+	{ 0xbb280800, 0xbb280fff, REGISTRY_ARIN       }, // 187.40.8.0      - 187.40.15.255
 	{ 0xbb281000, 0xbb283fff, REGISTRY_RIPENCC    }, // 187.40.16.0     - 187.40.63.255
-	{ 0xbb284000, 0xbb284fff, REGISTRY_LACNIC     }, // 187.40.64.0     - 187.40.79.255
+	{ 0xbb284000, 0xbb2847ff, REGISTRY_LACNIC     }, // 187.40.64.0     - 187.40.71.255
+	{ 0xbb284800, 0xbb284fff, REGISTRY_ARIN       }, // 187.40.72.0     - 187.40.79.255
 	{ 0xbb285000, 0xbb285fff, REGISTRY_RIPENCC    }, // 187.40.80.0     - 187.40.95.255
 	{ 0xbb286000, 0xbb287fff, REGISTRY_APNIC      }, // 187.40.96.0     - 187.40.127.255
 	{ 0xbb288000, 0xbb28bfff, REGISTRY_ARIN       }, // 187.40.128.0    - 187.40.191.255
-	{ 0xbb28c000, 0xbb28dfff, REGISTRY_LACNIC     }, // 187.40.192.0    - 187.40.223.255
+	{ 0xbb28c000, 0xbb28c7ff, REGISTRY_LACNIC     }, // 187.40.192.0    - 187.40.199.255
+	{ 0xbb28c800, 0xbb28cfff, REGISTRY_ARIN       }, // 187.40.200.0    - 187.40.207.255
+	{ 0xbb28d000, 0xbb28dfff, REGISTRY_LACNIC     }, // 187.40.208.0    - 187.40.223.255
 	{ 0xbb28e000, 0xbb293fff, REGISTRY_RIPENCC    }, // 187.40.224.0    - 187.41.63.255
-	{ 0xbb294000, 0xbb294fff, REGISTRY_LACNIC     }, // 187.41.64.0     - 187.41.79.255
+	{ 0xbb294000, 0xbb2947ff, REGISTRY_LACNIC     }, // 187.41.64.0     - 187.41.71.255
+	{ 0xbb294800, 0xbb294fff, REGISTRY_ARIN       }, // 187.41.72.0     - 187.41.79.255
 	{ 0xbb295000, 0xbb297fff, REGISTRY_RIPENCC    }, // 187.41.80.0     - 187.41.127.255
 	{ 0xbb298000, 0xbb29ffff, REGISTRY_ARIN       }, // 187.41.128.0    - 187.41.255.255
 	{ 0xbb2a0000, 0xbb2abfff, REGISTRY_APNIC      }, // 187.42.0.0      - 187.42.191.255
 	{ 0xbb2ac000, 0xbb2affff, REGISTRY_ARIN       }, // 187.42.192.0    - 187.42.255.255
-	{ 0xbb2b0000, 0xbb341fff, REGISTRY_LACNIC     }, // 187.43.0.0      - 187.52.31.255
-	{ 0xbb342000, 0xbb342fff, REGISTRY_ARIN       }, // 187.52.32.0     - 187.52.47.255
-	{ 0xbb343000, 0xbb346fff, REGISTRY_LACNIC     }, // 187.52.48.0     - 187.52.111.255
+	{ 0xbb2b0000, 0xbb3407ff, REGISTRY_LACNIC     }, // 187.43.0.0      - 187.52.7.255
+	{ 0xbb340800, 0xbb340fff, REGISTRY_ARIN       }, // 187.52.8.0      - 187.52.15.255
+	{ 0xbb341000, 0xbb3417ff, REGISTRY_LACNIC     }, // 187.52.16.0     - 187.52.23.255
+	{ 0xbb341800, 0xbb341fff, REGISTRY_ARIN       }, // 187.52.24.0     - 187.52.31.255
+	{ 0xbb342000, 0xbb342fff, REGISTRY_RIPENCC    }, // 187.52.32.0     - 187.52.47.255
+	{ 0xbb343000, 0xbb343fff, REGISTRY_LACNIC     }, // 187.52.48.0     - 187.52.63.255
+	{ 0xbb344000, 0xbb3447ff, REGISTRY_ARIN       }, // 187.52.64.0     - 187.52.71.255
+	{ 0xbb344800, 0xbb344fff, REGISTRY_LACNIC     }, // 187.52.72.0     - 187.52.79.255
+	{ 0xbb345000, 0xbb3457ff, REGISTRY_ARIN       }, // 187.52.80.0     - 187.52.87.255
+	{ 0xbb345800, 0xbb346fff, REGISTRY_LACNIC     }, // 187.52.88.0     - 187.52.111.255
 	{ 0xbb347000, 0xbb347fff, REGISTRY_RIPENCC    }, // 187.52.112.0    - 187.52.127.255
-	{ 0xbb348000, 0xbb34bfff, REGISTRY_LACNIC     }, // 187.52.128.0    - 187.52.191.255
+	{ 0xbb348000, 0xbb3487ff, REGISTRY_ARIN       }, // 187.52.128.0    - 187.52.135.255
+	{ 0xbb348800, 0xbb348fff, REGISTRY_LACNIC     }, // 187.52.136.0    - 187.52.143.255
+	{ 0xbb349000, 0xbb3497ff, REGISTRY_ARIN       }, // 187.52.144.0    - 187.52.151.255
+	{ 0xbb349800, 0xbb34bfff, REGISTRY_LACNIC     }, // 187.52.152.0    - 187.52.191.255
 	{ 0xbb34c000, 0xbb34cfff, REGISTRY_RIPENCC    }, // 187.52.192.0    - 187.52.207.255
-	{ 0xbb34d000, 0xbb34dfff, REGISTRY_LACNIC     }, // 187.52.208.0    - 187.52.223.255
+	{ 0xbb34d000, 0xbb34d7ff, REGISTRY_LACNIC     }, // 187.52.208.0    - 187.52.215.255
+	{ 0xbb34d800, 0xbb34dfff, REGISTRY_ARIN       }, // 187.52.216.0    - 187.52.223.255
 	{ 0xbb34e000, 0xbb34ffff, REGISTRY_APNIC      }, // 187.52.224.0    - 187.52.255.255
-	{ 0xbb350000, 0xbb354fff, REGISTRY_LACNIC     }, // 187.53.0.0      - 187.53.79.255
+	{ 0xbb350000, 0xbb3507ff, REGISTRY_ARIN       }, // 187.53.0.0      - 187.53.7.255
+	{ 0xbb350800, 0xbb3517ff, REGISTRY_LACNIC     }, // 187.53.8.0      - 187.53.23.255
+	{ 0xbb351800, 0xbb351fff, REGISTRY_ARIN       }, // 187.53.24.0     - 187.53.31.255
+	{ 0xbb352000, 0xbb352fff, REGISTRY_LACNIC     }, // 187.53.32.0     - 187.53.47.255
+	{ 0xbb353000, 0xbb3537ff, REGISTRY_ARIN       }, // 187.53.48.0     - 187.53.55.255
+	{ 0xbb353800, 0xbb354fff, REGISTRY_LACNIC     }, // 187.53.56.0     - 187.53.79.255
 	{ 0xbb355000, 0xbb355fff, REGISTRY_APNIC      }, // 187.53.80.0     - 187.53.95.255
 	{ 0xbb356000, 0xbb358fff, REGISTRY_RIPENCC    }, // 187.53.96.0     - 187.53.143.255
-	{ 0xbb359000, 0xbb359fff, REGISTRY_LACNIC     }, // 187.53.144.0    - 187.53.159.255
+	{ 0xbb359000, 0xbb3597ff, REGISTRY_LACNIC     }, // 187.53.144.0    - 187.53.151.255
+	{ 0xbb359800, 0xbb359fff, REGISTRY_ARIN       }, // 187.53.152.0    - 187.53.159.255
 	{ 0xbb35a000, 0xbb35cfff, REGISTRY_APNIC      }, // 187.53.160.0    - 187.53.207.255
 	{ 0xbb35d000, 0xbb35ffff, REGISTRY_LACNIC     }, // 187.53.208.0    - 187.53.255.255
-	{ 0xbb360000, 0xbb360fff, REGISTRY_ARIN       }, // 187.54.0.0      - 187.54.15.255
-	{ 0xbb361000, 0xbb362fff, REGISTRY_LACNIC     }, // 187.54.16.0     - 187.54.47.255
+	{ 0xbb360000, 0xbb360fff, REGISTRY_RIPENCC    }, // 187.54.0.0      - 187.54.15.255
+	{ 0xbb361000, 0xbb3617ff, REGISTRY_ARIN       }, // 187.54.16.0     - 187.54.23.255
+	{ 0xbb361800, 0xbb361fff, REGISTRY_LACNIC     }, // 187.54.24.0     - 187.54.31.255
+	{ 0xbb362000, 0xbb3627ff, REGISTRY_ARIN       }, // 187.54.32.0     - 187.54.39.255
+	{ 0xbb362800, 0xbb362fff, REGISTRY_LACNIC     }, // 187.54.40.0     - 187.54.47.255
 	{ 0xbb363000, 0xbb363fff, REGISTRY_APNIC      }, // 187.54.48.0     - 187.54.63.255
-	{ 0xbb364000, 0xbb36dfff, REGISTRY_LACNIC     }, // 187.54.64.0     - 187.54.223.255
+	{ 0xbb364000, 0xbb3647ff, REGISTRY_LACNIC     }, // 187.54.64.0     - 187.54.71.255
+	{ 0xbb364800, 0xbb3657ff, REGISTRY_ARIN       }, // 187.54.72.0     - 187.54.87.255
+	{ 0xbb365800, 0xbb367fff, REGISTRY_LACNIC     }, // 187.54.88.0     - 187.54.127.255
+	{ 0xbb368000, 0xbb3687ff, REGISTRY_ARIN       }, // 187.54.128.0    - 187.54.135.255
+	{ 0xbb368800, 0xbb3697ff, REGISTRY_LACNIC     }, // 187.54.136.0    - 187.54.151.255
+	{ 0xbb369800, 0xbb36a7ff, REGISTRY_ARIN       }, // 187.54.152.0    - 187.54.167.255
+	{ 0xbb36a800, 0xbb36b7ff, REGISTRY_LACNIC     }, // 187.54.168.0    - 187.54.183.255
+	{ 0xbb36b800, 0xbb36bfff, REGISTRY_ARIN       }, // 187.54.184.0    - 187.54.191.255
+	{ 0xbb36c000, 0xbb36c7ff, REGISTRY_LACNIC     }, // 187.54.192.0    - 187.54.199.255
+	{ 0xbb36c800, 0xbb36cfff, REGISTRY_ARIN       }, // 187.54.200.0    - 187.54.207.255
+	{ 0xbb36d000, 0xbb36d7ff, REGISTRY_LACNIC     }, // 187.54.208.0    - 187.54.215.255
+	{ 0xbb36d800, 0xbb36dfff, REGISTRY_ARIN       }, // 187.54.216.0    - 187.54.223.255
 	{ 0xbb36e000, 0xbb36ffff, REGISTRY_APNIC      }, // 187.54.224.0    - 187.54.255.255
 	{ 0xbb370000, 0xbb373fff, REGISTRY_RIPENCC    }, // 187.55.0.0      - 187.55.63.255
 	{ 0xbb374000, 0xbb375fff, REGISTRY_APNIC      }, // 187.55.64.0     - 187.55.95.255
-	{ 0xbb376000, 0xbb376fff, REGISTRY_LACNIC     }, // 187.55.96.0     - 187.55.111.255
+	{ 0xbb376000, 0xbb3767ff, REGISTRY_ARIN       }, // 187.55.96.0     - 187.55.103.255
+	{ 0xbb376800, 0xbb376fff, REGISTRY_LACNIC     }, // 187.55.104.0    - 187.55.111.255
 	{ 0xbb377000, 0xbb379fff, REGISTRY_APNIC      }, // 187.55.112.0    - 187.55.159.255
-	{ 0xbb37a000, 0xbb37afff, REGISTRY_ARIN       }, // 187.55.160.0    - 187.55.175.255
-	{ 0xbb37b000, 0xbb37dfff, REGISTRY_LACNIC     }, // 187.55.176.0    - 187.55.223.255
+	{ 0xbb37a000, 0xbb37afff, REGISTRY_RIPENCC    }, // 187.55.160.0    - 187.55.175.255
+	{ 0xbb37b000, 0xbb37d7ff, REGISTRY_LACNIC     }, // 187.55.176.0    - 187.55.215.255
+	{ 0xbb37d800, 0xbb37dfff, REGISTRY_ARIN       }, // 187.55.216.0    - 187.55.223.255
 	{ 0xbb37e000, 0xbb37efff, REGISTRY_RIPENCC    }, // 187.55.224.0    - 187.55.239.255
 	{ 0xbb37f000, 0xbb4cffff, REGISTRY_LACNIC     }, // 187.55.240.0    - 187.76.255.255
 	{ 0xbb4d0000, 0xbb4dffff, REGISTRY_RIPENCC    }, // 187.77.0.0      - 187.77.255.255
 	{ 0xbb4e0000, 0xbb4e7fff, REGISTRY_ARIN       }, // 187.78.0.0      - 187.78.127.255
 	{ 0xbb4e8000, 0xbb4e9fff, REGISTRY_APNIC      }, // 187.78.128.0    - 187.78.159.255
 	{ 0xbb4ea000, 0xbb4eafff, REGISTRY_LACNIC     }, // 187.78.160.0    - 187.78.175.255
-	{ 0xbb4eb000, 0xbb4ebfff, REGISTRY_RIPENCC    }, // 187.78.176.0    - 187.78.191.255
-	{ 0xbb4ec000, 0xbb4f7fff, REGISTRY_ARIN       }, // 187.78.192.0    - 187.79.127.255
+	{ 0xbb4eb000, 0xbb4effff, REGISTRY_RIPENCC    }, // 187.78.176.0    - 187.78.255.255
+	{ 0xbb4f0000, 0xbb4f7fff, REGISTRY_ARIN       }, // 187.79.0.0      - 187.79.127.255
 	{ 0xbb4f8000, 0xbb4f8fff, REGISTRY_APNIC      }, // 187.79.128.0    - 187.79.143.255
-	{ 0xbb4f9000, 0xbb4f9fff, REGISTRY_LACNIC     }, // 187.79.144.0    - 187.79.159.255
+	{ 0xbb4f9000, 0xbb4f97ff, REGISTRY_LACNIC     }, // 187.79.144.0    - 187.79.151.255
+	{ 0xbb4f9800, 0xbb4f9fff, REGISTRY_ARIN       }, // 187.79.152.0    - 187.79.159.255
 	{ 0xbb4fa000, 0xbb4fbfff, REGISTRY_RIPENCC    }, // 187.79.160.0    - 187.79.191.255
 	{ 0xbb4fc000, 0xbb4fffff, REGISTRY_APNIC      }, // 187.79.192.0    - 187.79.255.255
 	{ 0xbb500000, 0xbb5fffff, REGISTRY_LACNIC     }, // 187.80.0.0      - 187.95.255.255
@@ -14540,9 +15104,13 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xbb7c0000, 0xbb7cffff, REGISTRY_RIPENCC    }, // 187.124.0.0     - 187.124.255.255
 	{ 0xbb7d0000, 0xbb7dffff, REGISTRY_LACNIC     }, // 187.125.0.0     - 187.125.255.255
 	{ 0xbb7e0000, 0xbb7e2fff, REGISTRY_RIPENCC    }, // 187.126.0.0     - 187.126.47.255
-	{ 0xbb7e3000, 0xbb7e3fff, REGISTRY_LACNIC     }, // 187.126.48.0    - 187.126.63.255
+	{ 0xbb7e3000, 0xbb7e37ff, REGISTRY_ARIN       }, // 187.126.48.0    - 187.126.55.255
+	{ 0xbb7e3800, 0xbb7e3fff, REGISTRY_LACNIC     }, // 187.126.56.0    - 187.126.63.255
 	{ 0xbb7e4000, 0xbb7e4fff, REGISTRY_APNIC      }, // 187.126.64.0    - 187.126.79.255
-	{ 0xbb7e5000, 0xbb7e6fff, REGISTRY_LACNIC     }, // 187.126.80.0    - 187.126.111.255
+	{ 0xbb7e5000, 0xbb7e57ff, REGISTRY_ARIN       }, // 187.126.80.0    - 187.126.87.255
+	{ 0xbb7e5800, 0xbb7e5fff, REGISTRY_LACNIC     }, // 187.126.88.0    - 187.126.95.255
+	{ 0xbb7e6000, 0xbb7e67ff, REGISTRY_ARIN       }, // 187.126.96.0    - 187.126.103.255
+	{ 0xbb7e6800, 0xbb7e6fff, REGISTRY_LACNIC     }, // 187.126.104.0   - 187.126.111.255
 	{ 0xbb7e7000, 0xbb7e7fff, REGISTRY_RIPENCC    }, // 187.126.112.0   - 187.126.127.255
 	{ 0xbb7e8000, 0xbb7effff, REGISTRY_ARIN       }, // 187.126.128.0   - 187.126.255.255
 	{ 0xbb7f0000, 0xbb7fffff, REGISTRY_RIPENCC    }, // 187.127.0.0     - 187.127.255.255
@@ -14617,83 +15185,135 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xbd0a7000, 0xbd0a7fff, REGISTRY_RIPENCC    }, // 189.10.112.0    - 189.10.127.255
 	{ 0xbd0a8000, 0xbd0a8fff, REGISTRY_LACNIC     }, // 189.10.128.0    - 189.10.143.255
 	{ 0xbd0a9000, 0xbd0a9fff, REGISTRY_APNIC      }, // 189.10.144.0    - 189.10.159.255
-	{ 0xbd0aa000, 0xbd0acfff, REGISTRY_LACNIC     }, // 189.10.160.0    - 189.10.207.255
+	{ 0xbd0aa000, 0xbd0aa7ff, REGISTRY_LACNIC     }, // 189.10.160.0    - 189.10.167.255
+	{ 0xbd0aa800, 0xbd0aafff, REGISTRY_ARIN       }, // 189.10.168.0    - 189.10.175.255
+	{ 0xbd0ab000, 0xbd0acfff, REGISTRY_LACNIC     }, // 189.10.176.0    - 189.10.207.255
 	{ 0xbd0ad000, 0xbd0adfff, REGISTRY_APNIC      }, // 189.10.208.0    - 189.10.223.255
-	{ 0xbd0ae000, 0xbd0b4fff, REGISTRY_LACNIC     }, // 189.10.224.0    - 189.11.79.255
-	{ 0xbd0b5000, 0xbd0b6fff, REGISTRY_ARIN       }, // 189.11.80.0     - 189.11.111.255
-	{ 0xbd0b7000, 0xbd0bafff, REGISTRY_LACNIC     }, // 189.11.112.0    - 189.11.175.255
+	{ 0xbd0ae000, 0xbd0ae7ff, REGISTRY_ARIN       }, // 189.10.224.0    - 189.10.231.255
+	{ 0xbd0ae800, 0xbd0b0fff, REGISTRY_LACNIC     }, // 189.10.232.0    - 189.11.15.255
+	{ 0xbd0b1000, 0xbd0b17ff, REGISTRY_ARIN       }, // 189.11.16.0     - 189.11.23.255
+	{ 0xbd0b1800, 0xbd0b27ff, REGISTRY_LACNIC     }, // 189.11.24.0     - 189.11.39.255
+	{ 0xbd0b2800, 0xbd0b37ff, REGISTRY_ARIN       }, // 189.11.40.0     - 189.11.55.255
+	{ 0xbd0b3800, 0xbd0b4fff, REGISTRY_LACNIC     }, // 189.11.56.0     - 189.11.79.255
+	{ 0xbd0b5000, 0xbd0b77ff, REGISTRY_ARIN       }, // 189.11.80.0     - 189.11.119.255
+	{ 0xbd0b7800, 0xbd0bafff, REGISTRY_LACNIC     }, // 189.11.120.0    - 189.11.175.255
 	{ 0xbd0bb000, 0xbd0bbfff, REGISTRY_RIPENCC    }, // 189.11.176.0    - 189.11.191.255
 	{ 0xbd0bc000, 0xbd0bffff, REGISTRY_LACNIC     }, // 189.11.192.0    - 189.11.255.255
 	{ 0xbd0c0000, 0xbd0c1fff, REGISTRY_APNIC      }, // 189.12.0.0      - 189.12.31.255
 	{ 0xbd0c2000, 0xbd0c2fff, REGISTRY_LACNIC     }, // 189.12.32.0     - 189.12.47.255
 	{ 0xbd0c3000, 0xbd0c3fff, REGISTRY_RIPENCC    }, // 189.12.48.0     - 189.12.63.255
-	{ 0xbd0c4000, 0xbd0c4fff, REGISTRY_LACNIC     }, // 189.12.64.0     - 189.12.79.255
+	{ 0xbd0c4000, 0xbd0c47ff, REGISTRY_LACNIC     }, // 189.12.64.0     - 189.12.71.255
+	{ 0xbd0c4800, 0xbd0c4fff, REGISTRY_ARIN       }, // 189.12.72.0     - 189.12.79.255
 	{ 0xbd0c5000, 0xbd0ccfff, REGISTRY_RIPENCC    }, // 189.12.80.0     - 189.12.207.255
-	{ 0xbd0cd000, 0xbd0cdfff, REGISTRY_LACNIC     }, // 189.12.208.0    - 189.12.223.255
+	{ 0xbd0cd000, 0xbd0cdfff, REGISTRY_ARIN       }, // 189.12.208.0    - 189.12.223.255
 	{ 0xbd0ce000, 0xbd0dffff, REGISTRY_RIPENCC    }, // 189.12.224.0    - 189.13.255.255
-	{ 0xbd0e0000, 0xbd17ffff, REGISTRY_LACNIC     }, // 189.14.0.0      - 189.23.255.255
+	{ 0xbd0e0000, 0xbd0e6fff, REGISTRY_LACNIC     }, // 189.14.0.0      - 189.14.111.255
+	{ 0xbd0e7400, 0xbd17ffff, REGISTRY_LACNIC     }, // 189.14.116.0    - 189.23.255.255
 	{ 0xbd180000, 0xbd182fff, REGISTRY_RIPENCC    }, // 189.24.0.0      - 189.24.47.255
-	{ 0xbd183000, 0xbd183fff, REGISTRY_LACNIC     }, // 189.24.48.0     - 189.24.63.255
+	{ 0xbd183000, 0xbd1837ff, REGISTRY_ARIN       }, // 189.24.48.0     - 189.24.55.255
+	{ 0xbd183800, 0xbd183fff, REGISTRY_LACNIC     }, // 189.24.56.0     - 189.24.63.255
 	{ 0xbd184000, 0xbd187fff, REGISTRY_RIPENCC    }, // 189.24.64.0     - 189.24.127.255
 	{ 0xbd188000, 0xbd19ffff, REGISTRY_ARIN       }, // 189.24.128.0    - 189.25.255.255
 	{ 0xbd1a0000, 0xbd1c3fff, REGISTRY_LACNIC     }, // 189.26.0.0      - 189.28.63.255
 	{ 0xbd1c4000, 0xbd1c5fff, REGISTRY_RIPENCC    }, // 189.28.64.0     - 189.28.95.255
 	{ 0xbd1c6000, 0xbd1c7fff, REGISTRY_APNIC      }, // 189.28.96.0     - 189.28.127.255
-	{ 0xbd1c8000, 0xbd1e2fff, REGISTRY_LACNIC     }, // 189.28.128.0    - 189.30.47.255
+	{ 0xbd1c8000, 0xbd1dffff, REGISTRY_LACNIC     }, // 189.28.128.0    - 189.29.255.255
+	{ 0xbd1e0000, 0xbd1e07ff, REGISTRY_ARIN       }, // 189.30.0.0      - 189.30.7.255
+	{ 0xbd1e0800, 0xbd1e1fff, REGISTRY_LACNIC     }, // 189.30.8.0      - 189.30.31.255
+	{ 0xbd1e2000, 0xbd1e27ff, REGISTRY_ARIN       }, // 189.30.32.0     - 189.30.39.255
+	{ 0xbd1e2800, 0xbd1e2fff, REGISTRY_LACNIC     }, // 189.30.40.0     - 189.30.47.255
 	{ 0xbd1e3000, 0xbd1e3fff, REGISTRY_ARIN       }, // 189.30.48.0     - 189.30.63.255
 	{ 0xbd1e4000, 0xbd1e7fff, REGISTRY_RIPENCC    }, // 189.30.64.0     - 189.30.127.255
-	{ 0xbd1e8000, 0xbd1e9fff, REGISTRY_LACNIC     }, // 189.30.128.0    - 189.30.159.255
+	{ 0xbd1e8000, 0xbd1e87ff, REGISTRY_LACNIC     }, // 189.30.128.0    - 189.30.135.255
+	{ 0xbd1e8800, 0xbd1e8fff, REGISTRY_ARIN       }, // 189.30.136.0    - 189.30.143.255
+	{ 0xbd1e9000, 0xbd1e97ff, REGISTRY_LACNIC     }, // 189.30.144.0    - 189.30.151.255
+	{ 0xbd1e9800, 0xbd1e9fff, REGISTRY_ARIN       }, // 189.30.152.0    - 189.30.159.255
 	{ 0xbd1ea000, 0xbd1eafff, REGISTRY_RIPENCC    }, // 189.30.160.0    - 189.30.175.255
-	{ 0xbd1eb000, 0xbd1effff, REGISTRY_LACNIC     }, // 189.30.176.0    - 189.30.255.255
+	{ 0xbd1eb000, 0xbd1eb7ff, REGISTRY_LACNIC     }, // 189.30.176.0    - 189.30.183.255
+	{ 0xbd1eb800, 0xbd1ef7ff, REGISTRY_ARIN       }, // 189.30.184.0    - 189.30.247.255
+	{ 0xbd1ef800, 0xbd1effff, REGISTRY_LACNIC     }, // 189.30.248.0    - 189.30.255.255
 	{ 0xbd1f0000, 0xbd1f2fff, REGISTRY_RIPENCC    }, // 189.31.0.0      - 189.31.47.255
-	{ 0xbd1f3000, 0xbd1f4fff, REGISTRY_LACNIC     }, // 189.31.48.0     - 189.31.79.255
+	{ 0xbd1f3000, 0xbd1f47ff, REGISTRY_LACNIC     }, // 189.31.48.0     - 189.31.71.255
+	{ 0xbd1f4800, 0xbd1f4fff, REGISTRY_ARIN       }, // 189.31.72.0     - 189.31.79.255
 	{ 0xbd1f5000, 0xbd1f6fff, REGISTRY_RIPENCC    }, // 189.31.80.0     - 189.31.111.255
-	{ 0xbd1f7000, 0xbd1fcfff, REGISTRY_LACNIC     }, // 189.31.112.0    - 189.31.207.255
+	{ 0xbd1f7000, 0xbd1f77ff, REGISTRY_LACNIC     }, // 189.31.112.0    - 189.31.119.255
+	{ 0xbd1f7800, 0xbd1f87ff, REGISTRY_ARIN       }, // 189.31.120.0    - 189.31.135.255
+	{ 0xbd1f8800, 0xbd1fb7ff, REGISTRY_LACNIC     }, // 189.31.136.0    - 189.31.183.255
+	{ 0xbd1fb800, 0xbd1fbfff, REGISTRY_ARIN       }, // 189.31.184.0    - 189.31.191.255
+	{ 0xbd1fc000, 0xbd1fcfff, REGISTRY_LACNIC     }, // 189.31.192.0    - 189.31.207.255
 	{ 0xbd1fd000, 0xbd1fdfff, REGISTRY_RIPENCC    }, // 189.31.208.0    - 189.31.223.255
 	{ 0xbd1fe000, 0xbd1fffff, REGISTRY_APNIC      }, // 189.31.224.0    - 189.31.255.255
 	{ 0xbd200000, 0xbd2fffff, REGISTRY_LACNIC     }, // 189.32.0.0      - 189.47.255.255
 	{ 0xbd300000, 0xbd30ffff, REGISTRY_ARIN       }, // 189.48.0.0      - 189.48.255.255
 	{ 0xbd310000, 0xbd313fff, REGISTRY_APNIC      }, // 189.49.0.0      - 189.49.63.255
-	{ 0xbd314000, 0xbd314fff, REGISTRY_LACNIC     }, // 189.49.64.0     - 189.49.79.255
+	{ 0xbd314000, 0xbd3147ff, REGISTRY_LACNIC     }, // 189.49.64.0     - 189.49.71.255
+	{ 0xbd314800, 0xbd314fff, REGISTRY_ARIN       }, // 189.49.72.0     - 189.49.79.255
 	{ 0xbd315000, 0xbd317fff, REGISTRY_RIPENCC    }, // 189.49.80.0     - 189.49.127.255
 	{ 0xbd318000, 0xbd31ffff, REGISTRY_ARIN       }, // 189.49.128.0    - 189.49.255.255
 	{ 0xbd320000, 0xbd45ffff, REGISTRY_LACNIC     }, // 189.50.0.0      - 189.69.255.255
-	{ 0xbd460000, 0xbd47ffff, REGISTRY_ARIN       }, // 189.70.0.0      - 189.71.255.255
-	{ 0xbd480000, 0xbd485fff, REGISTRY_LACNIC     }, // 189.72.0.0      - 189.72.95.255
+	{ 0xbd460000, 0xbd4807ff, REGISTRY_ARIN       }, // 189.70.0.0      - 189.72.7.255
+	{ 0xbd480800, 0xbd480fff, REGISTRY_LACNIC     }, // 189.72.8.0      - 189.72.15.255
+	{ 0xbd481000, 0xbd4817ff, REGISTRY_ARIN       }, // 189.72.16.0     - 189.72.23.255
+	{ 0xbd481800, 0xbd4837ff, REGISTRY_LACNIC     }, // 189.72.24.0     - 189.72.55.255
+	{ 0xbd483800, 0xbd4847ff, REGISTRY_ARIN       }, // 189.72.56.0     - 189.72.71.255
+	{ 0xbd484800, 0xbd485fff, REGISTRY_LACNIC     }, // 189.72.72.0     - 189.72.95.255
 	{ 0xbd486000, 0xbd487fff, REGISTRY_APNIC      }, // 189.72.96.0     - 189.72.127.255
 	{ 0xbd488000, 0xbd488fff, REGISTRY_LACNIC     }, // 189.72.128.0    - 189.72.143.255
 	{ 0xbd489000, 0xbd489fff, REGISTRY_RIPENCC    }, // 189.72.144.0    - 189.72.159.255
 	{ 0xbd48a000, 0xbd48afff, REGISTRY_LACNIC     }, // 189.72.160.0    - 189.72.175.255
 	{ 0xbd48b000, 0xbd48bfff, REGISTRY_RIPENCC    }, // 189.72.176.0    - 189.72.191.255
-	{ 0xbd48c000, 0xbd48dfff, REGISTRY_LACNIC     }, // 189.72.192.0    - 189.72.223.255
+	{ 0xbd48c000, 0xbd48c7ff, REGISTRY_ARIN       }, // 189.72.192.0    - 189.72.199.255
+	{ 0xbd48c800, 0xbd48dfff, REGISTRY_LACNIC     }, // 189.72.200.0    - 189.72.223.255
 	{ 0xbd48e000, 0xbd48efff, REGISTRY_APNIC      }, // 189.72.224.0    - 189.72.239.255
-	{ 0xbd48f000, 0xbd490fff, REGISTRY_LACNIC     }, // 189.72.240.0    - 189.73.15.255
+	{ 0xbd48f000, 0xbd4907ff, REGISTRY_LACNIC     }, // 189.72.240.0    - 189.73.7.255
+	{ 0xbd490800, 0xbd490fff, REGISTRY_ARIN       }, // 189.73.8.0      - 189.73.15.255
 	{ 0xbd491000, 0xbd492fff, REGISTRY_RIPENCC    }, // 189.73.16.0     - 189.73.47.255
 	{ 0xbd493000, 0xbd493fff, REGISTRY_LACNIC     }, // 189.73.48.0     - 189.73.63.255
 	{ 0xbd494000, 0xbd495fff, REGISTRY_APNIC      }, // 189.73.64.0     - 189.73.95.255
 	{ 0xbd496000, 0xbd496fff, REGISTRY_RIPENCC    }, // 189.73.96.0     - 189.73.111.255
 	{ 0xbd497000, 0xbd497fff, REGISTRY_LACNIC     }, // 189.73.112.0    - 189.73.127.255
 	{ 0xbd498000, 0xbd498fff, REGISTRY_RIPENCC    }, // 189.73.128.0    - 189.73.143.255
-	{ 0xbd499000, 0xbd499fff, REGISTRY_LACNIC     }, // 189.73.144.0    - 189.73.159.255
+	{ 0xbd499000, 0xbd4997ff, REGISTRY_ARIN       }, // 189.73.144.0    - 189.73.151.255
+	{ 0xbd499800, 0xbd499fff, REGISTRY_LACNIC     }, // 189.73.152.0    - 189.73.159.255
 	{ 0xbd49a000, 0xbd49bfff, REGISTRY_APNIC      }, // 189.73.160.0    - 189.73.191.255
 	{ 0xbd49c000, 0xbd49cfff, REGISTRY_LACNIC     }, // 189.73.192.0    - 189.73.207.255
 	{ 0xbd49d000, 0xbd49dfff, REGISTRY_APNIC      }, // 189.73.208.0    - 189.73.223.255
 	{ 0xbd49e000, 0xbd49efff, REGISTRY_RIPENCC    }, // 189.73.224.0    - 189.73.239.255
-	{ 0xbd49f000, 0xbd4a1fff, REGISTRY_LACNIC     }, // 189.73.240.0    - 189.74.31.255
+	{ 0xbd49f000, 0xbd49f7ff, REGISTRY_LACNIC     }, // 189.73.240.0    - 189.73.247.255
+	{ 0xbd49f800, 0xbd4a07ff, REGISTRY_ARIN       }, // 189.73.248.0    - 189.74.7.255
+	{ 0xbd4a0800, 0xbd4a0fff, REGISTRY_LACNIC     }, // 189.74.8.0      - 189.74.15.255
+	{ 0xbd4a1000, 0xbd4a17ff, REGISTRY_ARIN       }, // 189.74.16.0     - 189.74.23.255
+	{ 0xbd4a1800, 0xbd4a1fff, REGISTRY_LACNIC     }, // 189.74.24.0     - 189.74.31.255
 	{ 0xbd4a2000, 0xbd4a4fff, REGISTRY_APNIC      }, // 189.74.32.0     - 189.74.79.255
-	{ 0xbd4a5000, 0xbd4a5fff, REGISTRY_LACNIC     }, // 189.74.80.0     - 189.74.95.255
+	{ 0xbd4a5000, 0xbd4a57ff, REGISTRY_ARIN       }, // 189.74.80.0     - 189.74.87.255
+	{ 0xbd4a5800, 0xbd4a5fff, REGISTRY_LACNIC     }, // 189.74.88.0     - 189.74.95.255
 	{ 0xbd4a6000, 0xbd4a7fff, REGISTRY_RIPENCC    }, // 189.74.96.0     - 189.74.127.255
-	{ 0xbd4a8000, 0xbd4abfff, REGISTRY_LACNIC     }, // 189.74.128.0    - 189.74.191.255
+	{ 0xbd4a8000, 0xbd4a8fff, REGISTRY_LACNIC     }, // 189.74.128.0    - 189.74.143.255
+	{ 0xbd4a9000, 0xbd4a97ff, REGISTRY_ARIN       }, // 189.74.144.0    - 189.74.151.255
+	{ 0xbd4a9800, 0xbd4ab7ff, REGISTRY_LACNIC     }, // 189.74.152.0    - 189.74.183.255
+	{ 0xbd4ab800, 0xbd4abfff, REGISTRY_ARIN       }, // 189.74.184.0    - 189.74.191.255
 	{ 0xbd4ac000, 0xbd4adfff, REGISTRY_APNIC      }, // 189.74.192.0    - 189.74.223.255
-	{ 0xbd4ae000, 0xbd4affff, REGISTRY_LACNIC     }, // 189.74.224.0    - 189.74.255.255
+	{ 0xbd4ae000, 0xbd4ae7ff, REGISTRY_ARIN       }, // 189.74.224.0    - 189.74.231.255
+	{ 0xbd4ae800, 0xbd4aefff, REGISTRY_LACNIC     }, // 189.74.232.0    - 189.74.239.255
+	{ 0xbd4af000, 0xbd4af7ff, REGISTRY_ARIN       }, // 189.74.240.0    - 189.74.247.255
+	{ 0xbd4af800, 0xbd4affff, REGISTRY_LACNIC     }, // 189.74.248.0    - 189.74.255.255
 	{ 0xbd4b0000, 0xbd4b0fff, REGISTRY_APNIC      }, // 189.75.0.0      - 189.75.15.255
 	{ 0xbd4b1000, 0xbd4b1fff, REGISTRY_LACNIC     }, // 189.75.16.0     - 189.75.31.255
 	{ 0xbd4b2000, 0xbd4b2fff, REGISTRY_RIPENCC    }, // 189.75.32.0     - 189.75.47.255
-	{ 0xbd4b3000, 0xbd4b8fff, REGISTRY_LACNIC     }, // 189.75.48.0     - 189.75.143.255
+	{ 0xbd4b3000, 0xbd4b47ff, REGISTRY_LACNIC     }, // 189.75.48.0     - 189.75.71.255
+	{ 0xbd4b4800, 0xbd4b4fff, REGISTRY_ARIN       }, // 189.75.72.0     - 189.75.79.255
+	{ 0xbd4b5000, 0xbd4b5fff, REGISTRY_LACNIC     }, // 189.75.80.0     - 189.75.95.255
+	{ 0xbd4b6000, 0xbd4b67ff, REGISTRY_ARIN       }, // 189.75.96.0     - 189.75.103.255
+	{ 0xbd4b6800, 0xbd4b77ff, REGISTRY_LACNIC     }, // 189.75.104.0    - 189.75.119.255
+	{ 0xbd4b7800, 0xbd4b7fff, REGISTRY_ARIN       }, // 189.75.120.0    - 189.75.127.255
+	{ 0xbd4b8000, 0xbd4b8fff, REGISTRY_LACNIC     }, // 189.75.128.0    - 189.75.143.255
 	{ 0xbd4b9000, 0xbd4b9fff, REGISTRY_APNIC      }, // 189.75.144.0    - 189.75.159.255
 	{ 0xbd4ba000, 0xbd4bafff, REGISTRY_LACNIC     }, // 189.75.160.0    - 189.75.175.255
 	{ 0xbd4bb000, 0xbd4bbfff, REGISTRY_RIPENCC    }, // 189.75.176.0    - 189.75.191.255
-	{ 0xbd4bc000, 0xbd4befff, REGISTRY_LACNIC     }, // 189.75.192.0    - 189.75.239.255
+	{ 0xbd4bc000, 0xbd4bc7ff, REGISTRY_LACNIC     }, // 189.75.192.0    - 189.75.199.255
+	{ 0xbd4bc800, 0xbd4bcfff, REGISTRY_ARIN       }, // 189.75.200.0    - 189.75.207.255
+	{ 0xbd4bd000, 0xbd4be7ff, REGISTRY_LACNIC     }, // 189.75.208.0    - 189.75.231.255
+	{ 0xbd4be800, 0xbd4befff, REGISTRY_ARIN       }, // 189.75.232.0    - 189.75.239.255
 	{ 0xbd4bf000, 0xbd4bffff, REGISTRY_APNIC      }, // 189.75.240.0    - 189.75.255.255
 	{ 0xbd4c0000, 0xbd50ffff, REGISTRY_LACNIC     }, // 189.76.0.0      - 189.80.255.255
 	{ 0xbd510000, 0xbd51ffff, REGISTRY_RIPENCC    }, // 189.81.0.0      - 189.81.255.255
@@ -14704,7 +15324,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xbd691000, 0xbd691fff, REGISTRY_APNIC      }, // 189.105.16.0    - 189.105.31.255
 	{ 0xbd692000, 0xbd697fff, REGISTRY_RIPENCC    }, // 189.105.32.0    - 189.105.127.255
 	{ 0xbd698000, 0xbd6bffff, REGISTRY_ARIN       }, // 189.105.128.0   - 189.107.255.255
-	{ 0xbd6c0000, 0xbe02bdff, REGISTRY_LACNIC     }, // 189.108.0.0     - 190.2.189.255
+	{ 0xbd6c0000, 0xbe027fff, REGISTRY_LACNIC     }, // 189.108.0.0     - 190.2.127.255
+	{ 0xbe028000, 0xbe029fff, REGISTRY_RIPENCC    }, // 190.2.128.0     - 190.2.159.255
+	{ 0xbe02a000, 0xbe02bdff, REGISTRY_LACNIC     }, // 190.2.160.0     - 190.2.189.255
 	{ 0xbe02be00, 0xbe02beff, REGISTRY_ARIN       }, // 190.2.190.0     - 190.2.190.255
 	{ 0xbe02bf00, 0xbe5c7fff, REGISTRY_LACNIC     }, // 190.2.191.0     - 190.92.127.255
 	{ 0xbe5c8000, 0xbe5ca7ff, REGISTRY_ARIN       }, // 190.92.128.0    - 190.92.167.255
@@ -14716,11 +15338,15 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xbe635400, 0xbe6663ff, REGISTRY_LACNIC     }, // 190.99.84.0     - 190.102.99.255
 	{ 0xbe666400, 0xbe6667ff, REGISTRY_RIPENCC    }, // 190.102.100.0   - 190.102.103.255
 	{ 0xbe666800, 0xbe666fff, REGISTRY_ARIN       }, // 190.102.104.0   - 190.102.111.255
-	{ 0xbe667000, 0xbe6a3fff, REGISTRY_LACNIC     }, // 190.102.112.0   - 190.106.63.255
+	{ 0xbe667000, 0xbe699bff, REGISTRY_LACNIC     }, // 190.102.112.0   - 190.105.155.255
+	{ 0xbe69a000, 0xbe6a3fff, REGISTRY_LACNIC     }, // 190.105.160.0   - 190.106.63.255
 	{ 0xbe6a4000, 0xbe6a4fff, REGISTRY_RIPENCC    }, // 190.106.64.0    - 190.106.79.255
 	{ 0xbe6a5000, 0xbe6a9fff, REGISTRY_LACNIC     }, // 190.106.80.0    - 190.106.159.255
 	{ 0xbe6aa000, 0xbe6abfff, REGISTRY_RIPENCC    }, // 190.106.160.0   - 190.106.191.255
-	{ 0xbe6ac000, 0xbe730fff, REGISTRY_LACNIC     }, // 190.106.192.0   - 190.115.15.255
+	{ 0xbe6ac000, 0xbe6d57ff, REGISTRY_LACNIC     }, // 190.106.192.0   - 190.109.87.255
+	{ 0xbe6d5c00, 0xbe71f3ff, REGISTRY_LACNIC     }, // 190.109.92.0    - 190.113.243.255
+	{ 0xbe71f400, 0xbe71f7ff, REGISTRY_RIPENCC    }, // 190.113.244.0   - 190.113.247.255
+	{ 0xbe71f800, 0xbe730fff, REGISTRY_LACNIC     }, // 190.113.248.0   - 190.115.15.255
 	{ 0xbe731000, 0xbe731fff, REGISTRY_RIPENCC    }, // 190.115.16.0    - 190.115.31.255
 	{ 0xbe732000, 0xbe7affff, REGISTRY_LACNIC     }, // 190.115.32.0    - 190.122.255.255
 	{ 0xbe7b0000, 0xbe7b01ff, REGISTRY_RIPENCC    }, // 190.123.0.0     - 190.123.1.255
@@ -14738,24 +15364,26 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xbf000000, 0xbf003fff, REGISTRY_ARIN       }, // 191.0.0.0       - 191.0.63.255
 	{ 0xbf004000, 0xbf004fff, REGISTRY_LACNIC     }, // 191.0.64.0      - 191.0.79.255
 	{ 0xbf005000, 0xbf005fff, REGISTRY_RIPENCC    }, // 191.0.80.0      - 191.0.95.255
-	{ 0xbf006000, 0xbf007fff, REGISTRY_LACNIC     }, // 191.0.96.0      - 191.0.127.255
-	{ 0xbf008000, 0xbf00ffff, REGISTRY_ARIN       }, // 191.0.128.0     - 191.0.255.255
+	{ 0xbf006000, 0xbf00ffff, REGISTRY_ARIN       }, // 191.0.96.0      - 191.0.255.255
 	{ 0xbf010000, 0xbf01ffff, REGISTRY_APNIC      }, // 191.1.0.0       - 191.1.255.255
 	{ 0xbf020000, 0xbf03ffff, REGISTRY_ARIN       }, // 191.2.0.0       - 191.3.255.255
 	{ 0xbf040000, 0xbf0537ff, REGISTRY_LACNIC     }, // 191.4.0.0       - 191.5.55.255
 	{ 0xbf053800, 0xbf053bff, REGISTRY_ARIN       }, // 191.5.56.0      - 191.5.59.255
 	{ 0xbf053c00, 0xbf27ffff, REGISTRY_LACNIC     }, // 191.5.60.0      - 191.39.255.255
 	{ 0xbf280000, 0xbf283fff, REGISTRY_RIPENCC    }, // 191.40.0.0      - 191.40.63.255
-	{ 0xbf284000, 0xbf287fff, REGISTRY_LACNIC     }, // 191.40.64.0     - 191.40.127.255
-	{ 0xbf288000, 0xbf28ffff, REGISTRY_ARIN       }, // 191.40.128.0    - 191.40.255.255
+	{ 0xbf284000, 0xbf2857ff, REGISTRY_LACNIC     }, // 191.40.64.0     - 191.40.87.255
+	{ 0xbf285800, 0xbf2867ff, REGISTRY_ARIN       }, // 191.40.88.0     - 191.40.103.255
+	{ 0xbf286800, 0xbf2877ff, REGISTRY_LACNIC     }, // 191.40.104.0    - 191.40.119.255
+	{ 0xbf287800, 0xbf28ffff, REGISTRY_ARIN       }, // 191.40.120.0    - 191.40.255.255
 	{ 0xbf290000, 0xbf2affff, REGISTRY_LACNIC     }, // 191.41.0.0      - 191.42.255.255
 	{ 0xbf2b0000, 0xbf2bffff, REGISTRY_APNIC      }, // 191.43.0.0      - 191.43.255.255
-	{ 0xbf2c0000, 0xbf2c0fff, REGISTRY_LACNIC     }, // 191.44.0.0      - 191.44.15.255
+	{ 0xbf2c0000, 0xbf2c07ff, REGISTRY_ARIN       }, // 191.44.0.0      - 191.44.7.255
+	{ 0xbf2c0800, 0xbf2c0fff, REGISTRY_LACNIC     }, // 191.44.8.0      - 191.44.15.255
 	{ 0xbf2c1000, 0xbf2c7fff, REGISTRY_RIPENCC    }, // 191.44.16.0     - 191.44.127.255
 	{ 0xbf2c8000, 0xbf2cffff, REGISTRY_ARIN       }, // 191.44.128.0    - 191.44.255.255
 	{ 0xbf2d0000, 0xbf2d2fff, REGISTRY_RIPENCC    }, // 191.45.0.0      - 191.45.47.255
-	{ 0xbf2d3000, 0xbf2d3fff, REGISTRY_LACNIC     }, // 191.45.48.0     - 191.45.63.255
-	{ 0xbf2d4000, 0xbf2fffff, REGISTRY_ARIN       }, // 191.45.64.0     - 191.47.255.255
+	{ 0xbf2d3000, 0xbf2d37ff, REGISTRY_LACNIC     }, // 191.45.48.0     - 191.45.55.255
+	{ 0xbf2d3800, 0xbf2fffff, REGISTRY_ARIN       }, // 191.45.56.0     - 191.47.255.255
 	{ 0xbf300000, 0xbf5fffff, REGISTRY_LACNIC     }, // 191.48.0.0      - 191.95.255.255
 	{ 0xbf600000, 0xbf60ffff, REGISTRY_RIPENCC    }, // 191.96.0.0      - 191.96.255.255
 	{ 0xbf610000, 0xbf64ffff, REGISTRY_LACNIC     }, // 191.97.0.0      - 191.100.255.255
@@ -14764,10 +15392,13 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xbf7c0000, 0xbf7cffff, REGISTRY_APNIC      }, // 191.124.0.0     - 191.124.255.255
 	{ 0xbf7d0000, 0xbf84ffff, REGISTRY_LACNIC     }, // 191.125.0.0     - 191.132.255.255
 	{ 0xbf850000, 0xbf85ffff, REGISTRY_RIPENCC    }, // 191.133.0.0     - 191.133.255.255
-	{ 0xbf860000, 0xbfd3ffff, REGISTRY_LACNIC     }, // 191.134.0.0     - 191.211.255.255
+	{ 0xbf860000, 0xbf89ffff, REGISTRY_LACNIC     }, // 191.134.0.0     - 191.137.255.255
+	{ 0xbf8a0000, 0xbf8cffff, REGISTRY_RIPENCC    }, // 191.138.0.0     - 191.140.255.255
+	{ 0xbf8d0000, 0xbf8fffff, REGISTRY_APNIC      }, // 191.141.0.0     - 191.143.255.255
+	{ 0xbf900000, 0xbfd3ffff, REGISTRY_LACNIC     }, // 191.144.0.0     - 191.211.255.255
 	{ 0xbfd40000, 0xbfd5ffff, REGISTRY_ARIN       }, // 191.212.0.0     - 191.213.255.255
 	{ 0xbfd60000, 0xbfd6ffff, REGISTRY_APNIC      }, // 191.214.0.0     - 191.214.255.255
-	{ 0xbfd70000, 0xbfd71fff, REGISTRY_LACNIC     }, // 191.215.0.0     - 191.215.31.255
+	{ 0xbfd70000, 0xbfd71fff, REGISTRY_ARIN       }, // 191.215.0.0     - 191.215.31.255
 	{ 0xbfd72000, 0xbfd73fff, REGISTRY_RIPENCC    }, // 191.215.32.0    - 191.215.63.255
 	{ 0xbfd74000, 0xbfd7ffff, REGISTRY_ARIN       }, // 191.215.64.0    - 191.215.255.255
 	{ 0xbfd80000, 0xbfd82fff, REGISTRY_LACNIC     }, // 191.216.0.0     - 191.216.47.255
@@ -14777,42 +15408,63 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xbfd86000, 0xbfd86fff, REGISTRY_LACNIC     }, // 191.216.96.0    - 191.216.111.255
 	{ 0xbfd87000, 0xbfd87fff, REGISTRY_RIPENCC    }, // 191.216.112.0   - 191.216.127.255
 	{ 0xbfd88000, 0xbfd8ffff, REGISTRY_ARIN       }, // 191.216.128.0   - 191.216.255.255
-	{ 0xbfd90000, 0xbfd93fff, REGISTRY_LACNIC     }, // 191.217.0.0     - 191.217.63.255
+	{ 0xbfd90000, 0xbfd927ff, REGISTRY_LACNIC     }, // 191.217.0.0     - 191.217.39.255
+	{ 0xbfd92800, 0xbfd92fff, REGISTRY_ARIN       }, // 191.217.40.0    - 191.217.47.255
+	{ 0xbfd93000, 0xbfd93fff, REGISTRY_LACNIC     }, // 191.217.48.0    - 191.217.63.255
 	{ 0xbfd94000, 0xbfd94fff, REGISTRY_APNIC      }, // 191.217.64.0    - 191.217.79.255
-	{ 0xbfd95000, 0xbfd96fff, REGISTRY_LACNIC     }, // 191.217.80.0    - 191.217.111.255
-	{ 0xbfd97000, 0xbfd97fff, REGISTRY_ARIN       }, // 191.217.112.0   - 191.217.127.255
-	{ 0xbfd98000, 0xbfd99fff, REGISTRY_LACNIC     }, // 191.217.128.0   - 191.217.159.255
+	{ 0xbfd95000, 0xbfd957ff, REGISTRY_LACNIC     }, // 191.217.80.0    - 191.217.87.255
+	{ 0xbfd95800, 0xbfd95fff, REGISTRY_ARIN       }, // 191.217.88.0    - 191.217.95.255
+	{ 0xbfd96000, 0xbfd96fff, REGISTRY_LACNIC     }, // 191.217.96.0    - 191.217.111.255
+	{ 0xbfd97000, 0xbfd987ff, REGISTRY_ARIN       }, // 191.217.112.0   - 191.217.135.255
+	{ 0xbfd98800, 0xbfd997ff, REGISTRY_LACNIC     }, // 191.217.136.0   - 191.217.151.255
+	{ 0xbfd99800, 0xbfd99fff, REGISTRY_ARIN       }, // 191.217.152.0   - 191.217.159.255
 	{ 0xbfd9a000, 0xbfd9afff, REGISTRY_RIPENCC    }, // 191.217.160.0   - 191.217.175.255
-	{ 0xbfd9b000, 0xbfd9bfff, REGISTRY_LACNIC     }, // 191.217.176.0   - 191.217.191.255
+	{ 0xbfd9b000, 0xbfd9b7ff, REGISTRY_ARIN       }, // 191.217.176.0   - 191.217.183.255
+	{ 0xbfd9b800, 0xbfd9bfff, REGISTRY_LACNIC     }, // 191.217.184.0   - 191.217.191.255
 	{ 0xbfd9c000, 0xbfd9ffff, REGISTRY_RIPENCC    }, // 191.217.192.0   - 191.217.255.255
-	{ 0xbfda0000, 0xbfda7fff, REGISTRY_ARIN       }, // 191.218.0.0     - 191.218.127.255
-	{ 0xbfda8000, 0xbfda8fff, REGISTRY_LACNIC     }, // 191.218.128.0   - 191.218.143.255
+	{ 0xbfda0000, 0xbfda87ff, REGISTRY_ARIN       }, // 191.218.0.0     - 191.218.135.255
+	{ 0xbfda8800, 0xbfda8fff, REGISTRY_LACNIC     }, // 191.218.136.0   - 191.218.143.255
 	{ 0xbfda9000, 0xbfdabfff, REGISTRY_RIPENCC    }, // 191.218.144.0   - 191.218.191.255
 	{ 0xbfdac000, 0xbfdaffff, REGISTRY_APNIC      }, // 191.218.192.0   - 191.218.255.255
-	{ 0xbfdb0000, 0xbfdb0fff, REGISTRY_LACNIC     }, // 191.219.0.0     - 191.219.15.255
+	{ 0xbfdb0000, 0xbfdb07ff, REGISTRY_ARIN       }, // 191.219.0.0     - 191.219.7.255
+	{ 0xbfdb0800, 0xbfdb0fff, REGISTRY_LACNIC     }, // 191.219.8.0     - 191.219.15.255
 	{ 0xbfdb1000, 0xbfdb1fff, REGISTRY_RIPENCC    }, // 191.219.16.0    - 191.219.31.255
 	{ 0xbfdb2000, 0xbfdb3fff, REGISTRY_APNIC      }, // 191.219.32.0    - 191.219.63.255
-	{ 0xbfdb4000, 0xbfdb5fff, REGISTRY_LACNIC     }, // 191.219.64.0    - 191.219.95.255
+	{ 0xbfdb4000, 0xbfdb47ff, REGISTRY_LACNIC     }, // 191.219.64.0    - 191.219.71.255
+	{ 0xbfdb4800, 0xbfdb4fff, REGISTRY_ARIN       }, // 191.219.72.0    - 191.219.79.255
+	{ 0xbfdb5000, 0xbfdb57ff, REGISTRY_LACNIC     }, // 191.219.80.0    - 191.219.87.255
+	{ 0xbfdb5800, 0xbfdb5fff, REGISTRY_ARIN       }, // 191.219.88.0    - 191.219.95.255
 	{ 0xbfdb6000, 0xbfdb7fff, REGISTRY_APNIC      }, // 191.219.96.0    - 191.219.127.255
 	{ 0xbfdb8000, 0xbfdb9fff, REGISTRY_RIPENCC    }, // 191.219.128.0   - 191.219.159.255
 	{ 0xbfdba000, 0xbfdbafff, REGISTRY_APNIC      }, // 191.219.160.0   - 191.219.175.255
-	{ 0xbfdbb000, 0xbfdbffff, REGISTRY_LACNIC     }, // 191.219.176.0   - 191.219.255.255
-	{ 0xbfdc0000, 0xbfddffff, REGISTRY_ARIN       }, // 191.220.0.0     - 191.221.255.255
-	{ 0xbfde0000, 0xbfde1fff, REGISTRY_LACNIC     }, // 191.222.0.0     - 191.222.31.255
+	{ 0xbfdbb000, 0xbfdbb7ff, REGISTRY_ARIN       }, // 191.219.176.0   - 191.219.183.255
+	{ 0xbfdbb800, 0xbfdbbfff, REGISTRY_LACNIC     }, // 191.219.184.0   - 191.219.191.255
+	{ 0xbfdbc000, 0xbfddffff, REGISTRY_ARIN       }, // 191.219.192.0   - 191.221.255.255
+	{ 0xbfde0000, 0xbfde07ff, REGISTRY_LACNIC     }, // 191.222.0.0     - 191.222.7.255
+	{ 0xbfde0800, 0xbfde0fff, REGISTRY_ARIN       }, // 191.222.8.0     - 191.222.15.255
+	{ 0xbfde1000, 0xbfde17ff, REGISTRY_LACNIC     }, // 191.222.16.0    - 191.222.23.255
+	{ 0xbfde1800, 0xbfde1fff, REGISTRY_ARIN       }, // 191.222.24.0    - 191.222.31.255
 	{ 0xbfde2000, 0xbfde2fff, REGISTRY_RIPENCC    }, // 191.222.32.0    - 191.222.47.255
-	{ 0xbfde3000, 0xbfdecfff, REGISTRY_LACNIC     }, // 191.222.48.0    - 191.222.207.255
-	{ 0xbfded000, 0xbfdedfff, REGISTRY_ARIN       }, // 191.222.208.0   - 191.222.223.255
-	{ 0xbfdee000, 0xbfdeefff, REGISTRY_LACNIC     }, // 191.222.224.0   - 191.222.239.255
+	{ 0xbfde3000, 0xbfde37ff, REGISTRY_ARIN       }, // 191.222.48.0    - 191.222.55.255
+	{ 0xbfde3800, 0xbfde3fff, REGISTRY_LACNIC     }, // 191.222.56.0    - 191.222.63.255
+	{ 0xbfde4000, 0xbfde5fff, REGISTRY_ARIN       }, // 191.222.64.0    - 191.222.95.255
+	{ 0xbfde6000, 0xbfdecfff, REGISTRY_LACNIC     }, // 191.222.96.0    - 191.222.207.255
+	{ 0xbfded000, 0xbfdee7ff, REGISTRY_ARIN       }, // 191.222.208.0   - 191.222.231.255
+	{ 0xbfdee800, 0xbfdeefff, REGISTRY_LACNIC     }, // 191.222.232.0   - 191.222.239.255
 	{ 0xbfdef000, 0xbfdeffff, REGISTRY_RIPENCC    }, // 191.222.240.0   - 191.222.255.255
 	{ 0xbfdf0000, 0xbfdf0fff, REGISTRY_LACNIC     }, // 191.223.0.0     - 191.223.15.255
 	{ 0xbfdf1000, 0xbfdf1fff, REGISTRY_RIPENCC    }, // 191.223.16.0    - 191.223.31.255
 	{ 0xbfdf2000, 0xbfdf2fff, REGISTRY_APNIC      }, // 191.223.32.0    - 191.223.47.255
-	{ 0xbfdf3000, 0xbfdf5fff, REGISTRY_LACNIC     }, // 191.223.48.0    - 191.223.95.255
+	{ 0xbfdf3000, 0xbfdf3fff, REGISTRY_ARIN       }, // 191.223.48.0    - 191.223.63.255
+	{ 0xbfdf4000, 0xbfdf5fff, REGISTRY_LACNIC     }, // 191.223.64.0    - 191.223.95.255
 	{ 0xbfdf6000, 0xbfdf7fff, REGISTRY_APNIC      }, // 191.223.96.0    - 191.223.127.255
 	{ 0xbfdf8000, 0xbfdf9fff, REGISTRY_RIPENCC    }, // 191.223.128.0   - 191.223.159.255
-	{ 0xbfdfa000, 0xbfdfcfff, REGISTRY_LACNIC     }, // 191.223.160.0   - 191.223.207.255
-	{ 0xbfdfd000, 0xbfdfdfff, REGISTRY_ARIN       }, // 191.223.208.0   - 191.223.223.255
-	{ 0xbfdfe000, 0xbfdfefff, REGISTRY_LACNIC     }, // 191.223.224.0   - 191.223.239.255
+	{ 0xbfdfa000, 0xbfdfa7ff, REGISTRY_ARIN       }, // 191.223.160.0   - 191.223.167.255
+	{ 0xbfdfa800, 0xbfdfb7ff, REGISTRY_LACNIC     }, // 191.223.168.0   - 191.223.183.255
+	{ 0xbfdfb800, 0xbfdfbfff, REGISTRY_ARIN       }, // 191.223.184.0   - 191.223.191.255
+	{ 0xbfdfc000, 0xbfdfcfff, REGISTRY_LACNIC     }, // 191.223.192.0   - 191.223.207.255
+	{ 0xbfdfd000, 0xbfdfe7ff, REGISTRY_ARIN       }, // 191.223.208.0   - 191.223.231.255
+	{ 0xbfdfe800, 0xbfdfefff, REGISTRY_LACNIC     }, // 191.223.232.0   - 191.223.239.255
 	{ 0xbfdff000, 0xbfdfffff, REGISTRY_APNIC      }, // 191.223.240.0   - 191.223.255.255
 	{ 0xbfe00000, 0xbfffffff, REGISTRY_LACNIC     }, // 191.224.0.0     - 191.255.255.255
 	{ 0xc0000100, 0xc00001ff, REGISTRY_ARIN       }, // 192.0.1.0       - 192.0.1.255
@@ -14901,7 +15553,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc00cf800, 0xc00effff, REGISTRY_ARIN       }, // 192.12.248.0    - 192.14.255.255
 	{ 0xc00f0000, 0xc00fffff, REGISTRY_RIPENCC    }, // 192.15.0.0      - 192.15.255.255
 	{ 0xc0100000, 0xc0107aff, REGISTRY_ARIN       }, // 192.16.0.0      - 192.16.122.255
-	{ 0xc0107b00, 0xc01097ff, REGISTRY_RIPENCC    }, // 192.16.123.0    - 192.16.151.255
+	{ 0xc0107b00, 0xc01085ff, REGISTRY_RIPENCC    }, // 192.16.123.0    - 192.16.133.255
+	{ 0xc0108600, 0xc01088ff, REGISTRY_RIPENCC    }, // 192.16.134.0    - 192.16.136.255
+	{ 0xc0108900, 0xc01097ff, REGISTRY_RIPENCC    }, // 192.16.137.0    - 192.16.151.255
 	{ 0xc0109800, 0xc0109aff, REGISTRY_RIPENCC    }, // 192.16.152.0    - 192.16.154.255
 	{ 0xc0109b00, 0xc010a6ff, REGISTRY_RIPENCC    }, // 192.16.155.0    - 192.16.166.255
 	{ 0xc010a700, 0xc010b1ff, REGISTRY_ARIN       }, // 192.16.167.0    - 192.16.177.255
@@ -15186,7 +15840,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc030fe00, 0xc030ffff, REGISTRY_ARIN       }, // 192.48.254.0    - 192.48.255.255
 	{ 0xc0310000, 0xc031ffff, REGISTRY_RIPENCC    }, // 192.49.0.0      - 192.49.255.255
 	{ 0xc0320000, 0xc032ffff, REGISTRY_APNIC      }, // 192.50.0.0      - 192.50.255.255
-	{ 0xc0330000, 0xc0330fff, REGISTRY_RIPENCC    }, // 192.51.0.0      - 192.51.15.255
+	{ 0xc0330000, 0xc03304ff, REGISTRY_RIPENCC    }, // 192.51.0.0      - 192.51.4.255
+	{ 0xc0330500, 0xc03305ff, REGISTRY_RIPENCC    }, // 192.51.5.0      - 192.51.5.255
+	{ 0xc0330600, 0xc0330fff, REGISTRY_RIPENCC    }, // 192.51.6.0      - 192.51.15.255
 	{ 0xc0331000, 0xc0332fff, REGISTRY_APNIC      }, // 192.51.16.0     - 192.51.47.255
 	{ 0xc0333000, 0xc03330ff, REGISTRY_ARIN       }, // 192.51.48.0     - 192.51.48.255
 	{ 0xc0333100, 0xc033bfff, REGISTRY_APNIC      }, // 192.51.49.0     - 192.51.191.255
@@ -15267,6 +15923,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc036f400, 0xc036f4ff, REGISTRY_RIPENCC    }, // 192.54.244.0    - 192.54.244.255
 	{ 0xc036f500, 0xc036f5ff, REGISTRY_RIPENCC    }, // 192.54.245.0    - 192.54.245.255
 	{ 0xc036f600, 0xc036f6ff, REGISTRY_ARIN       }, // 192.54.246.0    - 192.54.246.255
+	{ 0xc036f700, 0xc036f7ff, REGISTRY_APNIC      }, // 192.54.247.0    - 192.54.247.255
 	{ 0xc036f800, 0xc036faff, REGISTRY_ARIN       }, // 192.54.248.0    - 192.54.250.255
 	{ 0xc036fc00, 0xc036fdff, REGISTRY_ARIN       }, // 192.54.252.0    - 192.54.253.255
 	{ 0xc036fe00, 0xc036feff, REGISTRY_RIPENCC    }, // 192.54.254.0    - 192.54.254.255
@@ -15286,6 +15943,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc0376900, 0xc03769ff, REGISTRY_RIPENCC    }, // 192.55.105.0    - 192.55.105.255
 	{ 0xc0376a00, 0xc0376cff, REGISTRY_ARIN       }, // 192.55.106.0    - 192.55.108.255
 	{ 0xc0376d00, 0xc0376dff, REGISTRY_RIPENCC    }, // 192.55.109.0    - 192.55.109.255
+	{ 0xc0376e00, 0xc0376eff, REGISTRY_APNIC      }, // 192.55.110.0    - 192.55.110.255
 	{ 0xc0376f00, 0xc0376fff, REGISTRY_ARIN       }, // 192.55.111.0    - 192.55.111.255
 	{ 0xc0377000, 0xc03770ff, REGISTRY_APNIC      }, // 192.55.112.0    - 192.55.112.255
 	{ 0xc0377100, 0xc03772ff, REGISTRY_ARIN       }, // 192.55.113.0    - 192.55.114.255
@@ -15372,6 +16030,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc041da00, 0xc041daff, REGISTRY_ARIN       }, // 192.65.218.0    - 192.65.218.255
 	{ 0xc041db00, 0xc041e4ff, REGISTRY_RIPENCC    }, // 192.65.219.0    - 192.65.228.255
 	{ 0xc041e500, 0xc041f7ff, REGISTRY_ARIN       }, // 192.65.229.0    - 192.65.247.255
+	{ 0xc041f800, 0xc041f8ff, REGISTRY_APNIC      }, // 192.65.248.0    - 192.65.248.255
 	{ 0xc041f900, 0xc041f9ff, REGISTRY_ARIN       }, // 192.65.249.0    - 192.65.249.255
 	{ 0xc041fa00, 0xc041faff, REGISTRY_APNIC      }, // 192.65.250.0    - 192.65.250.255
 	{ 0xc041fb00, 0xc041ffff, REGISTRY_ARIN       }, // 192.65.251.0    - 192.65.255.255
@@ -15403,7 +16062,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc0434d00, 0xc0434eff, REGISTRY_ARIN       }, // 192.67.77.0     - 192.67.78.255
 	{ 0xc0434f00, 0xc0434fff, REGISTRY_RIPENCC    }, // 192.67.79.0     - 192.67.79.255
 	{ 0xc0435000, 0xc04353ff, REGISTRY_ARIN       }, // 192.67.80.0     - 192.67.83.255
-	{ 0xc0435400, 0xc04354ff, REGISTRY_APNIC      }, // 192.67.84.0     - 192.67.84.255
+	{ 0xc0435400, 0xc04355ff, REGISTRY_APNIC      }, // 192.67.84.0     - 192.67.85.255
 	{ 0xc0435600, 0xc04356ff, REGISTRY_ARIN       }, // 192.67.86.0     - 192.67.86.255
 	{ 0xc0435700, 0xc04357ff, REGISTRY_RIPENCC    }, // 192.67.87.0     - 192.67.87.255
 	{ 0xc0435800, 0xc0435dff, REGISTRY_ARIN       }, // 192.67.88.0     - 192.67.93.255
@@ -15414,6 +16073,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc0438700, 0xc04387ff, REGISTRY_RIPENCC    }, // 192.67.135.0    - 192.67.135.255
 	{ 0xc0438800, 0xc043a6ff, REGISTRY_ARIN       }, // 192.67.136.0    - 192.67.166.255
 	{ 0xc043a700, 0xc043a7ff, REGISTRY_RIPENCC    }, // 192.67.167.0    - 192.67.167.255
+	{ 0xc043a800, 0xc043a8ff, REGISTRY_APNIC      }, // 192.67.168.0    - 192.67.168.255
 	{ 0xc043a900, 0xc043a9ff, REGISTRY_ARIN       }, // 192.67.169.0    - 192.67.169.255
 	{ 0xc043aa00, 0xc043aaff, REGISTRY_RIPENCC    }, // 192.67.170.0    - 192.67.170.255
 	{ 0xc043ab00, 0xc043abff, REGISTRY_APNIC      }, // 192.67.171.0    - 192.67.171.255
@@ -15441,12 +16101,14 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc0443400, 0xc0444bff, REGISTRY_ARIN       }, // 192.68.52.0     - 192.68.75.255
 	{ 0xc0444c00, 0xc0446bff, REGISTRY_RIPENCC    }, // 192.68.76.0     - 192.68.107.255
 	{ 0xc0446c00, 0xc0446dff, REGISTRY_ARIN       }, // 192.68.108.0    - 192.68.109.255
+	{ 0xc0446e00, 0xc0446fff, REGISTRY_APNIC      }, // 192.68.110.0    - 192.68.111.255
 	{ 0xc0447000, 0xc04483ff, REGISTRY_ARIN       }, // 192.68.112.0    - 192.68.131.255
 	{ 0xc0448400, 0xc04484ff, REGISTRY_APNIC      }, // 192.68.132.0    - 192.68.132.255
 	{ 0xc0448500, 0xc04487ff, REGISTRY_ARIN       }, // 192.68.133.0    - 192.68.135.255
 	{ 0xc0448800, 0xc04488ff, REGISTRY_RIPENCC    }, // 192.68.136.0    - 192.68.136.255
 	{ 0xc0448900, 0xc04489ff, REGISTRY_ARIN       }, // 192.68.137.0    - 192.68.137.255
 	{ 0xc0448a00, 0xc0448aff, REGISTRY_AFRINIC    }, // 192.68.138.0    - 192.68.138.255
+	{ 0xc0448b00, 0xc0448bff, REGISTRY_APNIC      }, // 192.68.139.0    - 192.68.139.255
 	{ 0xc0448c00, 0xc04496ff, REGISTRY_ARIN       }, // 192.68.140.0    - 192.68.150.255
 	{ 0xc0449700, 0xc04499ff, REGISTRY_RIPENCC    }, // 192.68.151.0    - 192.68.153.255
 	{ 0xc0449a00, 0xc044a4ff, REGISTRY_ARIN       }, // 192.68.154.0    - 192.68.164.255
@@ -15456,6 +16118,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc044af00, 0xc044afff, REGISTRY_ARIN       }, // 192.68.175.0    - 192.68.175.255
 	{ 0xc044b000, 0xc044b0ff, REGISTRY_RIPENCC    }, // 192.68.176.0    - 192.68.176.255
 	{ 0xc044b100, 0xc044b2ff, REGISTRY_ARIN       }, // 192.68.177.0    - 192.68.178.255
+	{ 0xc044b300, 0xc044b3ff, REGISTRY_APNIC      }, // 192.68.179.0    - 192.68.179.255
 	{ 0xc044b400, 0xc044b5ff, REGISTRY_ARIN       }, // 192.68.180.0    - 192.68.181.255
 	{ 0xc044b600, 0xc044b6ff, REGISTRY_RIPENCC    }, // 192.68.182.0    - 192.68.182.255
 	{ 0xc044b700, 0xc044b8ff, REGISTRY_ARIN       }, // 192.68.183.0    - 192.68.184.255
@@ -15531,7 +16194,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc04c7a00, 0xc04c7aff, REGISTRY_APNIC      }, // 192.76.122.0    - 192.76.122.255
 	{ 0xc04c7b00, 0xc04c84ff, REGISTRY_RIPENCC    }, // 192.76.123.0    - 192.76.132.255
 	{ 0xc04c8500, 0xc04c85ff, REGISTRY_ARIN       }, // 192.76.133.0    - 192.76.133.255
-	{ 0xc04c8600, 0xc04c94ff, REGISTRY_RIPENCC    }, // 192.76.134.0    - 192.76.148.255
+	{ 0xc04c8600, 0xc04c86ff, REGISTRY_RIPENCC    }, // 192.76.134.0    - 192.76.134.255
+	{ 0xc04c8800, 0xc04c94ff, REGISTRY_RIPENCC    }, // 192.76.136.0    - 192.76.148.255
 	{ 0xc04c9500, 0xc04c96ff, REGISTRY_RIPENCC    }, // 192.76.149.0    - 192.76.150.255
 	{ 0xc04c9700, 0xc04c98ff, REGISTRY_RIPENCC    }, // 192.76.151.0    - 192.76.152.255
 	{ 0xc04c9900, 0xc04c99ff, REGISTRY_RIPENCC    }, // 192.76.153.0    - 192.76.153.255
@@ -15549,9 +16213,11 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc04cf900, 0xc04cfbff, REGISTRY_ARIN       }, // 192.76.249.0    - 192.76.251.255
 	{ 0xc04cfc00, 0xc04cfeff, REGISTRY_APNIC      }, // 192.76.252.0    - 192.76.254.255
 	{ 0xc04cff00, 0xc04d07ff, REGISTRY_ARIN       }, // 192.76.255.0    - 192.77.7.255
+	{ 0xc04d0800, 0xc04d08ff, REGISTRY_APNIC      }, // 192.77.8.0      - 192.77.8.255
 	{ 0xc04d0900, 0xc04d0aff, REGISTRY_ARIN       }, // 192.77.9.0      - 192.77.10.255
 	{ 0xc04d0b00, 0xc04d0bff, REGISTRY_RIPENCC    }, // 192.77.11.0     - 192.77.11.255
 	{ 0xc04d0c00, 0xc04d10ff, REGISTRY_ARIN       }, // 192.77.12.0     - 192.77.16.255
+	{ 0xc04d1100, 0xc04d11ff, REGISTRY_APNIC      }, // 192.77.17.0     - 192.77.17.255
 	{ 0xc04d1200, 0xc04d71ff, REGISTRY_ARIN       }, // 192.77.18.0     - 192.77.113.255
 	{ 0xc04d7200, 0xc04d73ff, REGISTRY_RIPENCC    }, // 192.77.114.0    - 192.77.115.255
 	{ 0xc04d7400, 0xc04d77ff, REGISTRY_ARIN       }, // 192.77.116.0    - 192.77.119.255
@@ -15610,6 +16276,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc0527d00, 0xc0527eff, REGISTRY_ARIN       }, // 192.82.125.0    - 192.82.126.255
 	{ 0xc0527f00, 0xc0527fff, REGISTRY_RIPENCC    }, // 192.82.127.0    - 192.82.127.255
 	{ 0xc0528000, 0xc05283ff, REGISTRY_ARIN       }, // 192.82.128.0    - 192.82.131.255
+	{ 0xc0528400, 0xc05284ff, REGISTRY_APNIC      }, // 192.82.132.0    - 192.82.132.255
 	{ 0xc0528500, 0xc0528bff, REGISTRY_ARIN       }, // 192.82.133.0    - 192.82.139.255
 	{ 0xc0528c00, 0xc0528cff, REGISTRY_APNIC      }, // 192.82.140.0    - 192.82.140.255
 	{ 0xc0528d00, 0xc0528dff, REGISTRY_ARIN       }, // 192.82.141.0    - 192.82.141.255
@@ -15635,10 +16302,12 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc0536500, 0xc05365ff, REGISTRY_ARIN       }, // 192.83.101.0    - 192.83.101.255
 	{ 0xc0536600, 0xc05366ff, REGISTRY_RIPENCC    }, // 192.83.102.0    - 192.83.102.255
 	{ 0xc0536700, 0xc05367ff, REGISTRY_ARIN       }, // 192.83.103.0    - 192.83.103.255
+	{ 0xc0536800, 0xc05368ff, REGISTRY_APNIC      }, // 192.83.104.0    - 192.83.104.255
 	{ 0xc0536900, 0xc05375ff, REGISTRY_ARIN       }, // 192.83.105.0    - 192.83.117.255
 	{ 0xc0537600, 0xc05376ff, REGISTRY_APNIC      }, // 192.83.118.0    - 192.83.118.255
 	{ 0xc0537800, 0xc05378ff, REGISTRY_RIPENCC    }, // 192.83.120.0    - 192.83.120.255
 	{ 0xc0537900, 0xc05379ff, REGISTRY_ARIN       }, // 192.83.121.0    - 192.83.121.255
+	{ 0xc0537a00, 0xc0537aff, REGISTRY_APNIC      }, // 192.83.122.0    - 192.83.122.255
 	{ 0xc0537c00, 0xc0539cff, REGISTRY_ARIN       }, // 192.83.124.0    - 192.83.156.255
 	{ 0xc0539d00, 0xc0539dff, REGISTRY_APNIC      }, // 192.83.157.0    - 192.83.157.255
 	{ 0xc0539e00, 0xc0539fff, REGISTRY_ARIN       }, // 192.83.158.0    - 192.83.159.255
@@ -15651,7 +16320,6 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc053c700, 0xc053c7ff, REGISTRY_ARIN       }, // 192.83.199.0    - 192.83.199.255
 	{ 0xc053c800, 0xc053c8ff, REGISTRY_RIPENCC    }, // 192.83.200.0    - 192.83.200.255
 	{ 0xc053c900, 0xc053c9ff, REGISTRY_ARIN       }, // 192.83.201.0    - 192.83.201.255
-	{ 0xc053ca00, 0xc053caff, REGISTRY_RIPENCC    }, // 192.83.202.0    - 192.83.202.255
 	{ 0xc053cb00, 0xc053ceff, REGISTRY_ARIN       }, // 192.83.203.0    - 192.83.206.255
 	{ 0xc053cf00, 0xc053cfff, REGISTRY_LACNIC     }, // 192.83.207.0    - 192.83.207.255
 	{ 0xc053d000, 0xc053d3ff, REGISTRY_AFRINIC    }, // 192.83.208.0    - 192.83.211.255
@@ -15710,6 +16378,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc054e700, 0xc054ecff, REGISTRY_ARIN       }, // 192.84.231.0    - 192.84.236.255
 	{ 0xc054ed00, 0xc054eeff, REGISTRY_APNIC      }, // 192.84.237.0    - 192.84.238.255
 	{ 0xc054ef00, 0xc054f0ff, REGISTRY_ARIN       }, // 192.84.239.0    - 192.84.240.255
+	{ 0xc054f100, 0xc054f1ff, REGISTRY_APNIC      }, // 192.84.241.0    - 192.84.241.255
 	{ 0xc054f300, 0xc054f3ff, REGISTRY_ARIN       }, // 192.84.243.0    - 192.84.243.255
 	{ 0xc054f400, 0xc054f4ff, REGISTRY_AFRINIC    }, // 192.84.244.0    - 192.84.244.255
 	{ 0xc054f500, 0xc054f7ff, REGISTRY_RIPENCC    }, // 192.84.245.0    - 192.84.247.255
@@ -15758,6 +16427,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc0581200, 0xc05816ff, REGISTRY_ARIN       }, // 192.88.18.0     - 192.88.22.255
 	{ 0xc0581700, 0xc05818ff, REGISTRY_RIPENCC    }, // 192.88.23.0     - 192.88.24.255
 	{ 0xc0581900, 0xc0584fff, REGISTRY_ARIN       }, // 192.88.25.0     - 192.88.79.255
+	{ 0xc0585000, 0xc05850ff, REGISTRY_APNIC      }, // 192.88.80.0     - 192.88.80.255
 	{ 0xc0585100, 0xc05852ff, REGISTRY_ARIN       }, // 192.88.81.0     - 192.88.82.255
 	{ 0xc0585300, 0xc05854ff, REGISTRY_RIPENCC    }, // 192.88.83.0     - 192.88.84.255
 	{ 0xc0585500, 0xc05855ff, REGISTRY_APNIC      }, // 192.88.85.0     - 192.88.85.255
@@ -15765,11 +16435,12 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc0585700, 0xc05860ff, REGISTRY_ARIN       }, // 192.88.87.0     - 192.88.96.255
 	{ 0xc0586100, 0xc05862ff, REGISTRY_RIPENCC    }, // 192.88.97.0     - 192.88.98.255
 	{ 0xc0586400, 0xc05864ff, REGISTRY_ARIN       }, // 192.88.100.0    - 192.88.100.255
-	{ 0xc0586500, 0xc05865ff, REGISTRY_APNIC      }, // 192.88.101.0    - 192.88.101.255
+	{ 0xc0586500, 0xc05866ff, REGISTRY_APNIC      }, // 192.88.101.0    - 192.88.102.255
 	{ 0xc0586700, 0xc0586bff, REGISTRY_ARIN       }, // 192.88.103.0    - 192.88.107.255
 	{ 0xc0586c00, 0xc0586cff, REGISTRY_RIPENCC    }, // 192.88.108.0    - 192.88.108.255
 	{ 0xc0586d00, 0xc05875ff, REGISTRY_ARIN       }, // 192.88.109.0    - 192.88.117.255
 	{ 0xc0587600, 0xc05876ff, REGISTRY_RIPENCC    }, // 192.88.118.0    - 192.88.118.255
+	{ 0xc0587700, 0xc05877ff, REGISTRY_APNIC      }, // 192.88.119.0    - 192.88.119.255
 	{ 0xc0587800, 0xc0587aff, REGISTRY_ARIN       }, // 192.88.120.0    - 192.88.122.255
 	{ 0xc0587b00, 0xc0587bff, REGISTRY_RIPENCC    }, // 192.88.123.0    - 192.88.123.255
 	{ 0xc0587c00, 0xc0587fff, REGISTRY_ARIN       }, // 192.88.124.0    - 192.88.127.255
@@ -15820,7 +16491,6 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc05bff00, 0xc05c0eff, REGISTRY_ARIN       }, // 192.91.255.0    - 192.92.14.255
 	{ 0xc05c0f00, 0xc05c0fff, REGISTRY_APNIC      }, // 192.92.15.0     - 192.92.15.255
 	{ 0xc05c1000, 0xc05c55ff, REGISTRY_ARIN       }, // 192.92.16.0     - 192.92.85.255
-	{ 0xc05c5600, 0xc05c56ff, REGISTRY_RIPENCC    }, // 192.92.86.0     - 192.92.86.255
 	{ 0xc05c5700, 0xc05c5dff, REGISTRY_ARIN       }, // 192.92.87.0     - 192.92.93.255
 	{ 0xc05c5e00, 0xc05c5eff, REGISTRY_RIPENCC    }, // 192.92.94.0     - 192.92.94.255
 	{ 0xc05c5f00, 0xc05c67ff, REGISTRY_ARIN       }, // 192.92.95.0     - 192.92.103.255
@@ -15830,7 +16500,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc05c6e00, 0xc05c73ff, REGISTRY_ARIN       }, // 192.92.110.0    - 192.92.115.255
 	{ 0xc05c7400, 0xc05c74ff, REGISTRY_RIPENCC    }, // 192.92.116.0    - 192.92.116.255
 	{ 0xc05c7500, 0xc05c7cff, REGISTRY_ARIN       }, // 192.92.117.0    - 192.92.124.255
-	{ 0xc05c7d00, 0xc05c8bff, REGISTRY_RIPENCC    }, // 192.92.125.0    - 192.92.139.255
+	{ 0xc05c7d00, 0xc05c89ff, REGISTRY_RIPENCC    }, // 192.92.125.0    - 192.92.137.255
+	{ 0xc05c8a00, 0xc05c8aff, REGISTRY_RIPENCC    }, // 192.92.138.0    - 192.92.138.255
+	{ 0xc05c8b00, 0xc05c8bff, REGISTRY_RIPENCC    }, // 192.92.139.0    - 192.92.139.255
 	{ 0xc05c8c00, 0xc05c8cff, REGISTRY_ARIN       }, // 192.92.140.0    - 192.92.140.255
 	{ 0xc05c8d00, 0xc05c99ff, REGISTRY_RIPENCC    }, // 192.92.141.0    - 192.92.153.255
 	{ 0xc05c9a00, 0xc05c9aff, REGISTRY_LACNIC     }, // 192.92.154.0    - 192.92.154.255
@@ -15870,12 +16542,14 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc05ead00, 0xc05eadff, REGISTRY_ARIN       }, // 192.94.173.0    - 192.94.173.255
 	{ 0xc05eae00, 0xc05eaeff, REGISTRY_APNIC      }, // 192.94.174.0    - 192.94.174.255
 	{ 0xc05eaf00, 0xc05ec7ff, REGISTRY_RIPENCC    }, // 192.94.175.0    - 192.94.199.255
+	{ 0xc05ec800, 0xc05ec8ff, REGISTRY_APNIC      }, // 192.94.200.0    - 192.94.200.255
 	{ 0xc05ec900, 0xc05ecfff, REGISTRY_ARIN       }, // 192.94.201.0    - 192.94.207.255
 	{ 0xc05ed000, 0xc05ed1ff, REGISTRY_APNIC      }, // 192.94.208.0    - 192.94.209.255
 	{ 0xc05ed200, 0xc05ed2ff, REGISTRY_AFRINIC    }, // 192.94.210.0    - 192.94.210.255
 	{ 0xc05ed300, 0xc05ed3ff, REGISTRY_ARIN       }, // 192.94.211.0    - 192.94.211.255
 	{ 0xc05ed400, 0xc05ed4ff, REGISTRY_RIPENCC    }, // 192.94.212.0    - 192.94.212.255
 	{ 0xc05ed500, 0xc05edbff, REGISTRY_ARIN       }, // 192.94.213.0    - 192.94.219.255
+	{ 0xc05edc00, 0xc05edcff, REGISTRY_APNIC      }, // 192.94.220.0    - 192.94.220.255
 	{ 0xc05edd00, 0xc05eddff, REGISTRY_RIPENCC    }, // 192.94.221.0    - 192.94.221.255
 	{ 0xc05ede00, 0xc05ee1ff, REGISTRY_ARIN       }, // 192.94.222.0    - 192.94.225.255
 	{ 0xc05ee200, 0xc05ee2ff, REGISTRY_RIPENCC    }, // 192.94.226.0    - 192.94.226.255
@@ -15970,8 +16644,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc0648f00, 0xc06490ff, REGISTRY_RIPENCC    }, // 192.100.143.0   - 192.100.144.255
 	{ 0xc0649100, 0xc06499ff, REGISTRY_ARIN       }, // 192.100.145.0   - 192.100.153.255
 	{ 0xc0649a00, 0xc0649aff, REGISTRY_RIPENCC    }, // 192.100.154.0   - 192.100.154.255
-	{ 0xc0649b00, 0xc064a4ff, REGISTRY_LACNIC     }, // 192.100.155.0   - 192.100.164.255
-	{ 0xc064a600, 0xc064feff, REGISTRY_LACNIC     }, // 192.100.166.0   - 192.100.254.255
+	{ 0xc0649b00, 0xc064feff, REGISTRY_LACNIC     }, // 192.100.155.0   - 192.100.254.255
 	{ 0xc064ff00, 0xc06500ff, REGISTRY_ARIN       }, // 192.100.255.0   - 192.101.0.255
 	{ 0xc0650100, 0xc06501ff, REGISTRY_RIPENCC    }, // 192.101.1.0     - 192.101.1.255
 	{ 0xc0650200, 0xc06503ff, REGISTRY_ARIN       }, // 192.101.2.0     - 192.101.3.255
@@ -16086,6 +16759,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc0681e00, 0xc06822ff, REGISTRY_ARIN       }, // 192.104.30.0    - 192.104.34.255
 	{ 0xc0682300, 0xc06825ff, REGISTRY_RIPENCC    }, // 192.104.35.0    - 192.104.37.255
 	{ 0xc0682600, 0xc06827ff, REGISTRY_ARIN       }, // 192.104.38.0    - 192.104.39.255
+	{ 0xc0682800, 0xc06828ff, REGISTRY_APNIC      }, // 192.104.40.0    - 192.104.40.255
 	{ 0xc0682900, 0xc06829ff, REGISTRY_RIPENCC    }, // 192.104.41.0    - 192.104.41.255
 	{ 0xc0682a00, 0xc0682aff, REGISTRY_ARIN       }, // 192.104.42.0    - 192.104.42.255
 	{ 0xc0682b00, 0xc0682dff, REGISTRY_APNIC      }, // 192.104.43.0    - 192.104.45.255
@@ -16100,6 +16774,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc0684900, 0xc0684cff, REGISTRY_ARIN       }, // 192.104.73.0    - 192.104.76.255
 	{ 0xc0684d00, 0xc0684dff, REGISTRY_RIPENCC    }, // 192.104.77.0    - 192.104.77.255
 	{ 0xc0684e00, 0xc0684fff, REGISTRY_ARIN       }, // 192.104.78.0    - 192.104.79.255
+	{ 0xc0685000, 0xc06850ff, REGISTRY_APNIC      }, // 192.104.80.0    - 192.104.80.255
 	{ 0xc0685100, 0xc06851ff, REGISTRY_ARIN       }, // 192.104.81.0    - 192.104.81.255
 	{ 0xc0685200, 0xc06852ff, REGISTRY_RIPENCC    }, // 192.104.82.0    - 192.104.82.255
 	{ 0xc0685300, 0xc0688bff, REGISTRY_ARIN       }, // 192.104.83.0    - 192.104.139.255
@@ -16123,6 +16798,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc068f800, 0xc068f8ff, REGISTRY_RIPENCC    }, // 192.104.248.0   - 192.104.248.255
 	{ 0xc068f900, 0xc068faff, REGISTRY_ARIN       }, // 192.104.249.0   - 192.104.250.255
 	{ 0xc068fb00, 0xc068fbff, REGISTRY_RIPENCC    }, // 192.104.251.0   - 192.104.251.255
+	{ 0xc068fc00, 0xc068fcff, REGISTRY_APNIC      }, // 192.104.252.0   - 192.104.252.255
 	{ 0xc068fd00, 0xc06909ff, REGISTRY_ARIN       }, // 192.104.253.0   - 192.105.9.255
 	{ 0xc0690a00, 0xc0690aff, REGISTRY_APNIC      }, // 192.105.10.0    - 192.105.10.255
 	{ 0xc0690b00, 0xc0694aff, REGISTRY_ARIN       }, // 192.105.11.0    - 192.105.74.255
@@ -16253,8 +16929,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc06d8400, 0xc06d85ff, REGISTRY_RIPENCC    }, // 192.109.132.0   - 192.109.133.255
 	{ 0xc06d8600, 0xc06d87ff, REGISTRY_RIPENCC    }, // 192.109.134.0   - 192.109.135.255
 	{ 0xc06d8800, 0xc06d88ff, REGISTRY_ARIN       }, // 192.109.136.0   - 192.109.136.255
-	{ 0xc06d8900, 0xc06d89ff, REGISTRY_RIPENCC    }, // 192.109.137.0   - 192.109.137.255
-	{ 0xc06d8a00, 0xc06d8bff, REGISTRY_RIPENCC    }, // 192.109.138.0   - 192.109.139.255
+	{ 0xc06d8900, 0xc06d8bff, REGISTRY_RIPENCC    }, // 192.109.137.0   - 192.109.139.255
 	{ 0xc06d8c00, 0xc06d94ff, REGISTRY_RIPENCC    }, // 192.109.140.0   - 192.109.148.255
 	{ 0xc06d9500, 0xc06d95ff, REGISTRY_ARIN       }, // 192.109.149.0   - 192.109.149.255
 	{ 0xc06d9600, 0xc06d9eff, REGISTRY_RIPENCC    }, // 192.109.150.0   - 192.109.158.255
@@ -16406,7 +17081,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc0765800, 0xc076ffff, REGISTRY_RIPENCC    }, // 192.118.88.0    - 192.118.255.255
 	{ 0xc0770000, 0xc0772fff, REGISTRY_ARIN       }, // 192.119.0.0     - 192.119.47.255
 	{ 0xc0773000, 0xc0773fff, REGISTRY_RIPENCC    }, // 192.119.48.0    - 192.119.63.255
-	{ 0xc0774000, 0xc078f3ff, REGISTRY_ARIN       }, // 192.119.64.0    - 192.120.243.255
+	{ 0xc0774000, 0xc077abff, REGISTRY_ARIN       }, // 192.119.64.0    - 192.119.171.255
+	{ 0xc077ac00, 0xc077afff, REGISTRY_RIPENCC    }, // 192.119.172.0   - 192.119.175.255
+	{ 0xc077b000, 0xc078f3ff, REGISTRY_ARIN       }, // 192.119.176.0   - 192.120.243.255
 	{ 0xc078f400, 0xc078f5ff, REGISTRY_RIPENCC    }, // 192.120.244.0   - 192.120.245.255
 	{ 0xc078f600, 0xc078ffff, REGISTRY_ARIN       }, // 192.120.246.0   - 192.120.255.255
 	{ 0xc0790000, 0xc079ffff, REGISTRY_RIPENCC    }, // 192.121.0.0     - 192.121.255.255
@@ -16435,6 +17112,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc07aff00, 0xc07c09ff, REGISTRY_ARIN       }, // 192.122.255.0   - 192.124.9.255
 	{ 0xc07c0a00, 0xc07c0eff, REGISTRY_APNIC      }, // 192.124.10.0    - 192.124.14.255
 	{ 0xc07c0f00, 0xc07c17ff, REGISTRY_ARIN       }, // 192.124.15.0    - 192.124.23.255
+	{ 0xc07c1800, 0xc07c18ff, REGISTRY_APNIC      }, // 192.124.24.0    - 192.124.24.255
 	{ 0xc07c1900, 0xc07c1cff, REGISTRY_RIPENCC    }, // 192.124.25.0    - 192.124.28.255
 	{ 0xc07c1d00, 0xc07c1fff, REGISTRY_ARIN       }, // 192.124.29.0    - 192.124.31.255
 	{ 0xc07c2000, 0xc07c20ff, REGISTRY_RIPENCC    }, // 192.124.32.0    - 192.124.32.255
@@ -16473,7 +17151,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc0812900, 0xc08129ff, REGISTRY_RIPENCC    }, // 192.129.41.0    - 192.129.41.255
 	{ 0xc0812a00, 0xc08131ff, REGISTRY_RIPENCC    }, // 192.129.42.0    - 192.129.49.255
 	{ 0xc0813200, 0xc08132ff, REGISTRY_RIPENCC    }, // 192.129.50.0    - 192.129.50.255
-	{ 0xc0813300, 0xc0813dff, REGISTRY_RIPENCC    }, // 192.129.51.0    - 192.129.61.255
+	{ 0xc0813300, 0xc0813bff, REGISTRY_RIPENCC    }, // 192.129.51.0    - 192.129.59.255
+	{ 0xc0813d00, 0xc0813dff, REGISTRY_RIPENCC    }, // 192.129.61.0    - 192.129.61.255
 	{ 0xc0813e00, 0xc0814fff, REGISTRY_ARIN       }, // 192.129.62.0    - 192.129.79.255
 	{ 0xc0815000, 0xc08150ff, REGISTRY_RIPENCC    }, // 192.129.80.0    - 192.129.80.255
 	{ 0xc0815100, 0xc08153ff, REGISTRY_ARIN       }, // 192.129.81.0    - 192.129.83.255
@@ -16582,7 +17261,6 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc0875900, 0xc0875cff, REGISTRY_APNIC      }, // 192.135.89.0    - 192.135.92.255
 	{ 0xc0875d00, 0xc0875dff, REGISTRY_ARIN       }, // 192.135.93.0    - 192.135.93.255
 	{ 0xc0875e00, 0xc0875eff, REGISTRY_APNIC      }, // 192.135.94.0    - 192.135.94.255
-	{ 0xc0875f00, 0xc0875fff, REGISTRY_LACNIC     }, // 192.135.95.0    - 192.135.95.255
 	{ 0xc0876000, 0xc08763ff, REGISTRY_APNIC      }, // 192.135.96.0    - 192.135.99.255
 	{ 0xc0876400, 0xc08764ff, REGISTRY_RIPENCC    }, // 192.135.100.0   - 192.135.100.255
 	{ 0xc0876500, 0xc0876cff, REGISTRY_APNIC      }, // 192.135.101.0   - 192.135.108.255
@@ -16622,7 +17300,6 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc0880a00, 0xc08811ff, REGISTRY_ARIN       }, // 192.136.10.0    - 192.136.17.255
 	{ 0xc0881200, 0xc08813ff, REGISTRY_RIPENCC    }, // 192.136.18.0    - 192.136.19.255
 	{ 0xc0881400, 0xc08816ff, REGISTRY_ARIN       }, // 192.136.20.0    - 192.136.22.255
-	{ 0xc0881700, 0xc08817ff, REGISTRY_RIPENCC    }, // 192.136.23.0    - 192.136.23.255
 	{ 0xc0881800, 0xc0881cff, REGISTRY_ARIN       }, // 192.136.24.0    - 192.136.28.255
 	{ 0xc0881d00, 0xc0881fff, REGISTRY_RIPENCC    }, // 192.136.29.0    - 192.136.31.255
 	{ 0xc0882000, 0xc08826ff, REGISTRY_ARIN       }, // 192.136.32.0    - 192.136.38.255
@@ -16682,8 +17359,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc08cdc00, 0xc08cdfff, REGISTRY_RIPENCC    }, // 192.140.220.0   - 192.140.223.255
 	{ 0xc08ce000, 0xc08ce3ff, REGISTRY_APNIC      }, // 192.140.224.0   - 192.140.227.255
 	{ 0xc08ce400, 0xc08ce7ff, REGISTRY_RIPENCC    }, // 192.140.228.0   - 192.140.231.255
-	{ 0xc08ce800, 0xc08cebff, REGISTRY_APNIC      }, // 192.140.232.0   - 192.140.235.255
-	{ 0xc08cf800, 0xc08cffff, REGISTRY_APNIC      }, // 192.140.248.0   - 192.140.255.255
+	{ 0xc08ce800, 0xc08cffff, REGISTRY_APNIC      }, // 192.140.232.0   - 192.140.255.255
 	{ 0xc08d0000, 0xc08dffff, REGISTRY_LACNIC     }, // 192.141.0.0     - 192.141.255.255
 	{ 0xc08e0000, 0xc08fffff, REGISTRY_AFRINIC    }, // 192.142.0.0     - 192.143.255.255
 	{ 0xc0900000, 0xc0903fff, REGISTRY_RIPENCC    }, // 192.144.0.0     - 192.144.63.255
@@ -16729,7 +17405,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc0929e00, 0xc092a2ff, REGISTRY_ARIN       }, // 192.146.158.0   - 192.146.162.255
 	{ 0xc092a300, 0xc092aaff, REGISTRY_RIPENCC    }, // 192.146.163.0   - 192.146.170.255
 	{ 0xc092ab00, 0xc092abff, REGISTRY_ARIN       }, // 192.146.171.0   - 192.146.171.255
-	{ 0xc092ac00, 0xc092b6ff, REGISTRY_RIPENCC    }, // 192.146.172.0   - 192.146.182.255
+	{ 0xc092ac00, 0xc092acff, REGISTRY_RIPENCC    }, // 192.146.172.0   - 192.146.172.255
+	{ 0xc092ad00, 0xc092b5ff, REGISTRY_RIPENCC    }, // 192.146.173.0   - 192.146.181.255
+	{ 0xc092b600, 0xc092b6ff, REGISTRY_RIPENCC    }, // 192.146.182.0   - 192.146.182.255
 	{ 0xc092b700, 0xc092b7ff, REGISTRY_ARIN       }, // 192.146.183.0   - 192.146.183.255
 	{ 0xc092b800, 0xc092b8ff, REGISTRY_APNIC      }, // 192.146.184.0   - 192.146.184.255
 	{ 0xc092b900, 0xc092b9ff, REGISTRY_RIPENCC    }, // 192.146.185.0   - 192.146.185.255
@@ -16773,6 +17451,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc0938d00, 0xc0938dff, REGISTRY_RIPENCC    }, // 192.147.141.0   - 192.147.141.255
 	{ 0xc0938e00, 0xc09395ff, REGISTRY_ARIN       }, // 192.147.142.0   - 192.147.149.255
 	{ 0xc0939600, 0xc09396ff, REGISTRY_RIPENCC    }, // 192.147.150.0   - 192.147.150.255
+	{ 0xc0939700, 0xc09399ff, REGISTRY_APNIC      }, // 192.147.151.0   - 192.147.153.255
 	{ 0xc0939a00, 0xc0939aff, REGISTRY_ARIN       }, // 192.147.154.0   - 192.147.154.255
 	{ 0xc0939b00, 0xc0939bff, REGISTRY_RIPENCC    }, // 192.147.155.0   - 192.147.155.255
 	{ 0xc0939c00, 0xc093d1ff, REGISTRY_ARIN       }, // 192.147.156.0   - 192.147.209.255
@@ -16854,6 +17533,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc0957a00, 0xc0957dff, REGISTRY_ARIN       }, // 192.149.122.0   - 192.149.125.255
 	{ 0xc0957e00, 0xc0957eff, REGISTRY_RIPENCC    }, // 192.149.126.0   - 192.149.126.255
 	{ 0xc0957f00, 0xc09594ff, REGISTRY_ARIN       }, // 192.149.127.0   - 192.149.148.255
+	{ 0xc0959500, 0xc09595ff, REGISTRY_APNIC      }, // 192.149.149.0   - 192.149.149.255
 	{ 0xc0959600, 0xc095d0ff, REGISTRY_ARIN       }, // 192.149.150.0   - 192.149.208.255
 	{ 0xc095d200, 0xc095e2ff, REGISTRY_ARIN       }, // 192.149.210.0   - 192.149.226.255
 	{ 0xc095e300, 0xc095e3ff, REGISTRY_RIPENCC    }, // 192.149.227.0   - 192.149.227.255
@@ -16861,6 +17541,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc095e800, 0xc095e8ff, REGISTRY_RIPENCC    }, // 192.149.232.0   - 192.149.232.255
 	{ 0xc095e900, 0xc095edff, REGISTRY_ARIN       }, // 192.149.233.0   - 192.149.237.255
 	{ 0xc095ee00, 0xc095eeff, REGISTRY_RIPENCC    }, // 192.149.238.0   - 192.149.238.255
+	{ 0xc095ef00, 0xc095efff, REGISTRY_APNIC      }, // 192.149.239.0   - 192.149.239.255
 	{ 0xc095f000, 0xc0960fff, REGISTRY_ARIN       }, // 192.149.240.0   - 192.150.15.255
 	{ 0xc0961000, 0xc09610ff, REGISTRY_APNIC      }, // 192.150.16.0    - 192.150.16.255
 	{ 0xc0961100, 0xc09613ff, REGISTRY_ARIN       }, // 192.150.17.0    - 192.150.19.255
@@ -16881,10 +17562,10 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc0965d00, 0xc0965dff, REGISTRY_ARIN       }, // 192.150.93.0    - 192.150.93.255
 	{ 0xc0965e00, 0xc0965eff, REGISTRY_RIPENCC    }, // 192.150.94.0    - 192.150.94.255
 	{ 0xc0965f00, 0xc0965fff, REGISTRY_ARIN       }, // 192.150.95.0    - 192.150.95.255
+	{ 0xc0966000, 0xc09660ff, REGISTRY_APNIC      }, // 192.150.96.0    - 192.150.96.255
 	{ 0xc0966100, 0xc09667ff, REGISTRY_ARIN       }, // 192.150.97.0    - 192.150.103.255
 	{ 0xc0966800, 0xc09668ff, REGISTRY_RIPENCC    }, // 192.150.104.0   - 192.150.104.255
 	{ 0xc0966900, 0xc09669ff, REGISTRY_ARIN       }, // 192.150.105.0   - 192.150.105.255
-	{ 0xc0966a00, 0xc0966aff, REGISTRY_RIPENCC    }, // 192.150.106.0   - 192.150.106.255
 	{ 0xc0966b00, 0xc0966bff, REGISTRY_APNIC      }, // 192.150.107.0   - 192.150.107.255
 	{ 0xc0966c00, 0xc0967bff, REGISTRY_ARIN       }, // 192.150.108.0   - 192.150.123.255
 	{ 0xc0967c00, 0xc0967cff, REGISTRY_RIPENCC    }, // 192.150.124.0   - 192.150.124.255
@@ -16894,6 +17575,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc0968100, 0xc0968bff, REGISTRY_APNIC      }, // 192.150.129.0   - 192.150.139.255
 	{ 0xc0968c00, 0xc0968cff, REGISTRY_RIPENCC    }, // 192.150.140.0   - 192.150.140.255
 	{ 0xc0968d00, 0xc0968fff, REGISTRY_ARIN       }, // 192.150.141.0   - 192.150.143.255
+	{ 0xc0969000, 0xc09690ff, REGISTRY_APNIC      }, // 192.150.144.0   - 192.150.144.255
 	{ 0xc0969100, 0xc09691ff, REGISTRY_ARIN       }, // 192.150.145.0   - 192.150.145.255
 	{ 0xc0969200, 0xc09692ff, REGISTRY_RIPENCC    }, // 192.150.146.0   - 192.150.146.255
 	{ 0xc0969300, 0xc096b0ff, REGISTRY_ARIN       }, // 192.150.147.0   - 192.150.176.255
@@ -16903,13 +17585,14 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc096bf00, 0xc096bfff, REGISTRY_ARIN       }, // 192.150.191.0   - 192.150.191.255
 	{ 0xc096c000, 0xc096c6ff, REGISTRY_RIPENCC    }, // 192.150.192.0   - 192.150.198.255
 	{ 0xc096c700, 0xc096c7ff, REGISTRY_ARIN       }, // 192.150.199.0   - 192.150.199.255
+	{ 0xc096c800, 0xc096c8ff, REGISTRY_APNIC      }, // 192.150.200.0   - 192.150.200.255
 	{ 0xc096c900, 0xc096c9ff, REGISTRY_ARIN       }, // 192.150.201.0   - 192.150.201.255
 	{ 0xc096ca00, 0xc096caff, REGISTRY_APNIC      }, // 192.150.202.0   - 192.150.202.255
 	{ 0xc096cb00, 0xc096cdff, REGISTRY_RIPENCC    }, // 192.150.203.0   - 192.150.205.255
 	{ 0xc096ce00, 0xc096cfff, REGISTRY_ARIN       }, // 192.150.206.0   - 192.150.207.255
 	{ 0xc096d000, 0xc096d1ff, REGISTRY_RIPENCC    }, // 192.150.208.0   - 192.150.209.255
 	{ 0xc096d200, 0xc096d9ff, REGISTRY_ARIN       }, // 192.150.210.0   - 192.150.217.255
-	{ 0xc096da00, 0xc096dbff, REGISTRY_APNIC      }, // 192.150.218.0   - 192.150.219.255
+	{ 0xc096da00, 0xc096dcff, REGISTRY_APNIC      }, // 192.150.218.0   - 192.150.220.255
 	{ 0xc096dd00, 0xc096deff, REGISTRY_ARIN       }, // 192.150.221.0   - 192.150.222.255
 	{ 0xc096df00, 0xc096dfff, REGISTRY_RIPENCC    }, // 192.150.223.0   - 192.150.223.255
 	{ 0xc096e000, 0xc096e2ff, REGISTRY_ARIN       }, // 192.150.224.0   - 192.150.226.255
@@ -16925,6 +17608,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc096fd00, 0xc096fdff, REGISTRY_ARIN       }, // 192.150.253.0   - 192.150.253.255
 	{ 0xc096fe00, 0xc096feff, REGISTRY_RIPENCC    }, // 192.150.254.0   - 192.150.254.255
 	{ 0xc096ff00, 0xc09780ff, REGISTRY_ARIN       }, // 192.150.255.0   - 192.151.128.255
+	{ 0xc0978100, 0xc09781ff, REGISTRY_APNIC      }, // 192.151.129.0   - 192.151.129.255
 	{ 0xc0978200, 0xc09805ff, REGISTRY_ARIN       }, // 192.151.130.0   - 192.152.5.255
 	{ 0xc0980600, 0xc09806ff, REGISTRY_RIPENCC    }, // 192.152.6.0     - 192.152.6.255
 	{ 0xc0980700, 0xc0980dff, REGISTRY_ARIN       }, // 192.152.7.0     - 192.152.13.255
@@ -16948,6 +17632,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc0984500, 0xc09845ff, REGISTRY_APNIC      }, // 192.152.69.0    - 192.152.69.255
 	{ 0xc0984600, 0xc09851ff, REGISTRY_ARIN       }, // 192.152.70.0    - 192.152.81.255
 	{ 0xc0985300, 0xc09855ff, REGISTRY_ARIN       }, // 192.152.83.0    - 192.152.85.255
+	{ 0xc0985600, 0xc09857ff, REGISTRY_APNIC      }, // 192.152.86.0    - 192.152.87.255
 	{ 0xc0985800, 0xc09861ff, REGISTRY_ARIN       }, // 192.152.88.0    - 192.152.97.255
 	{ 0xc0986200, 0xc09862ff, REGISTRY_RIPENCC    }, // 192.152.98.0    - 192.152.98.255
 	{ 0xc0986300, 0xc0986eff, REGISTRY_ARIN       }, // 192.152.99.0    - 192.152.110.255
@@ -16976,6 +17661,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc098af00, 0xc098b7ff, REGISTRY_ARIN       }, // 192.152.175.0   - 192.152.183.255
 	{ 0xc098b800, 0xc098bbff, REGISTRY_RIPENCC    }, // 192.152.184.0   - 192.152.187.255
 	{ 0xc098bc00, 0xc098c4ff, REGISTRY_ARIN       }, // 192.152.188.0   - 192.152.196.255
+	{ 0xc098c500, 0xc098c5ff, REGISTRY_APNIC      }, // 192.152.197.0   - 192.152.197.255
 	{ 0xc098c600, 0xc098d3ff, REGISTRY_ARIN       }, // 192.152.198.0   - 192.152.211.255
 	{ 0xc098d400, 0xc098d4ff, REGISTRY_APNIC      }, // 192.152.212.0   - 192.152.212.255
 	{ 0xc098d500, 0xc098f0ff, REGISTRY_ARIN       }, // 192.152.213.0   - 192.152.240.255
@@ -17037,7 +17723,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc09b0700, 0xc09c83ff, REGISTRY_ARIN       }, // 192.155.7.0     - 192.156.131.255
 	{ 0xc09c8400, 0xc09c84ff, REGISTRY_RIPENCC    }, // 192.156.132.0   - 192.156.132.255
 	{ 0xc09c8500, 0xc09c8bff, REGISTRY_ARIN       }, // 192.156.133.0   - 192.156.139.255
-	{ 0xc09c8d00, 0xc09c9aff, REGISTRY_APNIC      }, // 192.156.141.0   - 192.156.154.255
+	{ 0xc09c8d00, 0xc09c9cff, REGISTRY_APNIC      }, // 192.156.141.0   - 192.156.156.255
 	{ 0xc09c9d00, 0xc09c9dff, REGISTRY_ARIN       }, // 192.156.157.0   - 192.156.157.255
 	{ 0xc09c9e00, 0xc09c9fff, REGISTRY_APNIC      }, // 192.156.158.0   - 192.156.159.255
 	{ 0xc09ca000, 0xc09ca1ff, REGISTRY_ARIN       }, // 192.156.160.0   - 192.156.161.255
@@ -17046,6 +17732,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc09ca600, 0xc09ca6ff, REGISTRY_ARIN       }, // 192.156.166.0   - 192.156.166.255
 	{ 0xc09ca700, 0xc09ca7ff, REGISTRY_RIPENCC    }, // 192.156.167.0   - 192.156.167.255
 	{ 0xc09ca800, 0xc09cceff, REGISTRY_ARIN       }, // 192.156.168.0   - 192.156.206.255
+	{ 0xc09cd000, 0xc09cd0ff, REGISTRY_APNIC      }, // 192.156.208.0   - 192.156.208.255
 	{ 0xc09cd100, 0xc09cd1ff, REGISTRY_ARIN       }, // 192.156.209.0   - 192.156.209.255
 	{ 0xc09cd200, 0xc09cd2ff, REGISTRY_RIPENCC    }, // 192.156.210.0   - 192.156.210.255
 	{ 0xc09cd300, 0xc09cd4ff, REGISTRY_ARIN       }, // 192.156.211.0   - 192.156.212.255
@@ -17062,13 +17749,14 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc09cef00, 0xc09cefff, REGISTRY_RIPENCC    }, // 192.156.239.0   - 192.156.239.255
 	{ 0xc09cf000, 0xc09cf7ff, REGISTRY_ARIN       }, // 192.156.240.0   - 192.156.247.255
 	{ 0xc09cf800, 0xc09cf8ff, REGISTRY_RIPENCC    }, // 192.156.248.0   - 192.156.248.255
+	{ 0xc09cf900, 0xc09cf9ff, REGISTRY_APNIC      }, // 192.156.249.0   - 192.156.249.255
 	{ 0xc09cfa00, 0xc09d00ff, REGISTRY_ARIN       }, // 192.156.250.0   - 192.157.0.255
 	{ 0xc09d0100, 0xc09d03ff, REGISTRY_RIPENCC    }, // 192.157.1.0     - 192.157.3.255
 	{ 0xc09d0400, 0xc09d07ff, REGISTRY_ARIN       }, // 192.157.4.0     - 192.157.7.255
 	{ 0xc09d0800, 0xc09d11ff, REGISTRY_RIPENCC    }, // 192.157.8.0     - 192.157.17.255
 	{ 0xc09d1200, 0xc09d80ff, REGISTRY_ARIN       }, // 192.157.18.0    - 192.157.128.255
-	{ 0xc09d8100, 0xc09d81ff, REGISTRY_RIPENCC    }, // 192.157.129.0   - 192.157.129.255
 	{ 0xc09d8200, 0xc09da1ff, REGISTRY_ARIN       }, // 192.157.130.0   - 192.157.161.255
+	{ 0xc09da200, 0xc09da2ff, REGISTRY_APNIC      }, // 192.157.162.0   - 192.157.162.255
 	{ 0xc09da300, 0xc09da4ff, REGISTRY_ARIN       }, // 192.157.163.0   - 192.157.164.255
 	{ 0xc09da500, 0xc09dacff, REGISTRY_RIPENCC    }, // 192.157.165.0   - 192.157.172.255
 	{ 0xc09dad00, 0xc09dadff, REGISTRY_ARIN       }, // 192.157.173.0   - 192.157.173.255
@@ -17082,6 +17770,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc09dbc00, 0xc09dbcff, REGISTRY_ARIN       }, // 192.157.188.0   - 192.157.188.255
 	{ 0xc09dbd00, 0xc09dbdff, REGISTRY_RIPENCC    }, // 192.157.189.0   - 192.157.189.255
 	{ 0xc09dbe00, 0xc09dbeff, REGISTRY_AFRINIC    }, // 192.157.190.0   - 192.157.190.255
+	{ 0xc09dbf00, 0xc09dbfff, REGISTRY_APNIC      }, // 192.157.191.0   - 192.157.191.255
 	{ 0xc09dc000, 0xc09dffff, REGISTRY_RIPENCC    }, // 192.157.192.0   - 192.157.255.255
 	{ 0xc09e0000, 0xc09e6dff, REGISTRY_ARIN       }, // 192.158.0.0     - 192.158.109.255
 	{ 0xc09e6e00, 0xc09e6fff, REGISTRY_RIPENCC    }, // 192.158.110.0   - 192.158.111.255
@@ -17159,6 +17848,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc0a09000, 0xc0a097ff, REGISTRY_ARIN       }, // 192.160.144.0   - 192.160.151.255
 	{ 0xc0a09800, 0xc0a098ff, REGISTRY_RIPENCC    }, // 192.160.152.0   - 192.160.152.255
 	{ 0xc0a09900, 0xc0a09aff, REGISTRY_ARIN       }, // 192.160.153.0   - 192.160.154.255
+	{ 0xc0a09b00, 0xc0a09bff, REGISTRY_APNIC      }, // 192.160.155.0   - 192.160.155.255
 	{ 0xc0a09c00, 0xc0a09cff, REGISTRY_RIPENCC    }, // 192.160.156.0   - 192.160.156.255
 	{ 0xc0a09d00, 0xc0a09fff, REGISTRY_ARIN       }, // 192.160.157.0   - 192.160.159.255
 	{ 0xc0a0a000, 0xc0a0a0ff, REGISTRY_RIPENCC    }, // 192.160.160.0   - 192.160.160.255
@@ -17324,13 +18014,13 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc0bc7d00, 0xc0bc7dff, REGISTRY_RIPENCC    }, // 192.188.125.0   - 192.188.125.255
 	{ 0xc0bc7e00, 0xc0bc7eff, REGISTRY_ARIN       }, // 192.188.126.0   - 192.188.126.255
 	{ 0xc0bc7f00, 0xc0bc7fff, REGISTRY_RIPENCC    }, // 192.188.127.0   - 192.188.127.255
+	{ 0xc0bc8000, 0xc0bc80ff, REGISTRY_APNIC      }, // 192.188.128.0   - 192.188.128.255
 	{ 0xc0bc8100, 0xc0bc81ff, REGISTRY_RIPENCC    }, // 192.188.129.0   - 192.188.129.255
 	{ 0xc0bc8200, 0xc0bc83ff, REGISTRY_ARIN       }, // 192.188.130.0   - 192.188.131.255
 	{ 0xc0bc8400, 0xc0bc84ff, REGISTRY_RIPENCC    }, // 192.188.132.0   - 192.188.132.255
 	{ 0xc0bc8500, 0xc0bc87ff, REGISTRY_ARIN       }, // 192.188.133.0   - 192.188.135.255
 	{ 0xc0bc8800, 0xc0bc88ff, REGISTRY_RIPENCC    }, // 192.188.136.0   - 192.188.136.255
 	{ 0xc0bc8900, 0xc0bc90ff, REGISTRY_ARIN       }, // 192.188.137.0   - 192.188.144.255
-	{ 0xc0bc9100, 0xc0bc91ff, REGISTRY_RIPENCC    }, // 192.188.145.0   - 192.188.145.255
 	{ 0xc0bc9200, 0xc0bc96ff, REGISTRY_ARIN       }, // 192.188.146.0   - 192.188.150.255
 	{ 0xc0bc9700, 0xc0bc97ff, REGISTRY_APNIC      }, // 192.188.151.0   - 192.188.151.255
 	{ 0xc0bc9800, 0xc0bc9cff, REGISTRY_ARIN       }, // 192.188.152.0   - 192.188.156.255
@@ -17460,6 +18150,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc0c20000, 0xc0c2ffff, REGISTRY_RIPENCC    }, // 192.194.0.0     - 192.194.255.255
 	{ 0xc0c30000, 0xc0c300ff, REGISTRY_ARIN       }, // 192.195.0.0     - 192.195.0.255
 	{ 0xc0c30100, 0xc0c301ff, REGISTRY_RIPENCC    }, // 192.195.1.0     - 192.195.1.255
+	{ 0xc0c30200, 0xc0c302ff, REGISTRY_APNIC      }, // 192.195.2.0     - 192.195.2.255
 	{ 0xc0c30300, 0xc0c307ff, REGISTRY_ARIN       }, // 192.195.3.0     - 192.195.7.255
 	{ 0xc0c30800, 0xc0c308ff, REGISTRY_RIPENCC    }, // 192.195.8.0     - 192.195.8.255
 	{ 0xc0c30900, 0xc0c309ff, REGISTRY_ARIN       }, // 192.195.9.0     - 192.195.9.255
@@ -17493,6 +18184,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc0c3ab00, 0xc0c3b6ff, REGISTRY_ARIN       }, // 192.195.171.0   - 192.195.182.255
 	{ 0xc0c3b700, 0xc0c3b8ff, REGISTRY_RIPENCC    }, // 192.195.183.0   - 192.195.184.255
 	{ 0xc0c3b900, 0xc0c3b9ff, REGISTRY_ARIN       }, // 192.195.185.0   - 192.195.185.255
+	{ 0xc0c3ba00, 0xc0c3baff, REGISTRY_APNIC      }, // 192.195.186.0   - 192.195.186.255
 	{ 0xc0c3bb00, 0xc0c3c2ff, REGISTRY_ARIN       }, // 192.195.187.0   - 192.195.194.255
 	{ 0xc0c3c300, 0xc0c3c3ff, REGISTRY_RIPENCC    }, // 192.195.195.0   - 192.195.195.255
 	{ 0xc0c3c400, 0xc0c3c4ff, REGISTRY_ARIN       }, // 192.195.196.0   - 192.195.196.255
@@ -17500,6 +18192,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc0c3c600, 0xc0c3daff, REGISTRY_ARIN       }, // 192.195.198.0   - 192.195.218.255
 	{ 0xc0c3db00, 0xc0c3dbff, REGISTRY_APNIC      }, // 192.195.219.0   - 192.195.219.255
 	{ 0xc0c3dc00, 0xc0c3e8ff, REGISTRY_ARIN       }, // 192.195.220.0   - 192.195.232.255
+	{ 0xc0c3e900, 0xc0c3e9ff, REGISTRY_APNIC      }, // 192.195.233.0   - 192.195.233.255
 	{ 0xc0c3ea00, 0xc0c3ebff, REGISTRY_ARIN       }, // 192.195.234.0   - 192.195.235.255
 	{ 0xc0c3ec00, 0xc0c3ecff, REGISTRY_RIPENCC    }, // 192.195.236.0   - 192.195.236.255
 	{ 0xc0c3ed00, 0xc0c3edff, REGISTRY_LACNIC     }, // 192.195.237.0   - 192.195.237.255
@@ -17560,6 +18253,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc0ce5200, 0xc0ce55ff, REGISTRY_ARIN       }, // 192.206.82.0    - 192.206.85.255
 	{ 0xc0ce5600, 0xc0ce56ff, REGISTRY_RIPENCC    }, // 192.206.86.0    - 192.206.86.255
 	{ 0xc0ce5700, 0xc0ce65ff, REGISTRY_ARIN       }, // 192.206.87.0    - 192.206.101.255
+	{ 0xc0ce6600, 0xc0ce66ff, REGISTRY_APNIC      }, // 192.206.102.0   - 192.206.102.255
 	{ 0xc0ce6700, 0xc0ce6bff, REGISTRY_ARIN       }, // 192.206.103.0   - 192.206.107.255
 	{ 0xc0ce6d00, 0xc0ce74ff, REGISTRY_ARIN       }, // 192.206.109.0   - 192.206.116.255
 	{ 0xc0ce7500, 0xc0ce75ff, REGISTRY_APNIC      }, // 192.206.117.0   - 192.206.117.255
@@ -17578,6 +18272,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc0cf2000, 0xc0cf20ff, REGISTRY_ARIN       }, // 192.207.32.0    - 192.207.32.255
 	{ 0xc0cf2100, 0xc0cf21ff, REGISTRY_APNIC      }, // 192.207.33.0    - 192.207.33.255
 	{ 0xc0cf2200, 0xc0cf23ff, REGISTRY_ARIN       }, // 192.207.34.0    - 192.207.35.255
+	{ 0xc0cf2400, 0xc0cf24ff, REGISTRY_APNIC      }, // 192.207.36.0    - 192.207.36.255
 	{ 0xc0cf2500, 0xc0cf27ff, REGISTRY_ARIN       }, // 192.207.37.0    - 192.207.39.255
 	{ 0xc0cf2800, 0xc0cf2aff, REGISTRY_LACNIC     }, // 192.207.40.0    - 192.207.42.255
 	{ 0xc0cf2b00, 0xc0cf2dff, REGISTRY_ARIN       }, // 192.207.43.0    - 192.207.45.255
@@ -17635,7 +18330,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc0e48000, 0xc0e4ffff, REGISTRY_APNIC      }, // 192.228.128.0   - 192.228.255.255
 	{ 0xc0e50000, 0xc0e60fff, REGISTRY_ARIN       }, // 192.229.0.0     - 192.230.15.255
 	{ 0xc0e61000, 0xc0e61fff, REGISTRY_APNIC      }, // 192.230.16.0    - 192.230.31.255
-	{ 0xc0e62000, 0xc0e70eff, REGISTRY_ARIN       }, // 192.230.32.0    - 192.231.14.255
+	{ 0xc0e62000, 0xc0e627ff, REGISTRY_ARIN       }, // 192.230.32.0    - 192.230.39.255
+	{ 0xc0e62800, 0xc0e63fff, REGISTRY_RIPENCC    }, // 192.230.40.0    - 192.230.63.255
+	{ 0xc0e64000, 0xc0e70eff, REGISTRY_ARIN       }, // 192.230.64.0    - 192.231.14.255
 	{ 0xc0e71000, 0xc0e710ff, REGISTRY_ARIN       }, // 192.231.16.0    - 192.231.16.255
 	{ 0xc0e71100, 0xc0e712ff, REGISTRY_RIPENCC    }, // 192.231.17.0    - 192.231.18.255
 	{ 0xc0e71300, 0xc0e713ff, REGISTRY_RIPENCC    }, // 192.231.19.0    - 192.231.19.255
@@ -17659,7 +18356,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc0e77a00, 0xc0e77eff, REGISTRY_ARIN       }, // 192.231.122.0   - 192.231.126.255
 	{ 0xc0e77f00, 0xc0e77fff, REGISTRY_APNIC      }, // 192.231.127.0   - 192.231.127.255
 	{ 0xc0e78000, 0xc0e786ff, REGISTRY_ARIN       }, // 192.231.128.0   - 192.231.134.255
-	{ 0xc0e78800, 0xc0e788ff, REGISTRY_APNIC      }, // 192.231.136.0   - 192.231.136.255
+	{ 0xc0e78800, 0xc0e789ff, REGISTRY_APNIC      }, // 192.231.136.0   - 192.231.137.255
 	{ 0xc0e78a00, 0xc0e78bff, REGISTRY_ARIN       }, // 192.231.138.0   - 192.231.139.255
 	{ 0xc0e78c00, 0xc0e78cff, REGISTRY_LACNIC     }, // 192.231.140.0   - 192.231.140.255
 	{ 0xc0e78d00, 0xc0e78fff, REGISTRY_ARIN       }, // 192.231.141.0   - 192.231.143.255
@@ -18328,6 +19025,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc11ce000, 0xc11ce3ff, REGISTRY_RIPENCC    }, // 193.28.224.0    - 193.28.227.255
 	{ 0xc11ce400, 0xc11ce4ff, REGISTRY_RIPENCC    }, // 193.28.228.0    - 193.28.228.255
 	{ 0xc11ce500, 0xc11ce7ff, REGISTRY_RIPENCC    }, // 193.28.229.0    - 193.28.231.255
+	{ 0xc11ce800, 0xc11ce8ff, REGISTRY_RIPENCC    }, // 193.28.232.0    - 193.28.232.255
 	{ 0xc11ce900, 0xc11cecff, REGISTRY_RIPENCC    }, // 193.28.233.0    - 193.28.236.255
 	{ 0xc11ced00, 0xc11cedff, REGISTRY_RIPENCC    }, // 193.28.237.0    - 193.28.237.255
 	{ 0xc11cee00, 0xc11ceeff, REGISTRY_RIPENCC    }, // 193.28.238.0    - 193.28.238.255
@@ -18486,7 +19184,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc1212200, 0xc12123ff, REGISTRY_RIPENCC    }, // 193.33.34.0     - 193.33.35.255
 	{ 0xc1212400, 0xc12127ff, REGISTRY_RIPENCC    }, // 193.33.36.0     - 193.33.39.255
 	{ 0xc1212800, 0xc12129ff, REGISTRY_RIPENCC    }, // 193.33.40.0     - 193.33.41.255
-	{ 0xc1212a00, 0xc12131ff, REGISTRY_RIPENCC    }, // 193.33.42.0     - 193.33.49.255
+	{ 0xc1212a00, 0xc1212fff, REGISTRY_RIPENCC    }, // 193.33.42.0     - 193.33.47.255
+	{ 0xc1213000, 0xc12130ff, REGISTRY_RIPENCC    }, // 193.33.48.0     - 193.33.48.255
+	{ 0xc1213100, 0xc12131ff, REGISTRY_RIPENCC    }, // 193.33.49.0     - 193.33.49.255
 	{ 0xc1213200, 0xc12133ff, REGISTRY_RIPENCC    }, // 193.33.50.0     - 193.33.51.255
 	{ 0xc1213400, 0xc12139ff, REGISTRY_RIPENCC    }, // 193.33.52.0     - 193.33.57.255
 	{ 0xc1213a00, 0xc1213bff, REGISTRY_RIPENCC    }, // 193.33.58.0     - 193.33.59.255
@@ -18550,7 +19250,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc122ba00, 0xc122bbff, REGISTRY_RIPENCC    }, // 193.34.186.0    - 193.34.187.255
 	{ 0xc122bc00, 0xc122c17f, REGISTRY_RIPENCC    }, // 193.34.188.0    - 193.34.193.127
 	{ 0xc122c200, 0xc122c2ff, REGISTRY_RIPENCC    }, // 193.34.194.0    - 193.34.194.255
-	{ 0xc122c300, 0xc122c7ff, REGISTRY_RIPENCC    }, // 193.34.195.0    - 193.34.199.255
+	{ 0xc122c300, 0xc122c7bf, REGISTRY_RIPENCC    }, // 193.34.195.0    - 193.34.199.191
 	{ 0xc122c800, 0xc122c87f, REGISTRY_RIPENCC    }, // 193.34.200.0    - 193.34.200.127
 	{ 0xc122c880, 0xc122c8ff, REGISTRY_RIPENCC    }, // 193.34.200.128  - 193.34.200.255
 	{ 0xc122ca00, 0xc122d3ff, REGISTRY_RIPENCC    }, // 193.34.202.0    - 193.34.211.255
@@ -18746,6 +19446,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc129c100, 0xc129c6ff, REGISTRY_RIPENCC    }, // 193.41.193.0    - 193.41.198.255
 	{ 0xc129c700, 0xc129c7ff, REGISTRY_RIPENCC    }, // 193.41.199.0    - 193.41.199.255
 	{ 0xc129c800, 0xc129c8ff, REGISTRY_RIPENCC    }, // 193.41.200.0    - 193.41.200.255
+	{ 0xc129c900, 0xc129c9ff, REGISTRY_RIPENCC    }, // 193.41.201.0    - 193.41.201.255
 	{ 0xc129ca00, 0xc129cbff, REGISTRY_RIPENCC    }, // 193.41.202.0    - 193.41.203.255
 	{ 0xc129cd00, 0xc129cdff, REGISTRY_RIPENCC    }, // 193.41.205.0    - 193.41.205.255
 	{ 0xc129ce00, 0xc129ceff, REGISTRY_RIPENCC    }, // 193.41.206.0    - 193.41.206.255
@@ -18774,6 +19475,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc12a8a00, 0xc12a94ff, REGISTRY_RIPENCC    }, // 193.42.138.0    - 193.42.148.255
 	{ 0xc12a9500, 0xc12a95ff, REGISTRY_RIPENCC    }, // 193.42.149.0    - 193.42.149.255
 	{ 0xc12a9600, 0xc12a97ff, REGISTRY_RIPENCC    }, // 193.42.150.0    - 193.42.151.255
+	{ 0xc12a9800, 0xc12a98ff, REGISTRY_RIPENCC    }, // 193.42.152.0    - 193.42.152.255
 	{ 0xc12a9900, 0xc12a99ff, REGISTRY_RIPENCC    }, // 193.42.153.0    - 193.42.153.255
 	{ 0xc12a9a00, 0xc12a9aff, REGISTRY_RIPENCC    }, // 193.42.154.0    - 193.42.154.255
 	{ 0xc12a9b00, 0xc12a9bff, REGISTRY_RIPENCC    }, // 193.42.155.0    - 193.42.155.255
@@ -19140,6 +19842,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc1543200, 0xc15432ff, REGISTRY_RIPENCC    }, // 193.84.50.0     - 193.84.50.255
 	{ 0xc1543300, 0xc15433ff, REGISTRY_RIPENCC    }, // 193.84.51.0     - 193.84.51.255
 	{ 0xc1543400, 0xc15442ff, REGISTRY_RIPENCC    }, // 193.84.52.0     - 193.84.66.255
+	{ 0xc1544300, 0xc15443ff, REGISTRY_RIPENCC    }, // 193.84.67.0     - 193.84.67.255
 	{ 0xc1544400, 0xc15445ff, REGISTRY_RIPENCC    }, // 193.84.68.0     - 193.84.69.255
 	{ 0xc1544600, 0xc15447ff, REGISTRY_RIPENCC    }, // 193.84.70.0     - 193.84.71.255
 	{ 0xc1544800, 0xc15449ff, REGISTRY_RIPENCC    }, // 193.84.72.0     - 193.84.73.255
@@ -19228,7 +19931,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc160e600, 0xc160e6ff, REGISTRY_RIPENCC    }, // 193.96.230.0    - 193.96.230.255
 	{ 0xc160e700, 0xc160e7ff, REGISTRY_RIPENCC    }, // 193.96.231.0    - 193.96.231.255
 	{ 0xc160e800, 0xc160e9ff, REGISTRY_RIPENCC    }, // 193.96.232.0    - 193.96.233.255
-	{ 0xc160ea00, 0xc160ebff, REGISTRY_RIPENCC    }, // 193.96.234.0    - 193.96.235.255
+	{ 0xc160ea00, 0xc160ecff, REGISTRY_RIPENCC    }, // 193.96.234.0    - 193.96.236.255
 	{ 0xc160ed00, 0xc160eeff, REGISTRY_RIPENCC    }, // 193.96.237.0    - 193.96.238.255
 	{ 0xc160ef00, 0xc160efff, REGISTRY_RIPENCC    }, // 193.96.239.0    - 193.96.239.255
 	{ 0xc160f000, 0xc160f0ff, REGISTRY_RIPENCC    }, // 193.96.240.0    - 193.96.240.255
@@ -19280,8 +19983,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc1636000, 0xc1636fff, REGISTRY_RIPENCC    }, // 193.99.96.0     - 193.99.111.255
 	{ 0xc1637000, 0xc1638fff, REGISTRY_RIPENCC    }, // 193.99.112.0    - 193.99.143.255
 	{ 0xc1639000, 0xc16391ff, REGISTRY_RIPENCC    }, // 193.99.144.0    - 193.99.145.255
-	{ 0xc1639200, 0xc16398ff, REGISTRY_RIPENCC    }, // 193.99.146.0    - 193.99.152.255
-	{ 0xc1639a00, 0xc1639fff, REGISTRY_RIPENCC    }, // 193.99.154.0    - 193.99.159.255
+	{ 0xc1639200, 0xc1639fff, REGISTRY_RIPENCC    }, // 193.99.146.0    - 193.99.159.255
 	{ 0xc163a000, 0xc163a7ff, REGISTRY_RIPENCC    }, // 193.99.160.0    - 193.99.167.255
 	{ 0xc163a800, 0xc163d5ff, REGISTRY_RIPENCC    }, // 193.99.168.0    - 193.99.213.255
 	{ 0xc163d600, 0xc163d7ff, REGISTRY_RIPENCC    }, // 193.99.214.0    - 193.99.215.255
@@ -19289,8 +19991,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc163e300, 0xc163e3ff, REGISTRY_RIPENCC    }, // 193.99.227.0    - 193.99.227.255
 	{ 0xc163e400, 0xc163f5ff, REGISTRY_RIPENCC    }, // 193.99.228.0    - 193.99.245.255
 	{ 0xc163f600, 0xc163f6ff, REGISTRY_RIPENCC    }, // 193.99.246.0    - 193.99.246.255
-	{ 0xc163f700, 0xc163f8ff, REGISTRY_RIPENCC    }, // 193.99.247.0    - 193.99.248.255
-	{ 0xc163fa00, 0xc16400ff, REGISTRY_RIPENCC    }, // 193.99.250.0    - 193.100.0.255
+	{ 0xc163f700, 0xc16400ff, REGISTRY_RIPENCC    }, // 193.99.247.0    - 193.100.0.255
 	{ 0xc1640100, 0xc16403ff, REGISTRY_RIPENCC    }, // 193.100.1.0     - 193.100.3.255
 	{ 0xc1640400, 0xc16413ff, REGISTRY_RIPENCC    }, // 193.100.4.0     - 193.100.19.255
 	{ 0xc1641400, 0xc16417ff, REGISTRY_RIPENCC    }, // 193.100.20.0    - 193.100.23.255
@@ -19332,11 +20033,11 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc1659000, 0xc16593ff, REGISTRY_RIPENCC    }, // 193.101.144.0   - 193.101.147.255
 	{ 0xc1659400, 0xc165a1ff, REGISTRY_RIPENCC    }, // 193.101.148.0   - 193.101.161.255
 	{ 0xc165a200, 0xc165a3ff, REGISTRY_RIPENCC    }, // 193.101.162.0   - 193.101.163.255
-	{ 0xc165a400, 0xc165a6ff, REGISTRY_RIPENCC    }, // 193.101.164.0   - 193.101.166.255
+	{ 0xc165a400, 0xc165a7ff, REGISTRY_RIPENCC    }, // 193.101.164.0   - 193.101.167.255
 	{ 0xc165a800, 0xc165afff, REGISTRY_RIPENCC    }, // 193.101.168.0   - 193.101.175.255
 	{ 0xc165b000, 0xc165b2ff, REGISTRY_RIPENCC    }, // 193.101.176.0   - 193.101.178.255
 	{ 0xc165b300, 0xc165b3ff, REGISTRY_RIPENCC    }, // 193.101.179.0   - 193.101.179.255
-	{ 0xc165b600, 0xc165b7ff, REGISTRY_RIPENCC    }, // 193.101.182.0   - 193.101.183.255
+	{ 0xc165b400, 0xc165b7ff, REGISTRY_RIPENCC    }, // 193.101.180.0   - 193.101.183.255
 	{ 0xc165b800, 0xc165b8ff, REGISTRY_RIPENCC    }, // 193.101.184.0   - 193.101.184.255
 	{ 0xc165b900, 0xc165bfff, REGISTRY_RIPENCC    }, // 193.101.185.0   - 193.101.191.255
 	{ 0xc165c000, 0xc165c3ff, REGISTRY_RIPENCC    }, // 193.101.192.0   - 193.101.195.255
@@ -19358,6 +20059,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc1663a00, 0xc1663bff, REGISTRY_RIPENCC    }, // 193.102.58.0    - 193.102.59.255
 	{ 0xc1663c00, 0xc16647ff, REGISTRY_RIPENCC    }, // 193.102.60.0    - 193.102.71.255
 	{ 0xc1664800, 0xc16649ff, REGISTRY_RIPENCC    }, // 193.102.72.0    - 193.102.73.255
+	{ 0xc1664a00, 0xc1664aff, REGISTRY_RIPENCC    }, // 193.102.74.0    - 193.102.74.255
 	{ 0xc1664b00, 0xc1664bff, REGISTRY_RIPENCC    }, // 193.102.75.0    - 193.102.75.255
 	{ 0xc1664c00, 0xc1664cff, REGISTRY_RIPENCC    }, // 193.102.76.0    - 193.102.76.255
 	{ 0xc1664d00, 0xc1664fff, REGISTRY_RIPENCC    }, // 193.102.77.0    - 193.102.79.255
@@ -19389,8 +20091,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc166bd00, 0xc166bdff, REGISTRY_RIPENCC    }, // 193.102.189.0   - 193.102.189.255
 	{ 0xc166be00, 0xc166c9ff, REGISTRY_RIPENCC    }, // 193.102.190.0   - 193.102.201.255
 	{ 0xc166ca00, 0xc166caff, REGISTRY_RIPENCC    }, // 193.102.202.0   - 193.102.202.255
-	{ 0xc166cb00, 0xc166cfff, REGISTRY_RIPENCC    }, // 193.102.203.0   - 193.102.207.255
-	{ 0xc166d100, 0xc166e2ff, REGISTRY_RIPENCC    }, // 193.102.209.0   - 193.102.226.255
+	{ 0xc166cb00, 0xc166e2ff, REGISTRY_RIPENCC    }, // 193.102.203.0   - 193.102.226.255
 	{ 0xc166e300, 0xc166e3ff, REGISTRY_RIPENCC    }, // 193.102.227.0   - 193.102.227.255
 	{ 0xc166e400, 0xc166efff, REGISTRY_RIPENCC    }, // 193.102.228.0   - 193.102.239.255
 	{ 0xc166f000, 0xc166f3ff, REGISTRY_RIPENCC    }, // 193.102.240.0   - 193.102.243.255
@@ -19402,7 +20103,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc1679400, 0xc16794ff, REGISTRY_RIPENCC    }, // 193.103.148.0   - 193.103.148.255
 	{ 0xc1679500, 0xc1679eff, REGISTRY_RIPENCC    }, // 193.103.149.0   - 193.103.158.255
 	{ 0xc1679f00, 0xc167a1ff, REGISTRY_RIPENCC    }, // 193.103.159.0   - 193.103.161.255
-	{ 0xc167a200, 0xc167a3ff, REGISTRY_RIPENCC    }, // 193.103.162.0   - 193.103.163.255
+	{ 0xc167a200, 0xc167a4ff, REGISTRY_RIPENCC    }, // 193.103.162.0   - 193.103.164.255
 	{ 0xc167a500, 0xc167a5ff, REGISTRY_RIPENCC    }, // 193.103.165.0   - 193.103.165.255
 	{ 0xc167a600, 0xc167bfff, REGISTRY_RIPENCC    }, // 193.103.166.0   - 193.103.191.255
 	{ 0xc167c000, 0xc167cfff, REGISTRY_RIPENCC    }, // 193.103.192.0   - 193.103.207.255
@@ -19413,7 +20114,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc1680700, 0xc16807ff, REGISTRY_RIPENCC    }, // 193.104.7.0     - 193.104.7.255
 	{ 0xc1680800, 0xc1680bff, REGISTRY_RIPENCC    }, // 193.104.8.0     - 193.104.11.255
 	{ 0xc1680c00, 0xc1680cff, REGISTRY_RIPENCC    }, // 193.104.12.0    - 193.104.12.255
-	{ 0xc1680d00, 0xc1681cff, REGISTRY_RIPENCC    }, // 193.104.13.0    - 193.104.28.255
+	{ 0xc1680d00, 0xc1681aff, REGISTRY_RIPENCC    }, // 193.104.13.0    - 193.104.26.255
+	{ 0xc1681b00, 0xc1681bff, REGISTRY_RIPENCC    }, // 193.104.27.0    - 193.104.27.255
+	{ 0xc1681c00, 0xc1681cff, REGISTRY_RIPENCC    }, // 193.104.28.0    - 193.104.28.255
 	{ 0xc1681d00, 0xc1681dff, REGISTRY_RIPENCC    }, // 193.104.29.0    - 193.104.29.255
 	{ 0xc1681e00, 0xc16820ff, REGISTRY_RIPENCC    }, // 193.104.30.0    - 193.104.32.255
 	{ 0xc1682100, 0xc16821ff, REGISTRY_RIPENCC    }, // 193.104.33.0    - 193.104.33.255
@@ -19426,6 +20129,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc1683600, 0xc16837ff, REGISTRY_RIPENCC    }, // 193.104.54.0    - 193.104.55.255
 	{ 0xc1683800, 0xc16839ff, REGISTRY_RIPENCC    }, // 193.104.56.0    - 193.104.57.255
 	{ 0xc1683a00, 0xc1683dff, REGISTRY_RIPENCC    }, // 193.104.58.0    - 193.104.61.255
+	{ 0xc1683e00, 0xc1683eff, REGISTRY_RIPENCC    }, // 193.104.62.0    - 193.104.62.255
 	{ 0xc1683f00, 0xc16842ff, REGISTRY_RIPENCC    }, // 193.104.63.0    - 193.104.66.255
 	{ 0xc1684300, 0xc16843ff, REGISTRY_RIPENCC    }, // 193.104.67.0    - 193.104.67.255
 	{ 0xc1684400, 0xc1684bff, REGISTRY_RIPENCC    }, // 193.104.68.0    - 193.104.75.255
@@ -19470,7 +20174,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc168b500, 0xc168b5ff, REGISTRY_RIPENCC    }, // 193.104.181.0   - 193.104.181.255
 	{ 0xc168b600, 0xc168b6ff, REGISTRY_RIPENCC    }, // 193.104.182.0   - 193.104.182.255
 	{ 0xc168b700, 0xc168b7ff, REGISTRY_RIPENCC    }, // 193.104.183.0   - 193.104.183.255
-	{ 0xc168b800, 0xc168bdff, REGISTRY_RIPENCC    }, // 193.104.184.0   - 193.104.189.255
+	{ 0xc168b800, 0xc168b8ff, REGISTRY_RIPENCC    }, // 193.104.184.0   - 193.104.184.255
+	{ 0xc168ba00, 0xc168bdff, REGISTRY_RIPENCC    }, // 193.104.186.0   - 193.104.189.255
 	{ 0xc168be00, 0xc168beff, REGISTRY_RIPENCC    }, // 193.104.190.0   - 193.104.190.255
 	{ 0xc168bf00, 0xc168c4ff, REGISTRY_RIPENCC    }, // 193.104.191.0   - 193.104.196.255
 	{ 0xc168c500, 0xc168c6ff, REGISTRY_RIPENCC    }, // 193.104.197.0   - 193.104.198.255
@@ -19543,7 +20248,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc169a500, 0xc169a5ff, REGISTRY_RIPENCC    }, // 193.105.165.0   - 193.105.165.255
 	{ 0xc169a600, 0xc169a7ff, REGISTRY_RIPENCC    }, // 193.105.166.0   - 193.105.167.255
 	{ 0xc169a800, 0xc169a8ff, REGISTRY_RIPENCC    }, // 193.105.168.0   - 193.105.168.255
-	{ 0xc169a900, 0xc169abff, REGISTRY_RIPENCC    }, // 193.105.169.0   - 193.105.171.255
+	{ 0xc169a900, 0xc169aaff, REGISTRY_RIPENCC    }, // 193.105.169.0   - 193.105.170.255
 	{ 0xc169ac00, 0xc169acff, REGISTRY_RIPENCC    }, // 193.105.172.0   - 193.105.172.255
 	{ 0xc169ad00, 0xc169b0ff, REGISTRY_RIPENCC    }, // 193.105.173.0   - 193.105.176.255
 	{ 0xc169b100, 0xc169b1ff, REGISTRY_RIPENCC    }, // 193.105.177.0   - 193.105.177.255
@@ -19655,7 +20360,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc16cb700, 0xc16cb7ff, REGISTRY_RIPENCC    }, // 193.108.183.0   - 193.108.183.255
 	{ 0xc16cb800, 0xc16cb8ff, REGISTRY_RIPENCC    }, // 193.108.184.0   - 193.108.184.255
 	{ 0xc16cb900, 0xc16cb9ff, REGISTRY_RIPENCC    }, // 193.108.185.0   - 193.108.185.255
-	{ 0xc16cba00, 0xc16cc0ff, REGISTRY_RIPENCC    }, // 193.108.186.0   - 193.108.192.255
+	{ 0xc16cba00, 0xc16cbeff, REGISTRY_RIPENCC    }, // 193.108.186.0   - 193.108.190.255
+	{ 0xc16cbf00, 0xc16cbfff, REGISTRY_RIPENCC    }, // 193.108.191.0   - 193.108.191.255
+	{ 0xc16cc000, 0xc16cc0ff, REGISTRY_RIPENCC    }, // 193.108.192.0   - 193.108.192.255
 	{ 0xc16cc100, 0xc16cc1ff, REGISTRY_RIPENCC    }, // 193.108.193.0   - 193.108.193.255
 	{ 0xc16cc200, 0xc16cc3ff, REGISTRY_RIPENCC    }, // 193.108.194.0   - 193.108.195.255
 	{ 0xc16cc400, 0xc16cc4ff, REGISTRY_RIPENCC    }, // 193.108.196.0   - 193.108.196.255
@@ -19759,7 +20466,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc16e8e00, 0xc16e8eff, REGISTRY_RIPENCC    }, // 193.110.142.0   - 193.110.142.255
 	{ 0xc16e8f00, 0xc16e8fff, REGISTRY_RIPENCC    }, // 193.110.143.0   - 193.110.143.255
 	{ 0xc16e9000, 0xc16e92ff, REGISTRY_RIPENCC    }, // 193.110.144.0   - 193.110.146.255
-	{ 0xc16e9400, 0xc16e94ff, REGISTRY_RIPENCC    }, // 193.110.148.0   - 193.110.148.255
+	{ 0xc16e9400, 0xc16e95ff, REGISTRY_RIPENCC    }, // 193.110.148.0   - 193.110.149.255
 	{ 0xc16e9600, 0xc16e98ff, REGISTRY_RIPENCC    }, // 193.110.150.0   - 193.110.152.255
 	{ 0xc16e9900, 0xc16e99ff, REGISTRY_RIPENCC    }, // 193.110.153.0   - 193.110.153.255
 	{ 0xc16e9a00, 0xc16e9bff, REGISTRY_RIPENCC    }, // 193.110.154.0   - 193.110.155.255
@@ -20493,7 +21200,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc1b2d400, 0xc1b2d4ff, REGISTRY_RIPENCC    }, // 193.178.212.0   - 193.178.212.255
 	{ 0xc1b2d500, 0xc1b2d6ff, REGISTRY_RIPENCC    }, // 193.178.213.0   - 193.178.214.255
 	{ 0xc1b2d700, 0xc1b2d7ff, REGISTRY_RIPENCC    }, // 193.178.215.0   - 193.178.215.255
-	{ 0xc1b2d800, 0xc1b2d9ff, REGISTRY_RIPENCC    }, // 193.178.216.0   - 193.178.217.255
+	{ 0xc1b2d800, 0xc1b2d8ff, REGISTRY_RIPENCC    }, // 193.178.216.0   - 193.178.216.255
 	{ 0xc1b2da00, 0xc1b2daff, REGISTRY_RIPENCC    }, // 193.178.218.0   - 193.178.218.255
 	{ 0xc1b2db00, 0xc1b2dbff, REGISTRY_RIPENCC    }, // 193.178.219.0   - 193.178.219.255
 	{ 0xc1b2dc00, 0xc1b2ddff, REGISTRY_RIPENCC    }, // 193.178.220.0   - 193.178.221.255
@@ -20501,7 +21208,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc1b2e000, 0xc1b2e3ff, REGISTRY_RIPENCC    }, // 193.178.224.0   - 193.178.227.255
 	{ 0xc1b2e400, 0xc1b2e5ff, REGISTRY_RIPENCC    }, // 193.178.228.0   - 193.178.229.255
 	{ 0xc1b2e600, 0xc1b2e7ff, REGISTRY_RIPENCC    }, // 193.178.230.0   - 193.178.231.255
-	{ 0xc1b2e800, 0xc1b2f3ff, REGISTRY_RIPENCC    }, // 193.178.232.0   - 193.178.243.255
+	{ 0xc1b2e800, 0xc1b2edff, REGISTRY_RIPENCC    }, // 193.178.232.0   - 193.178.237.255
+	{ 0xc1b2f000, 0xc1b2f3ff, REGISTRY_RIPENCC    }, // 193.178.240.0   - 193.178.243.255
 	{ 0xc1b2f400, 0xc1b2f7ff, REGISTRY_RIPENCC    }, // 193.178.244.0   - 193.178.247.255
 	{ 0xc1b2f800, 0xc1b2ffff, REGISTRY_RIPENCC    }, // 193.178.248.0   - 193.178.255.255
 	{ 0xc1b30000, 0xc1b9ffff, REGISTRY_RIPENCC    }, // 193.179.0.0     - 193.185.255.255
@@ -20724,7 +21432,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc1c97200, 0xc1c973ff, REGISTRY_RIPENCC    }, // 193.201.114.0   - 193.201.115.255
 	{ 0xc1c97400, 0xc1c97dff, REGISTRY_RIPENCC    }, // 193.201.116.0   - 193.201.125.255
 	{ 0xc1c97e00, 0xc1c97fff, REGISTRY_RIPENCC    }, // 193.201.126.0   - 193.201.127.255
-	{ 0xc1c98000, 0xc1c9935f, REGISTRY_RIPENCC    }, // 193.201.128.0   - 193.201.147.95
+	{ 0xc1c98000, 0xc1c98fff, REGISTRY_RIPENCC    }, // 193.201.128.0   - 193.201.143.255
+	{ 0xc1c99080, 0xc1c9935f, REGISTRY_RIPENCC    }, // 193.201.144.128 - 193.201.147.95
 	{ 0xc1c993a0, 0xc1c993bf, REGISTRY_RIPENCC    }, // 193.201.147.160 - 193.201.147.191
 	{ 0xc1c993e0, 0xc1c99eff, REGISTRY_RIPENCC    }, // 193.201.147.224 - 193.201.158.255
 	{ 0xc1c9a000, 0xc1c9a1ff, REGISTRY_RIPENCC    }, // 193.201.160.0   - 193.201.161.255
@@ -20750,7 +21459,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc1ca4a00, 0xc1ca4cff, REGISTRY_RIPENCC    }, // 193.202.74.0    - 193.202.76.255
 	{ 0xc1ca4d00, 0xc1ca4fff, REGISTRY_RIPENCC    }, // 193.202.77.0    - 193.202.79.255
 	{ 0xc1ca5000, 0xc1ca5aff, REGISTRY_RIPENCC    }, // 193.202.80.0    - 193.202.90.255
-	{ 0xc1ca5b00, 0xc1ca6fff, REGISTRY_RIPENCC    }, // 193.202.91.0    - 193.202.111.255
+	{ 0xc1ca5b00, 0xc1ca68ff, REGISTRY_RIPENCC    }, // 193.202.91.0    - 193.202.104.255
+	{ 0xc1ca6a00, 0xc1ca6fff, REGISTRY_RIPENCC    }, // 193.202.106.0   - 193.202.111.255
 	{ 0xc1ca7000, 0xc1ca72ff, REGISTRY_RIPENCC    }, // 193.202.112.0   - 193.202.114.255
 	{ 0xc1ca7300, 0xc1ca79ff, REGISTRY_RIPENCC    }, // 193.202.115.0   - 193.202.121.255
 	{ 0xc1ca7a00, 0xc1ca7aff, REGISTRY_RIPENCC    }, // 193.202.122.0   - 193.202.122.255
@@ -20899,7 +21609,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc1e36800, 0xc1e36cff, REGISTRY_RIPENCC    }, // 193.227.104.0   - 193.227.108.255
 	{ 0xc1e36d00, 0xc1e36dff, REGISTRY_RIPENCC    }, // 193.227.109.0   - 193.227.109.255
 	{ 0xc1e36e00, 0xc1e370ff, REGISTRY_RIPENCC    }, // 193.227.110.0   - 193.227.112.255
-	{ 0xc1e37200, 0xc1e372ff, REGISTRY_RIPENCC    }, // 193.227.114.0   - 193.227.114.255
+	{ 0xc1e37100, 0xc1e372ff, REGISTRY_RIPENCC    }, // 193.227.113.0   - 193.227.114.255
 	{ 0xc1e37300, 0xc1e378ff, REGISTRY_RIPENCC    }, // 193.227.115.0   - 193.227.120.255
 	{ 0xc1e37900, 0xc1e379ff, REGISTRY_RIPENCC    }, // 193.227.121.0   - 193.227.121.255
 	{ 0xc1e37a00, 0xc1e37aff, REGISTRY_ARIN       }, // 193.227.122.0   - 193.227.122.255
@@ -20912,7 +21622,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc1e38700, 0xc1e387ff, REGISTRY_ARIN       }, // 193.227.135.0   - 193.227.135.255
 	{ 0xc1e38800, 0xc1e39fff, REGISTRY_RIPENCC    }, // 193.227.136.0   - 193.227.159.255
 	{ 0xc1e3a000, 0xc1e3bfff, REGISTRY_RIPENCC    }, // 193.227.160.0   - 193.227.191.255
-	{ 0xc1e3c000, 0xc1e3e1ff, REGISTRY_RIPENCC    }, // 193.227.192.0   - 193.227.225.255
+	{ 0xc1e3c000, 0xc1e3c7ff, REGISTRY_RIPENCC    }, // 193.227.192.0   - 193.227.199.255
+	{ 0xc1e3ca00, 0xc1e3e1ff, REGISTRY_RIPENCC    }, // 193.227.202.0   - 193.227.225.255
 	{ 0xc1e3e200, 0xc1e3e3ff, REGISTRY_RIPENCC    }, // 193.227.226.0   - 193.227.227.255
 	{ 0xc1e3e400, 0xc1e3ebff, REGISTRY_RIPENCC    }, // 193.227.228.0   - 193.227.235.255
 	{ 0xc1e3ec00, 0xc1e3edff, REGISTRY_RIPENCC    }, // 193.227.236.0   - 193.227.237.255
@@ -20953,14 +21664,13 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc1e4c000, 0xc1e4c0ff, REGISTRY_RIPENCC    }, // 193.228.192.0   - 193.228.192.255
 	{ 0xc1e4c100, 0xc1e4c4ff, REGISTRY_RIPENCC    }, // 193.228.193.0   - 193.228.196.255
 	{ 0xc1e4c500, 0xc1e4c6ff, REGISTRY_RIPENCC    }, // 193.228.197.0   - 193.228.198.255
-	{ 0xc1e4c700, 0xc1e4c7ff, REGISTRY_RIPENCC    }, // 193.228.199.0   - 193.228.199.255
+	{ 0xc1e4c700, 0xc1e4caff, REGISTRY_RIPENCC    }, // 193.228.199.0   - 193.228.202.255
 	{ 0xc1e4cb00, 0xc1e4cbff, REGISTRY_RIPENCC    }, // 193.228.203.0   - 193.228.203.255
 	{ 0xc1e4cc00, 0xc1e4ceff, REGISTRY_RIPENCC    }, // 193.228.204.0   - 193.228.206.255
 	{ 0xc1e4cf00, 0xc1e4dfff, REGISTRY_RIPENCC    }, // 193.228.207.0   - 193.228.223.255
 	{ 0xc1e4e000, 0xc1e4e2ff, REGISTRY_RIPENCC    }, // 193.228.224.0   - 193.228.226.255
 	{ 0xc1e4e300, 0xc1e4e3ff, REGISTRY_RIPENCC    }, // 193.228.227.0   - 193.228.227.255
-	{ 0xc1e4e400, 0xc1e4e4ff, REGISTRY_RIPENCC    }, // 193.228.228.0   - 193.228.228.255
-	{ 0xc1e4e600, 0xc1e4e7ff, REGISTRY_RIPENCC    }, // 193.228.230.0   - 193.228.231.255
+	{ 0xc1e4e400, 0xc1e4e7ff, REGISTRY_RIPENCC    }, // 193.228.228.0   - 193.228.231.255
 	{ 0xc1e4e800, 0xc1e4eaff, REGISTRY_RIPENCC    }, // 193.228.232.0   - 193.228.234.255
 	{ 0xc1e4eb00, 0xc1ec1fff, REGISTRY_RIPENCC    }, // 193.228.235.0   - 193.236.31.255
 	{ 0xc1ec2000, 0xc1ec5fff, REGISTRY_RIPENCC    }, // 193.236.32.0    - 193.236.95.255
@@ -21089,7 +21799,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc1f62000, 0xc1f633ff, REGISTRY_RIPENCC    }, // 193.246.32.0    - 193.246.51.255
 	{ 0xc1f63400, 0xc1f637ff, REGISTRY_RIPENCC    }, // 193.246.52.0    - 193.246.55.255
 	{ 0xc1f63800, 0xc1f63dff, REGISTRY_RIPENCC    }, // 193.246.56.0    - 193.246.61.255
-	{ 0xc1f63e00, 0xc1f661ff, REGISTRY_RIPENCC    }, // 193.246.62.0    - 193.246.97.255
+	{ 0xc1f64000, 0xc1f661ff, REGISTRY_RIPENCC    }, // 193.246.64.0    - 193.246.97.255
 	{ 0xc1f66200, 0xc1f664ff, REGISTRY_RIPENCC    }, // 193.246.98.0    - 193.246.100.255
 	{ 0xc1f66500, 0xc1f665ff, REGISTRY_RIPENCC    }, // 193.246.101.0   - 193.246.101.255
 	{ 0xc1f66600, 0xc1f669ff, REGISTRY_RIPENCC    }, // 193.246.102.0   - 193.246.105.255
@@ -21375,7 +22085,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc2080000, 0xc20800ff, REGISTRY_RIPENCC    }, // 194.8.0.0       - 194.8.0.255
 	{ 0xc2080100, 0xc20803ff, REGISTRY_RIPENCC    }, // 194.8.1.0       - 194.8.3.255
 	{ 0xc2080400, 0xc2080bff, REGISTRY_RIPENCC    }, // 194.8.4.0       - 194.8.11.255
-	{ 0xc2080c00, 0xc2080dff, REGISTRY_RIPENCC    }, // 194.8.12.0      - 194.8.13.255
+	{ 0xc2080c00, 0xc2080eff, REGISTRY_RIPENCC    }, // 194.8.12.0      - 194.8.14.255
 	{ 0xc2080f00, 0xc2081bff, REGISTRY_RIPENCC    }, // 194.8.15.0      - 194.8.27.255
 	{ 0xc2081c00, 0xc2081cff, REGISTRY_RIPENCC    }, // 194.8.28.0      - 194.8.28.255
 	{ 0xc2081d00, 0xc2082fff, REGISTRY_RIPENCC    }, // 194.8.29.0      - 194.8.47.255
@@ -21662,7 +22372,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc21f5000, 0xc21f53ff, REGISTRY_RIPENCC    }, // 194.31.80.0     - 194.31.83.255
 	{ 0xc21f5400, 0xc21f55ff, REGISTRY_RIPENCC    }, // 194.31.84.0     - 194.31.85.255
 	{ 0xc21f5600, 0xc21f56ff, REGISTRY_RIPENCC    }, // 194.31.86.0     - 194.31.86.255
-	{ 0xc21f5700, 0xc21f5bff, REGISTRY_RIPENCC    }, // 194.31.87.0     - 194.31.91.255
+	{ 0xc21f5700, 0xc21f57ff, REGISTRY_RIPENCC    }, // 194.31.87.0     - 194.31.87.255
 	{ 0xc21f5c00, 0xc21f5cff, REGISTRY_RIPENCC    }, // 194.31.92.0     - 194.31.92.255
 	{ 0xc21f5d00, 0xc21f5dff, REGISTRY_RIPENCC    }, // 194.31.93.0     - 194.31.93.255
 	{ 0xc21f5e00, 0xc21f5fff, REGISTRY_RIPENCC    }, // 194.31.94.0     - 194.31.95.255
@@ -22269,8 +22979,10 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc23cd000, 0xc23cd7ff, REGISTRY_RIPENCC    }, // 194.60.208.0    - 194.60.215.255
 	{ 0xc23cd800, 0xc23ce3ff, REGISTRY_RIPENCC    }, // 194.60.216.0    - 194.60.227.255
 	{ 0xc23ce400, 0xc23ce7ff, REGISTRY_RIPENCC    }, // 194.60.228.0    - 194.60.231.255
-	{ 0xc23ce800, 0xc23cf9ff, REGISTRY_RIPENCC    }, // 194.60.232.0    - 194.60.249.255
-	{ 0xc23cfa00, 0xc23cfaff, REGISTRY_RIPENCC    }, // 194.60.250.0    - 194.60.250.255
+	{ 0xc23ce800, 0xc23cf3ff, REGISTRY_RIPENCC    }, // 194.60.232.0    - 194.60.243.255
+	{ 0xc23cf400, 0xc23cf5ff, REGISTRY_RIPENCC    }, // 194.60.244.0    - 194.60.245.255
+	{ 0xc23cf600, 0xc23cf7ff, REGISTRY_RIPENCC    }, // 194.60.246.0    - 194.60.247.255
+	{ 0xc23cf800, 0xc23cfaff, REGISTRY_RIPENCC    }, // 194.60.248.0    - 194.60.250.255
 	{ 0xc23cfb00, 0xc23cffff, REGISTRY_RIPENCC    }, // 194.60.251.0    - 194.60.255.255
 	{ 0xc23d0000, 0xc23d2fff, REGISTRY_RIPENCC    }, // 194.61.0.0      - 194.61.47.255
 	{ 0xc23d3000, 0xc23d37ff, REGISTRY_RIPENCC    }, // 194.61.48.0     - 194.61.55.255
@@ -22295,7 +23007,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc23df000, 0xc23e00ff, REGISTRY_RIPENCC    }, // 194.61.240.0    - 194.62.0.255
 	{ 0xc23e0100, 0xc23e09ff, REGISTRY_RIPENCC    }, // 194.62.1.0      - 194.62.9.255
 	{ 0xc23e0a00, 0xc23e0bff, REGISTRY_RIPENCC    }, // 194.62.10.0     - 194.62.11.255
-	{ 0xc23e1000, 0xc23e13ff, REGISTRY_RIPENCC    }, // 194.62.16.0     - 194.62.19.255
+	{ 0xc23e0c00, 0xc23e13ff, REGISTRY_RIPENCC    }, // 194.62.12.0     - 194.62.19.255
 	{ 0xc23e1400, 0xc23e16ff, REGISTRY_RIPENCC    }, // 194.62.20.0     - 194.62.22.255
 	{ 0xc23e1700, 0xc23e17ff, REGISTRY_RIPENCC    }, // 194.62.23.0     - 194.62.23.255
 	{ 0xc23e1800, 0xc23e1cff, REGISTRY_RIPENCC    }, // 194.62.24.0     - 194.62.28.255
@@ -23047,7 +23759,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc27fe900, 0xc27fe9ff, REGISTRY_RIPENCC    }, // 194.127.233.0   - 194.127.233.255
 	{ 0xc27fea00, 0xc27fedff, REGISTRY_RIPENCC    }, // 194.127.234.0   - 194.127.237.255
 	{ 0xc27fee00, 0xc27fefff, REGISTRY_RIPENCC    }, // 194.127.238.0   - 194.127.239.255
-	{ 0xc27ff000, 0xc27ff0ff, REGISTRY_RIPENCC    }, // 194.127.240.0   - 194.127.240.255
+	{ 0xc27ff000, 0xc27ff1ff, REGISTRY_RIPENCC    }, // 194.127.240.0   - 194.127.241.255
 	{ 0xc27ff200, 0xc27ff3ff, REGISTRY_RIPENCC    }, // 194.127.242.0   - 194.127.243.255
 	{ 0xc27ff400, 0xc27ffdff, REGISTRY_RIPENCC    }, // 194.127.244.0   - 194.127.253.255
 	{ 0xc27ffe00, 0xc27ffeff, REGISTRY_RIPENCC    }, // 194.127.254.0   - 194.127.254.255
@@ -23111,7 +23823,6 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc291ed00, 0xc291edff, REGISTRY_RIPENCC    }, // 194.145.237.0   - 194.145.237.255
 	{ 0xc291ee00, 0xc291f3ff, REGISTRY_RIPENCC    }, // 194.145.238.0   - 194.145.243.255
 	{ 0xc291f400, 0xc291fbff, REGISTRY_RIPENCC    }, // 194.145.244.0   - 194.145.251.255
-	{ 0xc291fc00, 0xc291ffff, REGISTRY_RIPENCC    }, // 194.145.252.0   - 194.145.255.255
 	{ 0xc2920000, 0xc2920fff, REGISTRY_RIPENCC    }, // 194.146.0.0     - 194.146.15.255
 	{ 0xc2921000, 0xc29216ff, REGISTRY_RIPENCC    }, // 194.146.16.0    - 194.146.22.255
 	{ 0xc2921700, 0xc2921aff, REGISTRY_RIPENCC    }, // 194.146.23.0    - 194.146.26.255
@@ -23158,8 +23869,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc2930000, 0xc29311ff, REGISTRY_RIPENCC    }, // 194.147.0.0     - 194.147.17.255
 	{ 0xc2931200, 0xc29315ff, REGISTRY_RIPENCC    }, // 194.147.18.0    - 194.147.21.255
 	{ 0xc2931600, 0xc2931bff, REGISTRY_RIPENCC    }, // 194.147.22.0    - 194.147.27.255
-	{ 0xc2932000, 0xc29327ff, REGISTRY_RIPENCC    }, // 194.147.32.0    - 194.147.39.255
-	{ 0xc2932c00, 0xc2932cff, REGISTRY_RIPENCC    }, // 194.147.44.0    - 194.147.44.255
+	{ 0xc2932000, 0xc2932cff, REGISTRY_RIPENCC    }, // 194.147.32.0    - 194.147.44.255
 	{ 0xc2932d00, 0xc2932eff, REGISTRY_RIPENCC    }, // 194.147.45.0    - 194.147.46.255
 	{ 0xc2932f00, 0xc29333ff, REGISTRY_RIPENCC    }, // 194.147.47.0    - 194.147.51.255
 	{ 0xc2933400, 0xc29337ff, REGISTRY_RIPENCC    }, // 194.147.52.0    - 194.147.55.255
@@ -23294,11 +24004,12 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc2998200, 0xc29982ff, REGISTRY_RIPENCC    }, // 194.153.130.0   - 194.153.130.255
 	{ 0xc2998300, 0xc29984ff, REGISTRY_RIPENCC    }, // 194.153.131.0   - 194.153.132.255
 	{ 0xc2998500, 0xc29987ff, REGISTRY_RIPENCC    }, // 194.153.133.0   - 194.153.135.255
-	{ 0xc2998800, 0xc29998bf, REGISTRY_RIPENCC    }, // 194.153.136.0   - 194.153.152.191
+	{ 0xc2998800, 0xc29998ff, REGISTRY_RIPENCC    }, // 194.153.136.0   - 194.153.152.255
 	{ 0xc2999940, 0xc2999aff, REGISTRY_RIPENCC    }, // 194.153.153.64  - 194.153.154.255
 	{ 0xc2999b00, 0xc2999bff, REGISTRY_RIPENCC    }, // 194.153.155.0   - 194.153.155.255
 	{ 0xc2999c40, 0xc2999d9f, REGISTRY_RIPENCC    }, // 194.153.156.64  - 194.153.157.159
-	{ 0xc2999dc0, 0xc2999fff, REGISTRY_RIPENCC    }, // 194.153.157.192 - 194.153.159.255
+	{ 0xc2999dc0, 0xc2999dff, REGISTRY_RIPENCC    }, // 194.153.157.192 - 194.153.157.255
+	{ 0xc2999e40, 0xc2999fff, REGISTRY_RIPENCC    }, // 194.153.158.64  - 194.153.159.255
 	{ 0xc299a000, 0xc299aaff, REGISTRY_RIPENCC    }, // 194.153.160.0   - 194.153.170.255
 	{ 0xc299ab00, 0xc299b7ff, REGISTRY_RIPENCC    }, // 194.153.171.0   - 194.153.183.255
 	{ 0xc299b900, 0xc299b9ff, REGISTRY_RIPENCC    }, // 194.153.185.0   - 194.153.185.255
@@ -23378,8 +24089,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc2a4d000, 0xc2a4d7ff, REGISTRY_ARIN       }, // 194.164.208.0   - 194.164.215.255
 	{ 0xc2a4d800, 0xc2a4f7ff, REGISTRY_RIPENCC    }, // 194.164.216.0   - 194.164.247.255
 	{ 0xc2a4f800, 0xc2a4ffff, REGISTRY_ARIN       }, // 194.164.248.0   - 194.164.255.255
-	{ 0xc2a50000, 0xc2a503ff, REGISTRY_RIPENCC    }, // 194.165.0.0     - 194.165.3.255
-	{ 0xc2a50400, 0xc2a505ff, REGISTRY_RIPENCC    }, // 194.165.4.0     - 194.165.5.255
+	{ 0xc2a50000, 0xc2a501ff, REGISTRY_RIPENCC    }, // 194.165.0.0     - 194.165.1.255
+	{ 0xc2a50200, 0xc2a505ff, REGISTRY_RIPENCC    }, // 194.165.2.0     - 194.165.5.255
 	{ 0xc2a50600, 0xc2a509ff, REGISTRY_RIPENCC    }, // 194.165.6.0     - 194.165.9.255
 	{ 0xc2a50a00, 0xc2a50bff, REGISTRY_RIPENCC    }, // 194.165.10.0    - 194.165.11.255
 	{ 0xc2a50c00, 0xc2a519ff, REGISTRY_RIPENCC    }, // 194.165.12.0    - 194.165.25.255
@@ -23393,8 +24104,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc2a53c00, 0xc2a53eff, REGISTRY_RIPENCC    }, // 194.165.60.0    - 194.165.62.255
 	{ 0xc2a53f00, 0xc2a8ffff, REGISTRY_RIPENCC    }, // 194.165.63.0    - 194.168.255.255
 	{ 0xc2a90000, 0xc2a92fff, REGISTRY_RIPENCC    }, // 194.169.0.0     - 194.169.47.255
-	{ 0xc2a93000, 0xc2a931ff, REGISTRY_RIPENCC    }, // 194.169.48.0    - 194.169.49.255
-	{ 0xc2a93300, 0xc2a933ff, REGISTRY_RIPENCC    }, // 194.169.51.0    - 194.169.51.255
+	{ 0xc2a93000, 0xc2a933ff, REGISTRY_RIPENCC    }, // 194.169.48.0    - 194.169.51.255
 	{ 0xc2a93400, 0xc2a934ff, REGISTRY_RIPENCC    }, // 194.169.52.0    - 194.169.52.255
 	{ 0xc2a93500, 0xc2a93fff, REGISTRY_RIPENCC    }, // 194.169.53.0    - 194.169.63.255
 	{ 0xc2a94000, 0xc2a94fff, REGISTRY_RIPENCC    }, // 194.169.64.0    - 194.169.79.255
@@ -23662,7 +24372,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc302ec00, 0xc302efff, REGISTRY_RIPENCC    }, // 195.2.236.0     - 195.2.239.255
 	{ 0xc302f000, 0xc302f3ff, REGISTRY_RIPENCC    }, // 195.2.240.0     - 195.2.243.255
 	{ 0xc302f400, 0xc302f7ff, REGISTRY_RIPENCC    }, // 195.2.244.0     - 195.2.247.255
-	{ 0xc302f800, 0xc302f9ff, REGISTRY_RIPENCC    }, // 195.2.248.0     - 195.2.249.255
+	{ 0xc302f800, 0xc302fbff, REGISTRY_RIPENCC    }, // 195.2.248.0     - 195.2.251.255
 	{ 0xc302fc00, 0xc302fdff, REGISTRY_ARIN       }, // 195.2.252.0     - 195.2.253.255
 	{ 0xc302fe00, 0xc302ffff, REGISTRY_RIPENCC    }, // 195.2.254.0     - 195.2.255.255
 	{ 0xc3030000, 0xc3037fff, REGISTRY_RIPENCC    }, // 195.3.0.0       - 195.3.127.255
@@ -23756,10 +24466,12 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc30add00, 0xc30addff, REGISTRY_RIPENCC    }, // 195.10.221.0    - 195.10.221.255
 	{ 0xc30ade00, 0xc30adeff, REGISTRY_RIPENCC    }, // 195.10.222.0    - 195.10.222.255
 	{ 0xc30adf00, 0xc30adfff, REGISTRY_RIPENCC    }, // 195.10.223.0    - 195.10.223.255
-	{ 0xc30ae000, 0xc30c1fff, REGISTRY_RIPENCC    }, // 195.10.224.0    - 195.12.31.255
+	{ 0xc30ae000, 0xc30aefff, REGISTRY_RIPENCC    }, // 195.10.224.0    - 195.10.239.255
+	{ 0xc30af000, 0xc30af3ff, REGISTRY_APNIC      }, // 195.10.240.0    - 195.10.243.255
+	{ 0xc30af400, 0xc30c1fff, REGISTRY_RIPENCC    }, // 195.10.244.0    - 195.12.31.255
 	{ 0xc30c2000, 0xc30c23ff, REGISTRY_RIPENCC    }, // 195.12.32.0     - 195.12.35.255
 	{ 0xc30c2400, 0xc30c27ff, REGISTRY_RIPENCC    }, // 195.12.36.0     - 195.12.39.255
-	{ 0xc30c2800, 0xc30c2fff, REGISTRY_RIPENCC    }, // 195.12.40.0     - 195.12.47.255
+	{ 0xc30c2800, 0xc30c2bff, REGISTRY_RIPENCC    }, // 195.12.40.0     - 195.12.43.255
 	{ 0xc30c3000, 0xc30c33ff, REGISTRY_RIPENCC    }, // 195.12.48.0     - 195.12.51.255
 	{ 0xc30c3400, 0xc30c37ff, REGISTRY_RIPENCC    }, // 195.12.52.0     - 195.12.55.255
 	{ 0xc30c3800, 0xc30c3bff, REGISTRY_RIPENCC    }, // 195.12.56.0     - 195.12.59.255
@@ -23767,6 +24479,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc30c4000, 0xc30d1fff, REGISTRY_RIPENCC    }, // 195.12.64.0     - 195.13.31.255
 	{ 0xc30d2000, 0xc30d22ff, REGISTRY_RIPENCC    }, // 195.13.32.0     - 195.13.34.255
 	{ 0xc30d2300, 0xc30d24ff, REGISTRY_RIPENCC    }, // 195.13.35.0     - 195.13.36.255
+	{ 0xc30d2500, 0xc30d253f, REGISTRY_RIPENCC    }, // 195.13.37.0     - 195.13.37.63
 	{ 0xc30d2580, 0xc30d2bff, REGISTRY_RIPENCC    }, // 195.13.37.128   - 195.13.43.255
 	{ 0xc30d2c00, 0xc30d2dff, REGISTRY_RIPENCC    }, // 195.13.44.0     - 195.13.45.255
 	{ 0xc30d2e00, 0xc30d2eff, REGISTRY_RIPENCC    }, // 195.13.46.0     - 195.13.46.255
@@ -24044,8 +24757,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc336b000, 0xc336bfff, REGISTRY_RIPENCC    }, // 195.54.176.0    - 195.54.191.255
 	{ 0xc336c000, 0xc33c3fff, REGISTRY_RIPENCC    }, // 195.54.192.0    - 195.60.63.255
 	{ 0xc33c4000, 0xc33c503f, REGISTRY_RIPENCC    }, // 195.60.64.0     - 195.60.80.63
-	{ 0xc33c5060, 0xc33c517f, REGISTRY_RIPENCC    }, // 195.60.80.96    - 195.60.81.127
-	{ 0xc33c51c0, 0xc33c537f, REGISTRY_RIPENCC    }, // 195.60.81.192   - 195.60.83.127
+	{ 0xc33c5060, 0xc33c537f, REGISTRY_RIPENCC    }, // 195.60.80.96    - 195.60.83.127
 	{ 0xc33c53a0, 0xc33c57ff, REGISTRY_RIPENCC    }, // 195.60.83.160   - 195.60.87.255
 	{ 0xc33c5900, 0xc33c5dff, REGISTRY_RIPENCC    }, // 195.60.89.0     - 195.60.93.255
 	{ 0xc33c5f00, 0xc33c5fff, REGISTRY_RIPENCC    }, // 195.60.95.0     - 195.60.95.255
@@ -24096,6 +24808,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc3425800, 0xc3425cff, REGISTRY_RIPENCC    }, // 195.66.88.0     - 195.66.92.255
 	{ 0xc3425d00, 0xc3425dff, REGISTRY_RIPENCC    }, // 195.66.93.0     - 195.66.93.255
 	{ 0xc3425e00, 0xc3425fff, REGISTRY_RIPENCC    }, // 195.66.94.0     - 195.66.95.255
+	{ 0xc3426000, 0xc34260ff, REGISTRY_RIPENCC    }, // 195.66.96.0     - 195.66.96.255
 	{ 0xc3426100, 0xc34264ff, REGISTRY_RIPENCC    }, // 195.66.97.0     - 195.66.100.255
 	{ 0xc3426500, 0xc34266ff, REGISTRY_RIPENCC    }, // 195.66.101.0    - 195.66.102.255
 	{ 0xc3426700, 0xc34267ff, REGISTRY_RIPENCC    }, // 195.66.103.0    - 195.66.103.255
@@ -24261,7 +24974,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc3581200, 0xc35813ff, REGISTRY_RIPENCC    }, // 195.88.18.0     - 195.88.19.255
 	{ 0xc3581400, 0xc35817ff, REGISTRY_RIPENCC    }, // 195.88.20.0     - 195.88.23.255
 	{ 0xc3581800, 0xc35819ff, REGISTRY_ARIN       }, // 195.88.24.0     - 195.88.25.255
-	{ 0xc3581a00, 0xc3582bff, REGISTRY_RIPENCC    }, // 195.88.26.0     - 195.88.43.255
+	{ 0xc3581a00, 0xc3581bff, REGISTRY_RIPENCC    }, // 195.88.26.0     - 195.88.27.255
+	{ 0xc3581c00, 0xc3582bff, REGISTRY_RIPENCC    }, // 195.88.28.0     - 195.88.43.255
 	{ 0xc3582c00, 0xc3582dff, REGISTRY_RIPENCC    }, // 195.88.44.0     - 195.88.45.255
 	{ 0xc3582e00, 0xc35837ff, REGISTRY_RIPENCC    }, // 195.88.46.0     - 195.88.55.255
 	{ 0xc3583800, 0xc35839ff, REGISTRY_ARIN       }, // 195.88.56.0     - 195.88.57.255
@@ -24283,8 +24997,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc3589200, 0xc35893ff, REGISTRY_RIPENCC    }, // 195.88.146.0    - 195.88.147.255
 	{ 0xc3589400, 0xc35895ff, REGISTRY_RIPENCC    }, // 195.88.148.0    - 195.88.149.255
 	{ 0xc3589600, 0xc35897ff, REGISTRY_RIPENCC    }, // 195.88.150.0    - 195.88.151.255
-	{ 0xc3589800, 0xc3589bff, REGISTRY_RIPENCC    }, // 195.88.152.0    - 195.88.155.255
-	{ 0xc3589c00, 0xc3589dff, REGISTRY_RIPENCC    }, // 195.88.156.0    - 195.88.157.255
+	{ 0xc3589800, 0xc35899ff, REGISTRY_RIPENCC    }, // 195.88.152.0    - 195.88.153.255
+	{ 0xc3589a00, 0xc3589dff, REGISTRY_RIPENCC    }, // 195.88.154.0    - 195.88.157.255
 	{ 0xc3589e00, 0xc358a7ff, REGISTRY_RIPENCC    }, // 195.88.158.0    - 195.88.167.255
 	{ 0xc358a800, 0xc358a9ff, REGISTRY_RIPENCC    }, // 195.88.168.0    - 195.88.169.255
 	{ 0xc358aa00, 0xc358b3ff, REGISTRY_RIPENCC    }, // 195.88.170.0    - 195.88.179.255
@@ -24672,7 +25386,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc3b62000, 0xc3b621ff, REGISTRY_RIPENCC    }, // 195.182.32.0    - 195.182.33.255
 	{ 0xc3b62200, 0xc3b623ff, REGISTRY_RIPENCC    }, // 195.182.34.0    - 195.182.35.255
 	{ 0xc3b62400, 0xc3b626ff, REGISTRY_RIPENCC    }, // 195.182.36.0    - 195.182.38.255
-	{ 0xc3b62700, 0xc3b63fff, REGISTRY_RIPENCC    }, // 195.182.39.0    - 195.182.63.255
+	{ 0xc3b62700, 0xc3b635ff, REGISTRY_RIPENCC    }, // 195.182.39.0    - 195.182.53.255
+	{ 0xc3b63600, 0xc3b636ff, REGISTRY_RIPENCC    }, // 195.182.54.0    - 195.182.54.255
+	{ 0xc3b63700, 0xc3b63fff, REGISTRY_RIPENCC    }, // 195.182.55.0    - 195.182.63.255
 	{ 0xc3b64000, 0xc3b6bfff, REGISTRY_RIPENCC    }, // 195.182.64.0    - 195.182.191.255
 	{ 0xc3b6c000, 0xc3b6c1ff, REGISTRY_RIPENCC    }, // 195.182.192.0   - 195.182.193.255
 	{ 0xc3b6c200, 0xc3b6c3ff, REGISTRY_RIPENCC    }, // 195.182.194.0   - 195.182.195.255
@@ -25238,7 +25954,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc406c600, 0xc406c6ff, REGISTRY_AFRINIC    }, // 196.6.198.0     - 196.6.198.255
 	{ 0xc406c800, 0xc406e1ff, REGISTRY_AFRINIC    }, // 196.6.200.0     - 196.6.225.255
 	{ 0xc406e300, 0xc406e5ff, REGISTRY_AFRINIC    }, // 196.6.227.0     - 196.6.229.255
-	{ 0xc406e700, 0xc40a32ff, REGISTRY_AFRINIC    }, // 196.6.231.0     - 196.10.50.255
+	{ 0xc406e700, 0xc406e7ff, REGISTRY_AFRINIC    }, // 196.6.231.0     - 196.6.231.255
+	{ 0xc406ec00, 0xc40a32ff, REGISTRY_AFRINIC    }, // 196.6.236.0     - 196.10.50.255
 	{ 0xc40a3400, 0xc40a37ff, REGISTRY_AFRINIC    }, // 196.10.52.0     - 196.10.55.255
 	{ 0xc40a3d00, 0xc40a63ff, REGISTRY_AFRINIC    }, // 196.10.61.0     - 196.10.99.255
 	{ 0xc40a6500, 0xc40a8bff, REGISTRY_AFRINIC    }, // 196.10.101.0    - 196.10.139.255
@@ -25288,7 +26005,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc4294b00, 0xc4294dff, REGISTRY_AFRINIC    }, // 196.41.75.0     - 196.41.77.255
 	{ 0xc4295000, 0xc42951ff, REGISTRY_AFRINIC    }, // 196.41.80.0     - 196.41.81.255
 	{ 0xc4295300, 0xc42959ff, REGISTRY_AFRINIC    }, // 196.41.83.0     - 196.41.89.255
-	{ 0xc4295e00, 0xc429ffff, REGISTRY_AFRINIC    }, // 196.41.94.0     - 196.41.255.255
+	{ 0xc4295f00, 0xc429ffff, REGISTRY_AFRINIC    }, // 196.41.95.0     - 196.41.255.255
 	{ 0xc42a0000, 0xc42a3fff, REGISTRY_ARIN       }, // 196.42.0.0      - 196.42.63.255
 	{ 0xc42a4000, 0xc42a7fff, REGISTRY_AFRINIC    }, // 196.42.64.0     - 196.42.127.255
 	{ 0xc42b0000, 0xc42bc0ff, REGISTRY_AFRINIC    }, // 196.43.0.0      - 196.43.192.255
@@ -25352,11 +26069,12 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc4316c00, 0xc4316cff, REGISTRY_AFRINIC    }, // 196.49.108.0    - 196.49.108.255
 	{ 0xc4316e00, 0xc4316eff, REGISTRY_AFRINIC    }, // 196.49.110.0    - 196.49.110.255
 	{ 0xc4317000, 0xc43170ff, REGISTRY_AFRINIC    }, // 196.49.112.0    - 196.49.112.255
-	{ 0xc4317200, 0xc43174ff, REGISTRY_AFRINIC    }, // 196.49.114.0    - 196.49.116.255
+	{ 0xc4317200, 0xc43173ff, REGISTRY_AFRINIC    }, // 196.49.114.0    - 196.49.115.255
 	{ 0xc4317600, 0xc43176ff, REGISTRY_AFRINIC    }, // 196.49.118.0    - 196.49.118.255
 	{ 0xc4317800, 0xc4317aff, REGISTRY_AFRINIC    }, // 196.49.120.0    - 196.49.122.255
 	{ 0xc4317c00, 0xc4317cff, REGISTRY_AFRINIC    }, // 196.49.124.0    - 196.49.124.255
 	{ 0xc4317e00, 0xc43180ff, REGISTRY_AFRINIC    }, // 196.49.126.0    - 196.49.128.255
+	{ 0xc4318200, 0xc43182ff, REGISTRY_AFRINIC    }, // 196.49.130.0    - 196.49.130.255
 	{ 0xc4320000, 0xc43214ff, REGISTRY_AFRINIC    }, // 196.50.0.0      - 196.50.20.255
 	{ 0xc4321600, 0xc43221ff, REGISTRY_AFRINIC    }, // 196.50.22.0     - 196.50.33.255
 	{ 0xc4324000, 0xc433ffff, REGISTRY_AFRINIC    }, // 196.50.64.0     - 196.51.255.255
@@ -25389,7 +26107,6 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc43c5200, 0xc43c52ff, REGISTRY_AFRINIC    }, // 196.60.82.0     - 196.60.82.255
 	{ 0xc43c5400, 0xc43c54ff, REGISTRY_AFRINIC    }, // 196.60.84.0     - 196.60.84.255
 	{ 0xc43c5600, 0xc43c56ff, REGISTRY_AFRINIC    }, // 196.60.86.0     - 196.60.86.255
-	{ 0xc43c5800, 0xc43c58ff, REGISTRY_AFRINIC    }, // 196.60.88.0     - 196.60.88.255
 	{ 0xc43c5a00, 0xc43c5aff, REGISTRY_AFRINIC    }, // 196.60.90.0     - 196.60.90.255
 	{ 0xc43c5c00, 0xc43c5cff, REGISTRY_AFRINIC    }, // 196.60.92.0     - 196.60.92.255
 	{ 0xc43c5e00, 0xc43c5eff, REGISTRY_AFRINIC    }, // 196.60.94.0     - 196.60.94.255
@@ -25409,6 +26126,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc43ca200, 0xc43ca4ff, REGISTRY_AFRINIC    }, // 196.60.162.0    - 196.60.164.255
 	{ 0xc43ca600, 0xc43ca6ff, REGISTRY_AFRINIC    }, // 196.60.166.0    - 196.60.166.255
 	{ 0xc43ca800, 0xc43caaff, REGISTRY_AFRINIC    }, // 196.60.168.0    - 196.60.170.255
+	{ 0xc43cac00, 0xc43cacff, REGISTRY_AFRINIC    }, // 196.60.172.0    - 196.60.172.255
 	{ 0xc43cfc00, 0xc43cfcff, REGISTRY_AFRINIC    }, // 196.60.252.0    - 196.60.252.255
 	{ 0xc43cfe00, 0xc43cfeff, REGISTRY_AFRINIC    }, // 196.60.254.0    - 196.60.254.255
 	{ 0xc43d0800, 0xc43d4fff, REGISTRY_AFRINIC    }, // 196.61.8.0      - 196.61.79.255
@@ -25417,7 +26135,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc4400000, 0xc49fffff, REGISTRY_AFRINIC    }, // 196.64.0.0      - 196.159.255.255
 	{ 0xc4a80000, 0xc4c08fff, REGISTRY_AFRINIC    }, // 196.168.0.0     - 196.192.143.255
 	{ 0xc4c0a000, 0xc4c0bfff, REGISTRY_AFRINIC    }, // 196.192.160.0   - 196.192.191.255
-	{ 0xc4c40000, 0xc4cadfff, REGISTRY_AFRINIC    }, // 196.196.0.0     - 196.202.223.255
+	{ 0xc4c40000, 0xc4c8bfff, REGISTRY_AFRINIC    }, // 196.196.0.0     - 196.200.191.255
+	{ 0xc4c8d000, 0xc4cadfff, REGISTRY_AFRINIC    }, // 196.200.208.0   - 196.202.223.255
 	{ 0xc4cae800, 0xc4cf3fff, REGISTRY_AFRINIC    }, // 196.202.232.0   - 196.207.63.255
 	{ 0xc4cf8000, 0xc4d7ffff, REGISTRY_AFRINIC    }, // 196.207.128.0   - 196.215.255.255
 	{ 0xc4d80100, 0xc4d801ff, REGISTRY_ARIN       }, // 196.216.1.0     - 196.216.1.255
@@ -25440,12 +26159,14 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc59de400, 0xc59e7fff, REGISTRY_AFRINIC    }, // 197.157.228.0   - 197.158.127.255
 	{ 0xc59ec000, 0xc59f4fff, REGISTRY_AFRINIC    }, // 197.158.192.0   - 197.159.79.255
 	{ 0xc59f5800, 0xc59f6fff, REGISTRY_AFRINIC    }, // 197.159.88.0    - 197.159.111.255
-	{ 0xc59f8000, 0xc5dc9fff, REGISTRY_AFRINIC    }, // 197.159.128.0   - 197.220.159.255
+	{ 0xc59f8000, 0xc5d7efff, REGISTRY_AFRINIC    }, // 197.159.128.0   - 197.215.239.255
+	{ 0xc5d80000, 0xc5dc9fff, REGISTRY_AFRINIC    }, // 197.216.0.0     - 197.220.159.255
 	{ 0xc5dd0000, 0xc5e787ff, REGISTRY_AFRINIC    }, // 197.221.0.0     - 197.231.135.255
 	{ 0xc5e79000, 0xc5e7cfff, REGISTRY_AFRINIC    }, // 197.231.144.0   - 197.231.207.255
 	{ 0xc5e7d400, 0xc5e7f7ff, REGISTRY_AFRINIC    }, // 197.231.212.0   - 197.231.247.255
 	{ 0xc5e7fc00, 0xc5eacfff, REGISTRY_AFRINIC    }, // 197.231.252.0   - 197.234.207.255
-	{ 0xc5ead800, 0xc5fff7ff, REGISTRY_AFRINIC    }, // 197.234.216.0   - 197.255.247.255
+	{ 0xc5ead800, 0xc5eaf3ff, REGISTRY_AFRINIC    }, // 197.234.216.0   - 197.234.243.255
+	{ 0xc5eaf800, 0xc5fff7ff, REGISTRY_AFRINIC    }, // 197.234.248.0   - 197.255.247.255
 	{ 0xc5fffc00, 0xc5ffffff, REGISTRY_AFRINIC    }, // 197.255.252.0   - 197.255.255.255
 	{ 0xc6000000, 0xc6020fff, REGISTRY_ARIN       }, // 198.0.0.0       - 198.2.15.255
 	{ 0xc6021000, 0xc6021fff, REGISTRY_LACNIC     }, // 198.2.16.0      - 198.2.31.255
@@ -25879,7 +26600,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc7760000, 0xc776ffff, REGISTRY_RIPENCC    }, // 199.118.0.0     - 199.118.255.255
 	{ 0xc7770000, 0xc778e5ff, REGISTRY_ARIN       }, // 199.119.0.0     - 199.120.229.255
 	{ 0xc778e600, 0xc778e6ff, REGISTRY_RIPENCC    }, // 199.120.230.0   - 199.120.230.255
-	{ 0xc778e700, 0xc7a621ff, REGISTRY_ARIN       }, // 199.120.231.0   - 199.166.33.255
+	{ 0xc778e700, 0xc7a617ff, REGISTRY_ARIN       }, // 199.120.231.0   - 199.166.23.255
+	{ 0xc7a61800, 0xc7a61fff, REGISTRY_APNIC      }, // 199.166.24.0    - 199.166.31.255
+	{ 0xc7a62000, 0xc7a621ff, REGISTRY_ARIN       }, // 199.166.32.0    - 199.166.33.255
 	{ 0xc7a62200, 0xc7a625ff, REGISTRY_APNIC      }, // 199.166.34.0    - 199.166.37.255
 	{ 0xc7a62600, 0xc7a877ff, REGISTRY_ARIN       }, // 199.166.38.0    - 199.168.119.255
 	{ 0xc7a87800, 0xc7a87bff, REGISTRY_RIPENCC    }, // 199.168.120.0   - 199.168.123.255
@@ -25899,7 +26622,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc7c33800, 0xc7c33bff, REGISTRY_RIPENCC    }, // 199.195.56.0    - 199.195.59.255
 	{ 0xc7c33c00, 0xc7c381ff, REGISTRY_ARIN       }, // 199.195.60.0    - 199.195.129.255
 	{ 0xc7c38200, 0xc7c383ff, REGISTRY_RIPENCC    }, // 199.195.130.0   - 199.195.131.255
-	{ 0xc7c38400, 0xc7caffff, REGISTRY_ARIN       }, // 199.195.132.0   - 199.202.255.255
+	{ 0xc7c38400, 0xc7c3bfff, REGISTRY_ARIN       }, // 199.195.132.0   - 199.195.191.255
+	{ 0xc7c3c000, 0xc7c3c7ff, REGISTRY_RIPENCC    }, // 199.195.192.0   - 199.195.199.255
+	{ 0xc7c3c800, 0xc7caffff, REGISTRY_ARIN       }, // 199.195.200.0   - 199.202.255.255
 	{ 0xc7cb0000, 0xc7cbffff, REGISTRY_RIPENCC    }, // 199.203.0.0     - 199.203.255.255
 	{ 0xc7cc0000, 0xc7cc17ff, REGISTRY_ARIN       }, // 199.204.0.0     - 199.204.23.255
 	{ 0xc7cc1800, 0xc7cc1bff, REGISTRY_RIPENCC    }, // 199.204.24.0    - 199.204.27.255
@@ -25911,7 +26636,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc7d96600, 0xc7d967ff, REGISTRY_RIPENCC    }, // 199.217.102.0   - 199.217.103.255
 	{ 0xc7d96800, 0xc7e65fff, REGISTRY_ARIN       }, // 199.217.104.0   - 199.230.95.255
 	{ 0xc7e66000, 0xc7e667ff, REGISTRY_APNIC      }, // 199.230.96.0    - 199.230.103.255
-	{ 0xc7e66800, 0xc7e7eaff, REGISTRY_ARIN       }, // 199.230.104.0   - 199.231.234.255
+	{ 0xc7e66800, 0xc7e7e8ff, REGISTRY_ARIN       }, // 199.230.104.0   - 199.231.232.255
+	{ 0xc7e7e900, 0xc7e7e9ff, REGISTRY_RIPENCC    }, // 199.231.233.0   - 199.231.233.255
+	{ 0xc7e7ea00, 0xc7e7eaff, REGISTRY_ARIN       }, // 199.231.234.0   - 199.231.234.255
 	{ 0xc7e7eb00, 0xc7e7ebff, REGISTRY_RIPENCC    }, // 199.231.235.0   - 199.231.235.255
 	{ 0xc7e7ec00, 0xc7f177ff, REGISTRY_ARIN       }, // 199.231.236.0   - 199.241.119.255
 	{ 0xc7f17800, 0xc7f17fff, REGISTRY_RIPENCC    }, // 199.241.120.0   - 199.241.127.255
@@ -25944,12 +26671,11 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc8008900, 0xc8008aff, REGISTRY_ARIN       }, // 200.0.137.0     - 200.0.138.255
 	{ 0xc8008b00, 0xc800d7ff, REGISTRY_LACNIC     }, // 200.0.139.0     - 200.0.215.255
 	{ 0xc800d800, 0xc800dfff, REGISTRY_ARIN       }, // 200.0.216.0     - 200.0.223.255
-	{ 0xc800e000, 0xc80106ff, REGISTRY_LACNIC     }, // 200.0.224.0     - 200.1.6.255
-	{ 0xc8010800, 0xc8019fff, REGISTRY_LACNIC     }, // 200.1.8.0       - 200.1.159.255
+	{ 0xc800e000, 0xc8019fff, REGISTRY_LACNIC     }, // 200.0.224.0     - 200.1.159.255
 	{ 0xc801a000, 0xc801a0ff, REGISTRY_ARIN       }, // 200.1.160.0     - 200.1.160.255
 	{ 0xc801a100, 0xc804ffff, REGISTRY_LACNIC     }, // 200.1.161.0     - 200.4.255.255
 	{ 0xc8050000, 0xc80508ff, REGISTRY_ARIN       }, // 200.5.0.0       - 200.5.8.255
-	{ 0xc8050900, 0xc8050aff, REGISTRY_LACNIC     }, // 200.5.9.0       - 200.5.10.255
+	{ 0xc8050a00, 0xc8050aff, REGISTRY_LACNIC     }, // 200.5.10.0      - 200.5.10.255
 	{ 0xc8050b00, 0xc8050bff, REGISTRY_ARIN       }, // 200.5.11.0      - 200.5.11.255
 	{ 0xc8050c00, 0xc8050fff, REGISTRY_LACNIC     }, // 200.5.12.0      - 200.5.15.255
 	{ 0xc8051000, 0xc8051fff, REGISTRY_ARIN       }, // 200.5.16.0      - 200.5.31.255
@@ -25978,8 +26704,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc8100800, 0xc8100fff, REGISTRY_AFRINIC    }, // 200.16.8.0      - 200.16.15.255
 	{ 0xc8101000, 0xc81057ff, REGISTRY_LACNIC     }, // 200.16.16.0     - 200.16.87.255
 	{ 0xc8105800, 0xc81058ff, REGISTRY_ARIN       }, // 200.16.88.0     - 200.16.88.255
-	{ 0xc8105900, 0xc81785ff, REGISTRY_LACNIC     }, // 200.16.89.0     - 200.23.133.255
-	{ 0xc8178800, 0xc8178eff, REGISTRY_LACNIC     }, // 200.23.136.0    - 200.23.142.255
+	{ 0xc8105900, 0xc8178eff, REGISTRY_LACNIC     }, // 200.16.89.0     - 200.23.142.255
 	{ 0xc8179000, 0xc81dffff, REGISTRY_LACNIC     }, // 200.23.144.0    - 200.29.255.255
 	{ 0xc81e0000, 0xc81e3fff, REGISTRY_ARIN       }, // 200.30.0.0      - 200.30.63.255
 	{ 0xc81e4000, 0xc831ffff, REGISTRY_LACNIC     }, // 200.30.64.0     - 200.49.255.255
@@ -25996,32 +26721,89 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc8450000, 0xc84507ff, REGISTRY_ARIN       }, // 200.69.0.0      - 200.69.7.255
 	{ 0xc8450800, 0xc8450fff, REGISTRY_RIPENCC    }, // 200.69.8.0      - 200.69.15.255
 	{ 0xc8451000, 0xc8451fff, REGISTRY_ARIN       }, // 200.69.16.0     - 200.69.31.255
-	{ 0xc8452000, 0xc8605fff, REGISTRY_LACNIC     }, // 200.69.32.0     - 200.96.95.255
+	{ 0xc8452000, 0xc86037ff, REGISTRY_LACNIC     }, // 200.69.32.0     - 200.96.55.255
+	{ 0xc8603800, 0xc8603fff, REGISTRY_ARIN       }, // 200.96.56.0     - 200.96.63.255
+	{ 0xc8604000, 0xc8605fff, REGISTRY_LACNIC     }, // 200.96.64.0     - 200.96.95.255
 	{ 0xc8606000, 0xc8606fff, REGISTRY_RIPENCC    }, // 200.96.96.0     - 200.96.111.255
-	{ 0xc8607000, 0xc8611fff, REGISTRY_LACNIC     }, // 200.96.112.0    - 200.97.31.255
+	{ 0xc8607000, 0xc86077ff, REGISTRY_LACNIC     }, // 200.96.112.0    - 200.96.119.255
+	{ 0xc8607800, 0xc8607fff, REGISTRY_ARIN       }, // 200.96.120.0    - 200.96.127.255
+	{ 0xc8608000, 0xc86087ff, REGISTRY_LACNIC     }, // 200.96.128.0    - 200.96.135.255
+	{ 0xc8608800, 0xc8608fff, REGISTRY_ARIN       }, // 200.96.136.0    - 200.96.143.255
+	{ 0xc8609000, 0xc860cfff, REGISTRY_LACNIC     }, // 200.96.144.0    - 200.96.207.255
+	{ 0xc860d000, 0xc860d7ff, REGISTRY_ARIN       }, // 200.96.208.0    - 200.96.215.255
+	{ 0xc860d800, 0xc860dfff, REGISTRY_LACNIC     }, // 200.96.216.0    - 200.96.223.255
+	{ 0xc860e000, 0xc860e7ff, REGISTRY_ARIN       }, // 200.96.224.0    - 200.96.231.255
+	{ 0xc860e800, 0xc860f7ff, REGISTRY_LACNIC     }, // 200.96.232.0    - 200.96.247.255
+	{ 0xc860f800, 0xc860ffff, REGISTRY_ARIN       }, // 200.96.248.0    - 200.96.255.255
+	{ 0xc8610000, 0xc86117ff, REGISTRY_LACNIC     }, // 200.97.0.0      - 200.97.23.255
+	{ 0xc8611800, 0xc8611fff, REGISTRY_ARIN       }, // 200.97.24.0     - 200.97.31.255
 	{ 0xc8612000, 0xc8612fff, REGISTRY_APNIC      }, // 200.97.32.0     - 200.97.47.255
-	{ 0xc8613000, 0xc8615fff, REGISTRY_LACNIC     }, // 200.97.48.0     - 200.97.95.255
+	{ 0xc8613000, 0xc86137ff, REGISTRY_LACNIC     }, // 200.97.48.0     - 200.97.55.255
+	{ 0xc8613800, 0xc8613fff, REGISTRY_ARIN       }, // 200.97.56.0     - 200.97.63.255
+	{ 0xc8614000, 0xc8615fff, REGISTRY_LACNIC     }, // 200.97.64.0     - 200.97.95.255
 	{ 0xc8616000, 0xc8617fff, REGISTRY_ARIN       }, // 200.97.96.0     - 200.97.127.255
-	{ 0xc8618000, 0xc8619fff, REGISTRY_LACNIC     }, // 200.97.128.0    - 200.97.159.255
+	{ 0xc8618000, 0xc86187ff, REGISTRY_LACNIC     }, // 200.97.128.0    - 200.97.135.255
+	{ 0xc8618800, 0xc8618fff, REGISTRY_ARIN       }, // 200.97.136.0    - 200.97.143.255
+	{ 0xc8619000, 0xc8619fff, REGISTRY_LACNIC     }, // 200.97.144.0    - 200.97.159.255
 	{ 0xc861a000, 0xc861bfff, REGISTRY_RIPENCC    }, // 200.97.160.0    - 200.97.191.255
 	{ 0xc861c000, 0xc861ffff, REGISTRY_APNIC      }, // 200.97.192.0    - 200.97.255.255
-	{ 0xc8620000, 0xc8664fff, REGISTRY_LACNIC     }, // 200.98.0.0      - 200.102.79.255
+	{ 0xc8620000, 0xc864ffff, REGISTRY_LACNIC     }, // 200.98.0.0      - 200.100.255.255
+	{ 0xc8650000, 0xc86507ff, REGISTRY_ARIN       }, // 200.101.0.0     - 200.101.7.255
+	{ 0xc8650800, 0xc8650fff, REGISTRY_LACNIC     }, // 200.101.8.0     - 200.101.15.255
+	{ 0xc8651000, 0xc86517ff, REGISTRY_ARIN       }, // 200.101.16.0    - 200.101.23.255
+	{ 0xc8651800, 0xc8652fff, REGISTRY_LACNIC     }, // 200.101.24.0    - 200.101.47.255
+	{ 0xc8653000, 0xc86537ff, REGISTRY_ARIN       }, // 200.101.48.0    - 200.101.55.255
+	{ 0xc8653800, 0xc86547ff, REGISTRY_LACNIC     }, // 200.101.56.0    - 200.101.71.255
+	{ 0xc8654800, 0xc8654fff, REGISTRY_ARIN       }, // 200.101.72.0    - 200.101.79.255
+	{ 0xc8655000, 0xc86577ff, REGISTRY_LACNIC     }, // 200.101.80.0    - 200.101.119.255
+	{ 0xc8657800, 0xc8657fff, REGISTRY_ARIN       }, // 200.101.120.0   - 200.101.127.255
+	{ 0xc8658000, 0xc8659fff, REGISTRY_LACNIC     }, // 200.101.128.0   - 200.101.159.255
+	{ 0xc865a000, 0xc865a7ff, REGISTRY_ARIN       }, // 200.101.160.0   - 200.101.167.255
+	{ 0xc865a800, 0xc8664fff, REGISTRY_LACNIC     }, // 200.101.168.0   - 200.102.79.255
 	{ 0xc8665000, 0xc8665fff, REGISTRY_RIPENCC    }, // 200.102.80.0    - 200.102.95.255
-	{ 0xc8666000, 0xc866afff, REGISTRY_LACNIC     }, // 200.102.96.0    - 200.102.175.255
+	{ 0xc8666000, 0xc86677ff, REGISTRY_LACNIC     }, // 200.102.96.0    - 200.102.119.255
+	{ 0xc8667800, 0xc8667fff, REGISTRY_ARIN       }, // 200.102.120.0   - 200.102.127.255
+	{ 0xc8668000, 0xc866afff, REGISTRY_LACNIC     }, // 200.102.128.0   - 200.102.175.255
 	{ 0xc866b000, 0xc866bfff, REGISTRY_RIPENCC    }, // 200.102.176.0   - 200.102.191.255
 	{ 0xc866c000, 0xc866cfff, REGISTRY_LACNIC     }, // 200.102.192.0   - 200.102.207.255
 	{ 0xc866d000, 0xc866efff, REGISTRY_APNIC      }, // 200.102.208.0   - 200.102.239.255
-	{ 0xc866f000, 0xc8674fff, REGISTRY_LACNIC     }, // 200.102.240.0   - 200.103.79.255
+	{ 0xc866f000, 0xc86727ff, REGISTRY_LACNIC     }, // 200.102.240.0   - 200.103.39.255
+	{ 0xc8672800, 0xc8672fff, REGISTRY_ARIN       }, // 200.103.40.0    - 200.103.47.255
+	{ 0xc8673000, 0xc86737ff, REGISTRY_LACNIC     }, // 200.103.48.0    - 200.103.55.255
+	{ 0xc8673800, 0xc8673fff, REGISTRY_ARIN       }, // 200.103.56.0    - 200.103.63.255
+	{ 0xc8674000, 0xc8674fff, REGISTRY_LACNIC     }, // 200.103.64.0    - 200.103.79.255
 	{ 0xc8675000, 0xc8675fff, REGISTRY_APNIC      }, // 200.103.80.0    - 200.103.95.255
-	{ 0xc8676000, 0xc8679fff, REGISTRY_LACNIC     }, // 200.103.96.0    - 200.103.159.255
+	{ 0xc8676000, 0xc8676fff, REGISTRY_LACNIC     }, // 200.103.96.0    - 200.103.111.255
+	{ 0xc8677000, 0xc86777ff, REGISTRY_ARIN       }, // 200.103.112.0   - 200.103.119.255
+	{ 0xc8677800, 0xc86787ff, REGISTRY_LACNIC     }, // 200.103.120.0   - 200.103.135.255
+	{ 0xc8678800, 0xc8678fff, REGISTRY_ARIN       }, // 200.103.136.0   - 200.103.143.255
+	{ 0xc8679000, 0xc86797ff, REGISTRY_LACNIC     }, // 200.103.144.0   - 200.103.151.255
+	{ 0xc8679800, 0xc8679fff, REGISTRY_ARIN       }, // 200.103.152.0   - 200.103.159.255
 	{ 0xc867a000, 0xc867afff, REGISTRY_APNIC      }, // 200.103.160.0   - 200.103.175.255
 	{ 0xc867b000, 0xc867bfff, REGISTRY_LACNIC     }, // 200.103.176.0   - 200.103.191.255
 	{ 0xc867c000, 0xc867dfff, REGISTRY_APNIC      }, // 200.103.192.0   - 200.103.223.255
-	{ 0xc867e000, 0xc86ee7ff, REGISTRY_LACNIC     }, // 200.103.224.0   - 200.110.231.255
+	{ 0xc867e000, 0xc867efff, REGISTRY_LACNIC     }, // 200.103.224.0   - 200.103.239.255
+	{ 0xc867f000, 0xc867f7ff, REGISTRY_ARIN       }, // 200.103.240.0   - 200.103.247.255
+	{ 0xc867f800, 0xc86ee7ff, REGISTRY_LACNIC     }, // 200.103.248.0   - 200.110.231.255
 	{ 0xc86ee800, 0xc86eefff, REGISTRY_ARIN       }, // 200.110.232.0   - 200.110.239.255
-	{ 0xc86ef000, 0xc88a0fff, REGISTRY_LACNIC     }, // 200.110.240.0   - 200.138.15.255
+	{ 0xc86ef000, 0xc88a07ff, REGISTRY_LACNIC     }, // 200.110.240.0   - 200.138.7.255
+	{ 0xc88a0800, 0xc88a0fff, REGISTRY_ARIN       }, // 200.138.8.0     - 200.138.15.255
 	{ 0xc88a1000, 0xc88a2fff, REGISTRY_RIPENCC    }, // 200.138.16.0    - 200.138.47.255
-	{ 0xc88a3000, 0xc88cffff, REGISTRY_LACNIC     }, // 200.138.48.0    - 200.140.255.255
+	{ 0xc88a3000, 0xc88a5fff, REGISTRY_LACNIC     }, // 200.138.48.0    - 200.138.95.255
+	{ 0xc88a6000, 0xc88a67ff, REGISTRY_ARIN       }, // 200.138.96.0    - 200.138.103.255
+	{ 0xc88a6800, 0xc88ab7ff, REGISTRY_LACNIC     }, // 200.138.104.0   - 200.138.183.255
+	{ 0xc88ab800, 0xc88abfff, REGISTRY_ARIN       }, // 200.138.184.0   - 200.138.191.255
+	{ 0xc88ac000, 0xc88c0fff, REGISTRY_LACNIC     }, // 200.138.192.0   - 200.140.15.255
+	{ 0xc88c1000, 0xc88c17ff, REGISTRY_ARIN       }, // 200.140.16.0    - 200.140.23.255
+	{ 0xc88c1800, 0xc88c37ff, REGISTRY_LACNIC     }, // 200.140.24.0    - 200.140.55.255
+	{ 0xc88c3800, 0xc88c3fff, REGISTRY_ARIN       }, // 200.140.56.0    - 200.140.63.255
+	{ 0xc88c4000, 0xc88c47ff, REGISTRY_LACNIC     }, // 200.140.64.0    - 200.140.71.255
+	{ 0xc88c4800, 0xc88c57ff, REGISTRY_ARIN       }, // 200.140.72.0    - 200.140.87.255
+	{ 0xc88c5800, 0xc88c5fff, REGISTRY_LACNIC     }, // 200.140.88.0    - 200.140.95.255
+	{ 0xc88c6000, 0xc88c67ff, REGISTRY_ARIN       }, // 200.140.96.0    - 200.140.103.255
+	{ 0xc88c6800, 0xc88c9fff, REGISTRY_LACNIC     }, // 200.140.104.0   - 200.140.159.255
+	{ 0xc88ca000, 0xc88ca7ff, REGISTRY_ARIN       }, // 200.140.160.0   - 200.140.167.255
+	{ 0xc88ca800, 0xc88cffff, REGISTRY_LACNIC     }, // 200.140.168.0   - 200.140.255.255
 	{ 0xc88d0000, 0xc88d1fff, REGISTRY_RIPENCC    }, // 200.141.0.0     - 200.141.31.255
 	{ 0xc88d2000, 0xc88d2fff, REGISTRY_LACNIC     }, // 200.141.32.0    - 200.141.47.255
 	{ 0xc88d3000, 0xc88d3fff, REGISTRY_RIPENCC    }, // 200.141.48.0    - 200.141.63.255
@@ -26029,42 +26811,86 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc88db000, 0xc88dbfff, REGISTRY_RIPENCC    }, // 200.141.176.0   - 200.141.191.255
 	{ 0xc88dc000, 0xc88ecfff, REGISTRY_LACNIC     }, // 200.141.192.0   - 200.142.207.255
 	{ 0xc88ed000, 0xc88edfff, REGISTRY_RIPENCC    }, // 200.142.208.0   - 200.142.223.255
-	{ 0xc88ee000, 0xc895afff, REGISTRY_LACNIC     }, // 200.142.224.0   - 200.149.175.255
+	{ 0xc88ee000, 0xc8953fff, REGISTRY_LACNIC     }, // 200.142.224.0   - 200.149.63.255
+	{ 0xc8954000, 0xc89547ff, REGISTRY_ARIN       }, // 200.149.64.0    - 200.149.71.255
+	{ 0xc8954800, 0xc895afff, REGISTRY_LACNIC     }, // 200.149.72.0    - 200.149.175.255
 	{ 0xc895b000, 0xc895bfff, REGISTRY_RIPENCC    }, // 200.149.176.0   - 200.149.191.255
-	{ 0xc895c000, 0xc8a28fff, REGISTRY_LACNIC     }, // 200.149.192.0   - 200.162.143.255
+	{ 0xc895c000, 0xc895c7ff, REGISTRY_ARIN       }, // 200.149.192.0   - 200.149.199.255
+	{ 0xc895c800, 0xc8a28fff, REGISTRY_LACNIC     }, // 200.149.200.0   - 200.162.143.255
 	{ 0xc8a29000, 0xc8a29fff, REGISTRY_RIPENCC    }, // 200.162.144.0   - 200.162.159.255
-	{ 0xc8a2a000, 0xc8a34fff, REGISTRY_LACNIC     }, // 200.162.160.0   - 200.163.79.255
+	{ 0xc8a2a000, 0xc8a307ff, REGISTRY_LACNIC     }, // 200.162.160.0   - 200.163.7.255
+	{ 0xc8a30800, 0xc8a317ff, REGISTRY_ARIN       }, // 200.163.8.0     - 200.163.23.255
+	{ 0xc8a31800, 0xc8a34fff, REGISTRY_LACNIC     }, // 200.163.24.0    - 200.163.79.255
 	{ 0xc8a35000, 0xc8a35fff, REGISTRY_RIPENCC    }, // 200.163.80.0    - 200.163.95.255
-	{ 0xc8a36000, 0xc8a50fff, REGISTRY_LACNIC     }, // 200.163.96.0    - 200.165.15.255
+	{ 0xc8a36000, 0xc8a367ff, REGISTRY_LACNIC     }, // 200.163.96.0    - 200.163.103.255
+	{ 0xc8a36800, 0xc8a377ff, REGISTRY_ARIN       }, // 200.163.104.0   - 200.163.119.255
+	{ 0xc8a37800, 0xc8a387ff, REGISTRY_LACNIC     }, // 200.163.120.0   - 200.163.135.255
+	{ 0xc8a38800, 0xc8a38fff, REGISTRY_ARIN       }, // 200.163.136.0   - 200.163.143.255
+	{ 0xc8a39000, 0xc8a50fff, REGISTRY_LACNIC     }, // 200.163.144.0   - 200.165.15.255
 	{ 0xc8a51000, 0xc8a51fff, REGISTRY_RIPENCC    }, // 200.165.16.0    - 200.165.31.255
-	{ 0xc8a52000, 0xc8a5dfff, REGISTRY_LACNIC     }, // 200.165.32.0    - 200.165.223.255
+	{ 0xc8a52000, 0xc8a54fff, REGISTRY_LACNIC     }, // 200.165.32.0    - 200.165.79.255
+	{ 0xc8a55000, 0xc8a557ff, REGISTRY_ARIN       }, // 200.165.80.0    - 200.165.87.255
+	{ 0xc8a55800, 0xc8a56fff, REGISTRY_LACNIC     }, // 200.165.88.0    - 200.165.111.255
+	{ 0xc8a57000, 0xc8a577ff, REGISTRY_ARIN       }, // 200.165.112.0   - 200.165.119.255
+	{ 0xc8a57800, 0xc8a597ff, REGISTRY_LACNIC     }, // 200.165.120.0   - 200.165.151.255
+	{ 0xc8a59800, 0xc8a59fff, REGISTRY_ARIN       }, // 200.165.152.0   - 200.165.159.255
+	{ 0xc8a5a000, 0xc8a5b7ff, REGISTRY_LACNIC     }, // 200.165.160.0   - 200.165.183.255
+	{ 0xc8a5b800, 0xc8a5c7ff, REGISTRY_ARIN       }, // 200.165.184.0   - 200.165.199.255
+	{ 0xc8a5c800, 0xc8a5dfff, REGISTRY_LACNIC     }, // 200.165.200.0   - 200.165.223.255
 	{ 0xc8a5e000, 0xc8a5efff, REGISTRY_RIPENCC    }, // 200.165.224.0   - 200.165.239.255
-	{ 0xc8a5f000, 0xc8a9afff, REGISTRY_LACNIC     }, // 200.165.240.0   - 200.169.175.255
+	{ 0xc8a5f000, 0xc8a997ff, REGISTRY_LACNIC     }, // 200.165.240.0   - 200.169.151.255
+	{ 0xc8a99800, 0xc8a9a7ff, REGISTRY_ARIN       }, // 200.169.152.0   - 200.169.167.255
+	{ 0xc8a9a800, 0xc8a9afff, REGISTRY_LACNIC     }, // 200.169.168.0   - 200.169.175.255
 	{ 0xc8a9b000, 0xc8a9bfff, REGISTRY_RIPENCC    }, // 200.169.176.0   - 200.169.191.255
 	{ 0xc8a9c000, 0xc8b49fff, REGISTRY_LACNIC     }, // 200.169.192.0   - 200.180.159.255
 	{ 0xc8b4a000, 0xc8b4bfff, REGISTRY_RIPENCC    }, // 200.180.160.0   - 200.180.191.255
 	{ 0xc8b4c000, 0xc8b54fff, REGISTRY_LACNIC     }, // 200.180.192.0   - 200.181.79.255
 	{ 0xc8b55000, 0xc8b55fff, REGISTRY_RIPENCC    }, // 200.181.80.0    - 200.181.95.255
-	{ 0xc8b56000, 0xc8c2dfff, REGISTRY_LACNIC     }, // 200.181.96.0    - 200.194.223.255
-	{ 0xc8c2e800, 0xc8c2efff, REGISTRY_LACNIC     }, // 200.194.232.0   - 200.194.239.255
+	{ 0xc8b56000, 0xc8b58fff, REGISTRY_LACNIC     }, // 200.181.96.0    - 200.181.143.255
+	{ 0xc8b59000, 0xc8b59fff, REGISTRY_ARIN       }, // 200.181.144.0   - 200.181.159.255
+	{ 0xc8b5a000, 0xc8b5a7ff, REGISTRY_LACNIC     }, // 200.181.160.0   - 200.181.167.255
+	{ 0xc8b5a800, 0xc8b5b7ff, REGISTRY_ARIN       }, // 200.181.168.0   - 200.181.183.255
+	{ 0xc8b5b800, 0xc8b5bfff, REGISTRY_LACNIC     }, // 200.181.184.0   - 200.181.191.255
+	{ 0xc8b5c000, 0xc8b5c7ff, REGISTRY_ARIN       }, // 200.181.192.0   - 200.181.199.255
+	{ 0xc8b5c800, 0xc8b5cfff, REGISTRY_LACNIC     }, // 200.181.200.0   - 200.181.207.255
+	{ 0xc8b5d000, 0xc8b5d7ff, REGISTRY_ARIN       }, // 200.181.208.0   - 200.181.215.255
+	{ 0xc8b5d800, 0xc8c197ff, REGISTRY_LACNIC     }, // 200.181.216.0   - 200.193.151.255
+	{ 0xc8c19800, 0xc8c19fff, REGISTRY_ARIN       }, // 200.193.152.0   - 200.193.159.255
+	{ 0xc8c1a000, 0xc8c1a7ff, REGISTRY_LACNIC     }, // 200.193.160.0   - 200.193.167.255
+	{ 0xc8c1a800, 0xc8c1afff, REGISTRY_ARIN       }, // 200.193.168.0   - 200.193.175.255
+	{ 0xc8c1b000, 0xc8c1c7ff, REGISTRY_LACNIC     }, // 200.193.176.0   - 200.193.199.255
+	{ 0xc8c1c800, 0xc8c1cfff, REGISTRY_ARIN       }, // 200.193.200.0   - 200.193.207.255
+	{ 0xc8c1d000, 0xc8c2dfff, REGISTRY_LACNIC     }, // 200.193.208.0   - 200.194.223.255
+	{ 0xc8c2e400, 0xc8c2efff, REGISTRY_LACNIC     }, // 200.194.228.0   - 200.194.239.255
 	{ 0xc8c2f000, 0xc8c2f7ff, REGISTRY_ARIN       }, // 200.194.240.0   - 200.194.247.255
 	{ 0xc8c2f800, 0xc8c4ffff, REGISTRY_LACNIC     }, // 200.194.248.0   - 200.196.255.255
 	{ 0xc8c50000, 0xc8c5ffff, REGISTRY_RIPENCC    }, // 200.197.0.0     - 200.197.255.255
-	{ 0xc8c60000, 0xc8ca3fff, REGISTRY_LACNIC     }, // 200.198.0.0     - 200.202.63.255
-	{ 0xc8ca6000, 0xc8caffff, REGISTRY_LACNIC     }, // 200.202.96.0    - 200.202.255.255
+	{ 0xc8c60000, 0xc8ca53ff, REGISTRY_LACNIC     }, // 200.198.0.0     - 200.202.83.255
+	{ 0xc8ca5800, 0xc8caffff, REGISTRY_LACNIC     }, // 200.202.88.0    - 200.202.255.255
 	{ 0xc8cb0000, 0xc8cb0fff, REGISTRY_RIPENCC    }, // 200.203.0.0     - 200.203.15.255
-	{ 0xc8cb1000, 0xc8d95fff, REGISTRY_LACNIC     }, // 200.203.16.0    - 200.217.95.255
+	{ 0xc8cb1000, 0xc8cb17ff, REGISTRY_LACNIC     }, // 200.203.16.0    - 200.203.23.255
+	{ 0xc8cb1800, 0xc8cb27ff, REGISTRY_ARIN       }, // 200.203.24.0    - 200.203.39.255
+	{ 0xc8cb2800, 0xc8cb2fff, REGISTRY_LACNIC     }, // 200.203.40.0    - 200.203.47.255
+	{ 0xc8cb3000, 0xc8cb37ff, REGISTRY_ARIN       }, // 200.203.48.0    - 200.203.55.255
+	{ 0xc8cb3800, 0xc8cb47ff, REGISTRY_LACNIC     }, // 200.203.56.0    - 200.203.71.255
+	{ 0xc8cb4800, 0xc8cb57ff, REGISTRY_ARIN       }, // 200.203.72.0    - 200.203.87.255
+	{ 0xc8cb5800, 0xc8d827ff, REGISTRY_LACNIC     }, // 200.203.88.0    - 200.216.39.255
+	{ 0xc8d82800, 0xc8d82fff, REGISTRY_ARIN       }, // 200.216.40.0    - 200.216.47.255
+	{ 0xc8d83000, 0xc8d95fff, REGISTRY_LACNIC     }, // 200.216.48.0    - 200.217.95.255
 	{ 0xc8d96000, 0xc8d96fff, REGISTRY_APNIC      }, // 200.217.96.0    - 200.217.111.255
-	{ 0xc8d97000, 0xc8db3fff, REGISTRY_LACNIC     }, // 200.217.112.0   - 200.219.63.255
+	{ 0xc8d97000, 0xc8d977ff, REGISTRY_ARIN       }, // 200.217.112.0   - 200.217.119.255
+	{ 0xc8d97800, 0xc8db3fff, REGISTRY_LACNIC     }, // 200.217.120.0   - 200.219.63.255
 	{ 0xc8db4000, 0xc8db4fff, REGISTRY_APNIC      }, // 200.219.64.0    - 200.219.79.255
 	{ 0xc8db5000, 0xc8db5fff, REGISTRY_LACNIC     }, // 200.219.80.0    - 200.219.95.255
 	{ 0xc8db6000, 0xc8db7fff, REGISTRY_APNIC      }, // 200.219.96.0    - 200.219.127.255
-	{ 0xc8db8000, 0xc8db8dff, REGISTRY_LACNIC     }, // 200.219.128.0   - 200.219.141.255
-	{ 0xc8db8f00, 0xc8de9fff, REGISTRY_LACNIC     }, // 200.219.143.0   - 200.222.159.255
+	{ 0xc8db8000, 0xc8de9fff, REGISTRY_LACNIC     }, // 200.219.128.0   - 200.222.159.255
 	{ 0xc8dea000, 0xc8debfff, REGISTRY_APNIC      }, // 200.222.160.0   - 200.222.191.255
-	{ 0xc8dec000, 0xc8dedfff, REGISTRY_LACNIC     }, // 200.222.192.0   - 200.222.223.255
+	{ 0xc8dec000, 0xc8dec7ff, REGISTRY_ARIN       }, // 200.222.192.0   - 200.222.199.255
+	{ 0xc8dec800, 0xc8dedfff, REGISTRY_LACNIC     }, // 200.222.200.0   - 200.222.223.255
 	{ 0xc8dee000, 0xc8deefff, REGISTRY_APNIC      }, // 200.222.224.0   - 200.222.239.255
-	{ 0xc8def000, 0xc8dfffff, REGISTRY_LACNIC     }, // 200.222.240.0   - 200.223.255.255
+	{ 0xc8def000, 0xc8def7ff, REGISTRY_LACNIC     }, // 200.222.240.0   - 200.222.247.255
+	{ 0xc8def800, 0xc8deffff, REGISTRY_ARIN       }, // 200.222.248.0   - 200.222.255.255
+	{ 0xc8df0000, 0xc8dfffff, REGISTRY_LACNIC     }, // 200.223.0.0     - 200.223.255.255
 	{ 0xc8e00000, 0xc8e0ffff, REGISTRY_RIPENCC    }, // 200.224.0.0     - 200.224.255.255
 	{ 0xc8e10000, 0xc8e11fff, REGISTRY_LACNIC     }, // 200.225.0.0     - 200.225.31.255
 	{ 0xc8e12000, 0xc8e12fff, REGISTRY_ARIN       }, // 200.225.32.0    - 200.225.47.255
@@ -26078,15 +26904,25 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc8e30000, 0xc8e50fff, REGISTRY_LACNIC     }, // 200.227.0.0     - 200.229.15.255
 	{ 0xc8e51000, 0xc8e51fff, REGISTRY_ARIN       }, // 200.229.16.0    - 200.229.31.255
 	{ 0xc8e52000, 0xc8e587ff, REGISTRY_LACNIC     }, // 200.229.32.0    - 200.229.135.255
-	{ 0xc8e59000, 0xc8ea0fff, REGISTRY_LACNIC     }, // 200.229.144.0   - 200.234.15.255
+	{ 0xc8e59000, 0xc8ea07ff, REGISTRY_LACNIC     }, // 200.229.144.0   - 200.234.7.255
+	{ 0xc8ea0800, 0xc8ea0fff, REGISTRY_ARIN       }, // 200.234.8.0     - 200.234.15.255
 	{ 0xc8ea1000, 0xc8ea1fff, REGISTRY_APNIC      }, // 200.234.16.0    - 200.234.31.255
-	{ 0xc8ea2000, 0xc8ea3fff, REGISTRY_RIPENCC    }, // 200.234.32.0    - 200.234.63.255
-	{ 0xc8ea4000, 0xc8ea7fff, REGISTRY_ARIN       }, // 200.234.64.0    - 200.234.127.255
+	{ 0xc8ea2000, 0xc8ea7fff, REGISTRY_RIPENCC    }, // 200.234.32.0    - 200.234.127.255
 	{ 0xc8ea8000, 0xc8eadfff, REGISTRY_LACNIC     }, // 200.234.128.0   - 200.234.223.255
 	{ 0xc8eae000, 0xc8eaefff, REGISTRY_RIPENCC    }, // 200.234.224.0   - 200.234.239.255
 	{ 0xc8eaf000, 0xc8efffff, REGISTRY_LACNIC     }, // 200.234.240.0   - 200.239.255.255
 	{ 0xc8f00000, 0xc8f0dfff, REGISTRY_RIPENCC    }, // 200.240.0.0     - 200.240.223.255
-	{ 0xc8f0e000, 0xc902dfff, REGISTRY_LACNIC     }, // 200.240.224.0   - 201.2.223.255
+	{ 0xc8f0e000, 0xc9021fff, REGISTRY_LACNIC     }, // 200.240.224.0   - 201.2.31.255
+	{ 0xc9022000, 0xc90227ff, REGISTRY_ARIN       }, // 201.2.32.0      - 201.2.39.255
+	{ 0xc9022800, 0xc9022fff, REGISTRY_LACNIC     }, // 201.2.40.0      - 201.2.47.255
+	{ 0xc9023000, 0xc90237ff, REGISTRY_ARIN       }, // 201.2.48.0      - 201.2.55.255
+	{ 0xc9023800, 0xc90257ff, REGISTRY_LACNIC     }, // 201.2.56.0      - 201.2.87.255
+	{ 0xc9025800, 0xc9025fff, REGISTRY_ARIN       }, // 201.2.88.0      - 201.2.95.255
+	{ 0xc9026000, 0xc9029fff, REGISTRY_LACNIC     }, // 201.2.96.0      - 201.2.159.255
+	{ 0xc902a000, 0xc902a7ff, REGISTRY_ARIN       }, // 201.2.160.0     - 201.2.167.255
+	{ 0xc902a800, 0xc902afff, REGISTRY_LACNIC     }, // 201.2.168.0     - 201.2.175.255
+	{ 0xc902b000, 0xc902b7ff, REGISTRY_ARIN       }, // 201.2.176.0     - 201.2.183.255
+	{ 0xc902b800, 0xc902dfff, REGISTRY_LACNIC     }, // 201.2.184.0     - 201.2.223.255
 	{ 0xc902e000, 0xc902efff, REGISTRY_RIPENCC    }, // 201.2.224.0     - 201.2.239.255
 	{ 0xc902f000, 0xc9036fff, REGISTRY_LACNIC     }, // 201.2.240.0     - 201.3.111.255
 	{ 0xc9037000, 0xc9037fff, REGISTRY_RIPENCC    }, // 201.3.112.0     - 201.3.127.255
@@ -26098,30 +26934,70 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc9046000, 0xc9047fff, REGISTRY_RIPENCC    }, // 201.4.96.0      - 201.4.127.255
 	{ 0xc9048000, 0xc904ffff, REGISTRY_ARIN       }, // 201.4.128.0     - 201.4.255.255
 	{ 0xc9050000, 0xc905ffff, REGISTRY_APNIC      }, // 201.5.0.0       - 201.5.255.255
-	{ 0xc9060000, 0xc9070fff, REGISTRY_LACNIC     }, // 201.6.0.0       - 201.7.15.255
+	{ 0xc9060000, 0xc906ffff, REGISTRY_LACNIC     }, // 201.6.0.0       - 201.6.255.255
+	{ 0xc9070000, 0xc90707ff, REGISTRY_ARIN       }, // 201.7.0.0       - 201.7.7.255
+	{ 0xc9070800, 0xc9070fff, REGISTRY_LACNIC     }, // 201.7.8.0       - 201.7.15.255
 	{ 0xc9071000, 0xc9073fff, REGISTRY_RIPENCC    }, // 201.7.16.0      - 201.7.63.255
 	{ 0xc9074000, 0xc907ffff, REGISTRY_LACNIC     }, // 201.7.64.0      - 201.7.255.255
-	{ 0xc9080000, 0xc9082fff, REGISTRY_ARIN       }, // 201.8.0.0       - 201.8.47.255
-	{ 0xc9083000, 0xc9083fff, REGISTRY_LACNIC     }, // 201.8.48.0      - 201.8.63.255
+	{ 0xc9080000, 0xc90827ff, REGISTRY_ARIN       }, // 201.8.0.0       - 201.8.39.255
+	{ 0xc9082800, 0xc9082fff, REGISTRY_RIPENCC    }, // 201.8.40.0      - 201.8.47.255
+	{ 0xc9083000, 0xc90837ff, REGISTRY_LACNIC     }, // 201.8.48.0      - 201.8.55.255
+	{ 0xc9083800, 0xc9083fff, REGISTRY_ARIN       }, // 201.8.56.0      - 201.8.63.255
 	{ 0xc9084000, 0xc9087fff, REGISTRY_RIPENCC    }, // 201.8.64.0      - 201.8.127.255
 	{ 0xc9088000, 0xc909ffff, REGISTRY_ARIN       }, // 201.8.128.0     - 201.9.255.255
-	{ 0xc90a0000, 0xc90a3fff, REGISTRY_LACNIC     }, // 201.10.0.0      - 201.10.63.255
+	{ 0xc90a0000, 0xc90a1fff, REGISTRY_LACNIC     }, // 201.10.0.0      - 201.10.31.255
+	{ 0xc90a2000, 0xc90a27ff, REGISTRY_ARIN       }, // 201.10.32.0     - 201.10.39.255
+	{ 0xc90a2800, 0xc90a37ff, REGISTRY_LACNIC     }, // 201.10.40.0     - 201.10.55.255
+	{ 0xc90a3800, 0xc90a3fff, REGISTRY_ARIN       }, // 201.10.56.0     - 201.10.63.255
 	{ 0xc90a4000, 0xc90a5fff, REGISTRY_RIPENCC    }, // 201.10.64.0     - 201.10.95.255
-	{ 0xc90a6000, 0xc90bdfff, REGISTRY_LACNIC     }, // 201.10.96.0     - 201.11.223.255
+	{ 0xc90a6000, 0xc90aa7ff, REGISTRY_LACNIC     }, // 201.10.96.0     - 201.10.167.255
+	{ 0xc90aa800, 0xc90aafff, REGISTRY_ARIN       }, // 201.10.168.0    - 201.10.175.255
+	{ 0xc90ab000, 0xc90b0fff, REGISTRY_LACNIC     }, // 201.10.176.0    - 201.11.15.255
+	{ 0xc90b1000, 0xc90b17ff, REGISTRY_ARIN       }, // 201.11.16.0     - 201.11.23.255
+	{ 0xc90b1800, 0xc90b2fff, REGISTRY_LACNIC     }, // 201.11.24.0     - 201.11.47.255
+	{ 0xc90b3000, 0xc90b37ff, REGISTRY_ARIN       }, // 201.11.48.0     - 201.11.55.255
+	{ 0xc90b3800, 0xc90b9fff, REGISTRY_LACNIC     }, // 201.11.56.0     - 201.11.159.255
+	{ 0xc90ba000, 0xc90ba7ff, REGISTRY_ARIN       }, // 201.11.160.0    - 201.11.167.255
+	{ 0xc90ba800, 0xc90bb7ff, REGISTRY_LACNIC     }, // 201.11.168.0    - 201.11.183.255
+	{ 0xc90bb800, 0xc90bbfff, REGISTRY_ARIN       }, // 201.11.184.0    - 201.11.191.255
+	{ 0xc90bc000, 0xc90bdfff, REGISTRY_LACNIC     }, // 201.11.192.0    - 201.11.223.255
 	{ 0xc90be000, 0xc90befff, REGISTRY_RIPENCC    }, // 201.11.224.0    - 201.11.239.255
-	{ 0xc90bf000, 0xc90ecfff, REGISTRY_LACNIC     }, // 201.11.240.0    - 201.14.207.255
+	{ 0xc90bf000, 0xc90bf7ff, REGISTRY_ARIN       }, // 201.11.240.0    - 201.11.247.255
+	{ 0xc90bf800, 0xc90dffff, REGISTRY_LACNIC     }, // 201.11.248.0    - 201.13.255.255
+	{ 0xc90e0000, 0xc90e1fff, REGISTRY_ARIN       }, // 201.14.0.0      - 201.14.31.255
+	{ 0xc90e2000, 0xc90e2fff, REGISTRY_LACNIC     }, // 201.14.32.0     - 201.14.47.255
+	{ 0xc90e3000, 0xc90e37ff, REGISTRY_ARIN       }, // 201.14.48.0     - 201.14.55.255
+	{ 0xc90e3800, 0xc90e47ff, REGISTRY_LACNIC     }, // 201.14.56.0     - 201.14.71.255
+	{ 0xc90e4800, 0xc90e5fff, REGISTRY_ARIN       }, // 201.14.72.0     - 201.14.95.255
+	{ 0xc90e6000, 0xc90ec7ff, REGISTRY_LACNIC     }, // 201.14.96.0     - 201.14.199.255
+	{ 0xc90ec800, 0xc90ecfff, REGISTRY_ARIN       }, // 201.14.200.0    - 201.14.207.255
 	{ 0xc90ed000, 0xc90effff, REGISTRY_RIPENCC    }, // 201.14.208.0    - 201.14.255.255
-	{ 0xc90f0000, 0xc90f7fff, REGISTRY_LACNIC     }, // 201.15.0.0      - 201.15.127.255
+	{ 0xc90f0000, 0xc90f0fff, REGISTRY_ARIN       }, // 201.15.0.0      - 201.15.15.255
+	{ 0xc90f1000, 0xc90f17ff, REGISTRY_LACNIC     }, // 201.15.16.0     - 201.15.23.255
+	{ 0xc90f1800, 0xc90f27ff, REGISTRY_ARIN       }, // 201.15.24.0     - 201.15.39.255
+	{ 0xc90f2800, 0xc90f2fff, REGISTRY_LACNIC     }, // 201.15.40.0     - 201.15.47.255
+	{ 0xc90f3000, 0xc90f37ff, REGISTRY_ARIN       }, // 201.15.48.0     - 201.15.55.255
+	{ 0xc90f3800, 0xc90f3fff, REGISTRY_LACNIC     }, // 201.15.56.0     - 201.15.63.255
+	{ 0xc90f4000, 0xc90f47ff, REGISTRY_ARIN       }, // 201.15.64.0     - 201.15.71.255
+	{ 0xc90f4800, 0xc90f7fff, REGISTRY_LACNIC     }, // 201.15.72.0     - 201.15.127.255
 	{ 0xc90f8000, 0xc90f8fff, REGISTRY_APNIC      }, // 201.15.128.0    - 201.15.143.255
 	{ 0xc90f9000, 0xc90f9fff, REGISTRY_LACNIC     }, // 201.15.144.0    - 201.15.159.255
 	{ 0xc90fa000, 0xc90fafff, REGISTRY_APNIC      }, // 201.15.160.0    - 201.15.175.255
-	{ 0xc90fb000, 0xc90fcfff, REGISTRY_LACNIC     }, // 201.15.176.0    - 201.15.207.255
+	{ 0xc90fb000, 0xc90fb7ff, REGISTRY_LACNIC     }, // 201.15.176.0    - 201.15.183.255
+	{ 0xc90fb800, 0xc90fbfff, REGISTRY_ARIN       }, // 201.15.184.0    - 201.15.191.255
+	{ 0xc90fc000, 0xc90fcfff, REGISTRY_LACNIC     }, // 201.15.192.0    - 201.15.207.255
 	{ 0xc90fd000, 0xc90fdfff, REGISTRY_APNIC      }, // 201.15.208.0    - 201.15.223.255
-	{ 0xc90fe000, 0xc912bfff, REGISTRY_LACNIC     }, // 201.15.224.0    - 201.18.191.255
+	{ 0xc90fe000, 0xc90fefff, REGISTRY_LACNIC     }, // 201.15.224.0    - 201.15.239.255
+	{ 0xc90ff000, 0xc90ff7ff, REGISTRY_ARIN       }, // 201.15.240.0    - 201.15.247.255
+	{ 0xc90ff800, 0xc912afff, REGISTRY_LACNIC     }, // 201.15.248.0    - 201.18.175.255
+	{ 0xc912b000, 0xc912b7ff, REGISTRY_ARIN       }, // 201.18.176.0    - 201.18.183.255
+	{ 0xc912b800, 0xc912bfff, REGISTRY_LACNIC     }, // 201.18.184.0    - 201.18.191.255
 	{ 0xc912c000, 0xc912dfff, REGISTRY_RIPENCC    }, // 201.18.192.0    - 201.18.223.255
 	{ 0xc912e000, 0xc912ffff, REGISTRY_LACNIC     }, // 201.18.224.0    - 201.18.255.255
 	{ 0xc9130000, 0xc913ffff, REGISTRY_ARIN       }, // 201.19.0.0      - 201.19.255.255
-	{ 0xc9140000, 0xc9182fff, REGISTRY_LACNIC     }, // 201.20.0.0      - 201.24.47.255
+	{ 0xc9140000, 0xc91807ff, REGISTRY_LACNIC     }, // 201.20.0.0      - 201.24.7.255
+	{ 0xc9180800, 0xc91817ff, REGISTRY_ARIN       }, // 201.24.8.0      - 201.24.23.255
+	{ 0xc9181800, 0xc9182fff, REGISTRY_LACNIC     }, // 201.24.24.0     - 201.24.47.255
 	{ 0xc9183000, 0xc9183fff, REGISTRY_RIPENCC    }, // 201.24.48.0     - 201.24.63.255
 	{ 0xc9184000, 0xc9186fff, REGISTRY_LACNIC     }, // 201.24.64.0     - 201.24.111.255
 	{ 0xc9187000, 0xc9187fff, REGISTRY_RIPENCC    }, // 201.24.112.0    - 201.24.127.255
@@ -26129,25 +27005,90 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc918a000, 0xc918cfff, REGISTRY_RIPENCC    }, // 201.24.160.0    - 201.24.207.255
 	{ 0xc918d000, 0xc918dfff, REGISTRY_LACNIC     }, // 201.24.208.0    - 201.24.223.255
 	{ 0xc918e000, 0xc918efff, REGISTRY_RIPENCC    }, // 201.24.224.0    - 201.24.239.255
-	{ 0xc918f000, 0xc9199fff, REGISTRY_LACNIC     }, // 201.24.240.0    - 201.25.159.255
+	{ 0xc918f000, 0xc918ffff, REGISTRY_LACNIC     }, // 201.24.240.0    - 201.24.255.255
+	{ 0xc9190000, 0xc91907ff, REGISTRY_ARIN       }, // 201.25.0.0      - 201.25.7.255
+	{ 0xc9190800, 0xc9190fff, REGISTRY_LACNIC     }, // 201.25.8.0      - 201.25.15.255
+	{ 0xc9191000, 0xc91917ff, REGISTRY_ARIN       }, // 201.25.16.0     - 201.25.23.255
+	{ 0xc9191800, 0xc91927ff, REGISTRY_LACNIC     }, // 201.25.24.0     - 201.25.39.255
+	{ 0xc9192800, 0xc9192fff, REGISTRY_ARIN       }, // 201.25.40.0     - 201.25.47.255
+	{ 0xc9193000, 0xc9194fff, REGISTRY_LACNIC     }, // 201.25.48.0     - 201.25.79.255
+	{ 0xc9195000, 0xc91957ff, REGISTRY_ARIN       }, // 201.25.80.0     - 201.25.87.255
+	{ 0xc9195800, 0xc91987ff, REGISTRY_LACNIC     }, // 201.25.88.0     - 201.25.135.255
+	{ 0xc9198800, 0xc9198fff, REGISTRY_ARIN       }, // 201.25.136.0    - 201.25.143.255
+	{ 0xc9199000, 0xc9199fff, REGISTRY_LACNIC     }, // 201.25.144.0    - 201.25.159.255
 	{ 0xc919a000, 0xc919bfff, REGISTRY_RIPENCC    }, // 201.25.160.0    - 201.25.191.255
-	{ 0xc919c000, 0xc91cffff, REGISTRY_LACNIC     }, // 201.25.192.0    - 201.28.255.255
+	{ 0xc919c000, 0xc919c7ff, REGISTRY_LACNIC     }, // 201.25.192.0    - 201.25.199.255
+	{ 0xc919c800, 0xc919cfff, REGISTRY_ARIN       }, // 201.25.200.0    - 201.25.207.255
+	{ 0xc919d000, 0xc919d7ff, REGISTRY_LACNIC     }, // 201.25.208.0    - 201.25.215.255
+	{ 0xc919d800, 0xc919dfff, REGISTRY_ARIN       }, // 201.25.216.0    - 201.25.223.255
+	{ 0xc919e000, 0xc91cffff, REGISTRY_LACNIC     }, // 201.25.224.0    - 201.28.255.255
 	{ 0xc91d0000, 0xc91dffff, REGISTRY_ARIN       }, // 201.29.0.0      - 201.29.255.255
-	{ 0xc91e0000, 0xc9207fff, REGISTRY_LACNIC     }, // 201.30.0.0      - 201.32.127.255
+	{ 0xc91e0000, 0xc91fffff, REGISTRY_LACNIC     }, // 201.30.0.0      - 201.31.255.255
+	{ 0xc9200000, 0xc9200fff, REGISTRY_ARIN       }, // 201.32.0.0      - 201.32.15.255
+	{ 0xc9201000, 0xc92067ff, REGISTRY_LACNIC     }, // 201.32.16.0     - 201.32.103.255
+	{ 0xc9206800, 0xc9206fff, REGISTRY_ARIN       }, // 201.32.104.0    - 201.32.111.255
+	{ 0xc9207000, 0xc9207fff, REGISTRY_LACNIC     }, // 201.32.112.0    - 201.32.127.255
 	{ 0xc9208000, 0xc9209fff, REGISTRY_ARIN       }, // 201.32.128.0    - 201.32.159.255
-	{ 0xc920a000, 0xc9227fff, REGISTRY_LACNIC     }, // 201.32.160.0    - 201.34.127.255
+	{ 0xc920a000, 0xc9220fff, REGISTRY_LACNIC     }, // 201.32.160.0    - 201.34.15.255
+	{ 0xc9221000, 0xc9221fff, REGISTRY_ARIN       }, // 201.34.16.0     - 201.34.31.255
+	{ 0xc9222000, 0xc92227ff, REGISTRY_LACNIC     }, // 201.34.32.0     - 201.34.39.255
+	{ 0xc9222800, 0xc9222fff, REGISTRY_ARIN       }, // 201.34.40.0     - 201.34.47.255
+	{ 0xc9223000, 0xc9223fff, REGISTRY_LACNIC     }, // 201.34.48.0     - 201.34.63.255
+	{ 0xc9224000, 0xc92247ff, REGISTRY_ARIN       }, // 201.34.64.0     - 201.34.71.255
+	{ 0xc9224800, 0xc9224fff, REGISTRY_LACNIC     }, // 201.34.72.0     - 201.34.79.255
+	{ 0xc9225000, 0xc9225fff, REGISTRY_ARIN       }, // 201.34.80.0     - 201.34.95.255
+	{ 0xc9226000, 0xc9226fff, REGISTRY_LACNIC     }, // 201.34.96.0     - 201.34.111.255
+	{ 0xc9227000, 0xc92277ff, REGISTRY_ARIN       }, // 201.34.112.0    - 201.34.119.255
+	{ 0xc9227800, 0xc9227fff, REGISTRY_LACNIC     }, // 201.34.120.0    - 201.34.127.255
 	{ 0xc9228000, 0xc9229fff, REGISTRY_RIPENCC    }, // 201.34.128.0    - 201.34.159.255
-	{ 0xc922a000, 0xc92e6fff, REGISTRY_LACNIC     }, // 201.34.160.0    - 201.46.111.255
+	{ 0xc922a000, 0xc922cfff, REGISTRY_LACNIC     }, // 201.34.160.0    - 201.34.207.255
+	{ 0xc922d000, 0xc922dfff, REGISTRY_ARIN       }, // 201.34.208.0    - 201.34.223.255
+	{ 0xc922e000, 0xc922efff, REGISTRY_LACNIC     }, // 201.34.224.0    - 201.34.239.255
+	{ 0xc922f000, 0xc922f7ff, REGISTRY_ARIN       }, // 201.34.240.0    - 201.34.247.255
+	{ 0xc922f800, 0xc922ffff, REGISTRY_LACNIC     }, // 201.34.248.0    - 201.34.255.255
+	{ 0xc9230000, 0xc9230fff, REGISTRY_ARIN       }, // 201.35.0.0      - 201.35.15.255
+	{ 0xc9231000, 0xc9232fff, REGISTRY_LACNIC     }, // 201.35.16.0     - 201.35.47.255
+	{ 0xc9233000, 0xc92337ff, REGISTRY_ARIN       }, // 201.35.48.0     - 201.35.55.255
+	{ 0xc9233800, 0xc92347ff, REGISTRY_LACNIC     }, // 201.35.56.0     - 201.35.71.255
+	{ 0xc9234800, 0xc9234fff, REGISTRY_ARIN       }, // 201.35.72.0     - 201.35.79.255
+	{ 0xc9235000, 0xc92357ff, REGISTRY_LACNIC     }, // 201.35.80.0     - 201.35.87.255
+	{ 0xc9235800, 0xc9235fff, REGISTRY_ARIN       }, // 201.35.88.0     - 201.35.95.255
+	{ 0xc9236000, 0xc9237fff, REGISTRY_LACNIC     }, // 201.35.96.0     - 201.35.127.255
+	{ 0xc9238000, 0xc9238fff, REGISTRY_ARIN       }, // 201.35.128.0    - 201.35.143.255
+	{ 0xc9239000, 0xc92397ff, REGISTRY_LACNIC     }, // 201.35.144.0    - 201.35.151.255
+	{ 0xc9239800, 0xc9239fff, REGISTRY_ARIN       }, // 201.35.152.0    - 201.35.159.255
+	{ 0xc923a000, 0xc923afff, REGISTRY_LACNIC     }, // 201.35.160.0    - 201.35.175.255
+	{ 0xc923b000, 0xc923bfff, REGISTRY_ARIN       }, // 201.35.176.0    - 201.35.191.255
+	{ 0xc923c000, 0xc92847ff, REGISTRY_LACNIC     }, // 201.35.192.0    - 201.40.71.255
+	{ 0xc9284800, 0xc9284fff, REGISTRY_ARIN       }, // 201.40.72.0     - 201.40.79.255
+	{ 0xc9285000, 0xc9287fff, REGISTRY_LACNIC     }, // 201.40.80.0     - 201.40.127.255
+	{ 0xc9288000, 0xc92897ff, REGISTRY_ARIN       }, // 201.40.128.0    - 201.40.151.255
+	{ 0xc9289800, 0xc928a7ff, REGISTRY_LACNIC     }, // 201.40.152.0    - 201.40.167.255
+	{ 0xc928a800, 0xc928afff, REGISTRY_ARIN       }, // 201.40.168.0    - 201.40.175.255
+	{ 0xc928b000, 0xc928bfff, REGISTRY_LACNIC     }, // 201.40.176.0    - 201.40.191.255
+	{ 0xc928c000, 0xc928dfff, REGISTRY_ARIN       }, // 201.40.192.0    - 201.40.223.255
+	{ 0xc928e000, 0xc928ffff, REGISTRY_LACNIC     }, // 201.40.224.0    - 201.40.255.255
+	{ 0xc9290000, 0xc9290fff, REGISTRY_ARIN       }, // 201.41.0.0      - 201.41.15.255
+	{ 0xc9291000, 0xc92957ff, REGISTRY_LACNIC     }, // 201.41.16.0     - 201.41.87.255
+	{ 0xc9295800, 0xc9295fff, REGISTRY_ARIN       }, // 201.41.88.0     - 201.41.95.255
+	{ 0xc9296000, 0xc92977ff, REGISTRY_LACNIC     }, // 201.41.96.0     - 201.41.119.255
+	{ 0xc9297800, 0xc9297fff, REGISTRY_ARIN       }, // 201.41.120.0    - 201.41.127.255
+	{ 0xc9298000, 0xc929a7ff, REGISTRY_LACNIC     }, // 201.41.128.0    - 201.41.167.255
+	{ 0xc929a800, 0xc929b7ff, REGISTRY_ARIN       }, // 201.41.168.0    - 201.41.183.255
+	{ 0xc929b800, 0xc92e6fff, REGISTRY_LACNIC     }, // 201.41.184.0    - 201.46.111.255
 	{ 0xc92e7000, 0xc92e71ff, REGISTRY_RIPENCC    }, // 201.46.112.0    - 201.46.113.255
 	{ 0xc92e7200, 0xc931bbff, REGISTRY_LACNIC     }, // 201.46.114.0    - 201.49.187.255
 	{ 0xc931bc00, 0xc931bfff, REGISTRY_RIPENCC    }, // 201.49.188.0    - 201.49.191.255
 	{ 0xc931c000, 0xc931ffff, REGISTRY_LACNIC     }, // 201.49.192.0    - 201.49.255.255
 	{ 0xc9320000, 0xc9323fff, REGISTRY_RIPENCC    }, // 201.50.0.0      - 201.50.63.255
-	{ 0xc9324000, 0xc9325fff, REGISTRY_LACNIC     }, // 201.50.64.0     - 201.50.95.255
+	{ 0xc9324000, 0xc9324fff, REGISTRY_ARIN       }, // 201.50.64.0     - 201.50.79.255
+	{ 0xc9325000, 0xc93257ff, REGISTRY_LACNIC     }, // 201.50.80.0     - 201.50.87.255
+	{ 0xc9325800, 0xc9325fff, REGISTRY_ARIN       }, // 201.50.88.0     - 201.50.95.255
 	{ 0xc9326000, 0xc9327fff, REGISTRY_RIPENCC    }, // 201.50.96.0     - 201.50.127.255
 	{ 0xc9328000, 0xc932ffff, REGISTRY_ARIN       }, // 201.50.128.0    - 201.50.255.255
 	{ 0xc9330000, 0xc9331fff, REGISTRY_RIPENCC    }, // 201.51.0.0      - 201.51.31.255
-	{ 0xc9332000, 0xc9333fff, REGISTRY_LACNIC     }, // 201.51.32.0     - 201.51.63.255
+	{ 0xc9332000, 0xc93327ff, REGISTRY_LACNIC     }, // 201.51.32.0     - 201.51.39.255
+	{ 0xc9332800, 0xc9333fff, REGISTRY_ARIN       }, // 201.51.40.0     - 201.51.63.255
 	{ 0xc9334000, 0xc9337fff, REGISTRY_RIPENCC    }, // 201.51.64.0     - 201.51.127.255
 	{ 0xc9338000, 0xc933ffff, REGISTRY_ARIN       }, // 201.51.128.0    - 201.51.255.255
 	{ 0xc9340000, 0xc939ffff, REGISTRY_LACNIC     }, // 201.52.0.0      - 201.57.255.255
@@ -26156,9 +27097,34 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc93a6000, 0xc93abfff, REGISTRY_RIPENCC    }, // 201.58.96.0     - 201.58.191.255
 	{ 0xc93ac000, 0xc93adfff, REGISTRY_LACNIC     }, // 201.58.192.0    - 201.58.223.255
 	{ 0xc93ae000, 0xc93affff, REGISTRY_RIPENCC    }, // 201.58.224.0    - 201.58.255.255
-	{ 0xc93b0000, 0xc942ffff, REGISTRY_LACNIC     }, // 201.59.0.0      - 201.66.255.255
+	{ 0xc93b0000, 0xc93b2fff, REGISTRY_LACNIC     }, // 201.59.0.0      - 201.59.47.255
+	{ 0xc93b3000, 0xc93b37ff, REGISTRY_ARIN       }, // 201.59.48.0     - 201.59.55.255
+	{ 0xc93b3800, 0xc941ffff, REGISTRY_LACNIC     }, // 201.59.56.0     - 201.65.255.255
+	{ 0xc9420000, 0xc94207ff, REGISTRY_ARIN       }, // 201.66.0.0      - 201.66.7.255
+	{ 0xc9420800, 0xc9420fff, REGISTRY_LACNIC     }, // 201.66.8.0      - 201.66.15.255
+	{ 0xc9421000, 0xc9422fff, REGISTRY_ARIN       }, // 201.66.16.0     - 201.66.47.255
+	{ 0xc9423000, 0xc94237ff, REGISTRY_LACNIC     }, // 201.66.48.0     - 201.66.55.255
+	{ 0xc9423800, 0xc94247ff, REGISTRY_ARIN       }, // 201.66.56.0     - 201.66.71.255
+	{ 0xc9424800, 0xc9424fff, REGISTRY_LACNIC     }, // 201.66.72.0     - 201.66.79.255
+	{ 0xc9425000, 0xc9425fff, REGISTRY_ARIN       }, // 201.66.80.0     - 201.66.95.255
+	{ 0xc9426000, 0xc9427fff, REGISTRY_LACNIC     }, // 201.66.96.0     - 201.66.127.255
+	{ 0xc9428000, 0xc94287ff, REGISTRY_ARIN       }, // 201.66.128.0    - 201.66.135.255
+	{ 0xc9428800, 0xc9428fff, REGISTRY_LACNIC     }, // 201.66.136.0    - 201.66.143.255
+	{ 0xc9429000, 0xc94297ff, REGISTRY_ARIN       }, // 201.66.144.0    - 201.66.151.255
+	{ 0xc9429800, 0xc942afff, REGISTRY_LACNIC     }, // 201.66.152.0    - 201.66.175.255
+	{ 0xc942b000, 0xc942bfff, REGISTRY_ARIN       }, // 201.66.176.0    - 201.66.191.255
+	{ 0xc942c000, 0xc942c7ff, REGISTRY_LACNIC     }, // 201.66.192.0    - 201.66.199.255
+	{ 0xc942c800, 0xc942dfff, REGISTRY_ARIN       }, // 201.66.200.0    - 201.66.223.255
+	{ 0xc942e000, 0xc942ffff, REGISTRY_LACNIC     }, // 201.66.224.0    - 201.66.255.255
 	{ 0xc9430000, 0xc9431fff, REGISTRY_RIPENCC    }, // 201.67.0.0      - 201.67.31.255
-	{ 0xc9432000, 0xc9439fff, REGISTRY_LACNIC     }, // 201.67.32.0     - 201.67.159.255
+	{ 0xc9432000, 0xc94327ff, REGISTRY_ARIN       }, // 201.67.32.0     - 201.67.39.255
+	{ 0xc9432800, 0xc9432fff, REGISTRY_LACNIC     }, // 201.67.40.0     - 201.67.47.255
+	{ 0xc9433000, 0xc94347ff, REGISTRY_ARIN       }, // 201.67.48.0     - 201.67.71.255
+	{ 0xc9434800, 0xc9434fff, REGISTRY_LACNIC     }, // 201.67.72.0     - 201.67.79.255
+	{ 0xc9435000, 0xc9435fff, REGISTRY_ARIN       }, // 201.67.80.0     - 201.67.95.255
+	{ 0xc9436000, 0xc94377ff, REGISTRY_LACNIC     }, // 201.67.96.0     - 201.67.119.255
+	{ 0xc9437800, 0xc9437fff, REGISTRY_ARIN       }, // 201.67.120.0    - 201.67.127.255
+	{ 0xc9438000, 0xc9439fff, REGISTRY_LACNIC     }, // 201.67.128.0    - 201.67.159.255
 	{ 0xc943a000, 0xc943bfff, REGISTRY_RIPENCC    }, // 201.67.160.0    - 201.67.191.255
 	{ 0xc943c000, 0xc94d1fff, REGISTRY_LACNIC     }, // 201.67.192.0    - 201.77.31.255
 	{ 0xc94d2000, 0xc94d2fff, REGISTRY_APNIC      }, // 201.77.32.0     - 201.77.47.255
@@ -26166,7 +27132,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc94d4000, 0xc94dffff, REGISTRY_LACNIC     }, // 201.77.64.0     - 201.77.255.255
 	{ 0xc94e0000, 0xc94e7fff, REGISTRY_ARIN       }, // 201.78.0.0      - 201.78.127.255
 	{ 0xc94e8000, 0xc94e9fff, REGISTRY_RIPENCC    }, // 201.78.128.0    - 201.78.159.255
-	{ 0xc94ea000, 0xc94edfff, REGISTRY_LACNIC     }, // 201.78.160.0    - 201.78.223.255
+	{ 0xc94ea000, 0xc94ea7ff, REGISTRY_LACNIC     }, // 201.78.160.0    - 201.78.167.255
+	{ 0xc94ea800, 0xc94ec7ff, REGISTRY_ARIN       }, // 201.78.168.0    - 201.78.199.255
+	{ 0xc94ec800, 0xc94edfff, REGISTRY_LACNIC     }, // 201.78.200.0    - 201.78.223.255
 	{ 0xc94ee000, 0xc94fffff, REGISTRY_ARIN       }, // 201.78.224.0    - 201.79.255.255
 	{ 0xc9500000, 0xc9597fff, REGISTRY_LACNIC     }, // 201.80.0.0      - 201.89.127.255
 	{ 0xc9598000, 0xc9599fff, REGISTRY_ARIN       }, // 201.89.128.0    - 201.89.159.255
@@ -26174,9 +27142,12 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xc95e0000, 0xc95e7fff, REGISTRY_ARIN       }, // 201.94.0.0      - 201.94.127.255
 	{ 0xc95e8000, 0xc994a7ff, REGISTRY_LACNIC     }, // 201.94.128.0    - 201.148.167.255
 	{ 0xc994a800, 0xc994abff, REGISTRY_RIPENCC    }, // 201.148.168.0   - 201.148.171.255
-	{ 0xc994ac00, 0xc99f46ff, REGISTRY_LACNIC     }, // 201.148.172.0   - 201.159.70.255
+	{ 0xc994ac00, 0xc9963bff, REGISTRY_LACNIC     }, // 201.148.172.0   - 201.150.59.255
+	{ 0xc9964000, 0xc99f46ff, REGISTRY_LACNIC     }, // 201.150.64.0    - 201.159.70.255
 	{ 0xc99f4700, 0xc99f47ff, REGISTRY_ARIN       }, // 201.159.71.0    - 201.159.71.255
-	{ 0xc99f4800, 0xc9ffffff, REGISTRY_LACNIC     }, // 201.159.72.0    - 201.255.255.255
+	{ 0xc99f4800, 0xc9da7fff, REGISTRY_LACNIC     }, // 201.159.72.0    - 201.218.127.255
+	{ 0xc9da8000, 0xc9da9fff, REGISTRY_RIPENCC    }, // 201.218.128.0   - 201.218.159.255
+	{ 0xc9daa000, 0xc9ffffff, REGISTRY_LACNIC     }, // 201.218.160.0   - 201.255.255.255
 	{ 0xca000000, 0xca003fff, REGISTRY_APNIC      }, // 202.0.0.0       - 202.0.63.255
 	{ 0xca004100, 0xca0046ff, REGISTRY_APNIC      }, // 202.0.65.0      - 202.0.70.255
 	{ 0xca004800, 0xca004cff, REGISTRY_APNIC      }, // 202.0.72.0      - 202.0.76.255
@@ -26191,7 +27162,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xca006a00, 0xca006cff, REGISTRY_APNIC      }, // 202.0.106.0     - 202.0.108.255
 	{ 0xca006e00, 0xca006eff, REGISTRY_APNIC      }, // 202.0.110.0     - 202.0.110.255
 	{ 0xca007000, 0xca0070ff, REGISTRY_APNIC      }, // 202.0.112.0     - 202.0.112.255
-	{ 0xca007300, 0xca0078ff, REGISTRY_APNIC      }, // 202.0.115.0     - 202.0.120.255
+	{ 0xca007400, 0xca0078ff, REGISTRY_APNIC      }, // 202.0.116.0     - 202.0.120.255
 	{ 0xca007a00, 0xca007fff, REGISTRY_APNIC      }, // 202.0.122.0     - 202.0.127.255
 	{ 0xca009000, 0xca00ffff, REGISTRY_APNIC      }, // 202.0.144.0     - 202.0.255.255
 	{ 0xca010200, 0xca0171ff, REGISTRY_APNIC      }, // 202.1.2.0       - 202.1.113.255
@@ -26204,7 +27175,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xca03d000, 0xca040fff, REGISTRY_APNIC      }, // 202.3.208.0     - 202.4.15.255
 	{ 0xca041900, 0xca041dff, REGISTRY_APNIC      }, // 202.4.25.0      - 202.4.29.255
 	{ 0xca041f00, 0xca04a4ff, REGISTRY_APNIC      }, // 202.4.31.0      - 202.4.164.255
-	{ 0xca04a600, 0xca04adff, REGISTRY_APNIC      }, // 202.4.166.0     - 202.4.173.255
+	{ 0xca04a700, 0xca04adff, REGISTRY_APNIC      }, // 202.4.167.0     - 202.4.173.255
 	{ 0xca04af00, 0xca04baff, REGISTRY_APNIC      }, // 202.4.175.0     - 202.4.186.255
 	{ 0xca04bb00, 0xca04bbff, REGISTRY_RIPENCC    }, // 202.4.187.0     - 202.4.187.255
 	{ 0xca04bc00, 0xca04ffff, REGISTRY_APNIC      }, // 202.4.188.0     - 202.4.255.255
@@ -26340,8 +27311,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xca249500, 0xca2499ff, REGISTRY_APNIC      }, // 202.36.149.0    - 202.36.153.255
 	{ 0xca249a00, 0xca249aff, REGISTRY_RIPENCC    }, // 202.36.154.0    - 202.36.154.255
 	{ 0xca249b00, 0xca249bff, REGISTRY_APNIC      }, // 202.36.155.0    - 202.36.155.255
-	{ 0xca249e00, 0xca24a3ff, REGISTRY_APNIC      }, // 202.36.158.0    - 202.36.163.255
-	{ 0xca24a800, 0xca24aaff, REGISTRY_APNIC      }, // 202.36.168.0    - 202.36.170.255
+	{ 0xca249e00, 0xca24aaff, REGISTRY_APNIC      }, // 202.36.158.0    - 202.36.170.255
 	{ 0xca24ac00, 0xca24afff, REGISTRY_APNIC      }, // 202.36.172.0    - 202.36.175.255
 	{ 0xca24b200, 0xca24b3ff, REGISTRY_APNIC      }, // 202.36.178.0    - 202.36.179.255
 	{ 0xca24b400, 0xca24b4ff, REGISTRY_ARIN       }, // 202.36.180.0    - 202.36.180.255
@@ -26471,6 +27441,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xca31fc00, 0xca320fff, REGISTRY_APNIC      }, // 202.49.252.0    - 202.50.15.255
 	{ 0xca322000, 0xca3231ff, REGISTRY_APNIC      }, // 202.50.32.0     - 202.50.49.255
 	{ 0xca323400, 0xca3237ff, REGISTRY_RIPENCC    }, // 202.50.52.0     - 202.50.55.255
+	{ 0xca323c00, 0xca323fff, REGISTRY_APNIC      }, // 202.50.60.0     - 202.50.63.255
 	{ 0xca324a00, 0xca3254ff, REGISTRY_APNIC      }, // 202.50.74.0     - 202.50.84.255
 	{ 0xca325800, 0xca325aff, REGISTRY_APNIC      }, // 202.50.88.0     - 202.50.90.255
 	{ 0xca325f00, 0xca325fff, REGISTRY_APNIC      }, // 202.50.95.0     - 202.50.95.255
@@ -26528,11 +27499,14 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xca3dc000, 0xca3dffff, REGISTRY_RIPENCC    }, // 202.61.192.0    - 202.61.255.255
 	{ 0xca3e0600, 0xca419fff, REGISTRY_APNIC      }, // 202.62.6.0      - 202.65.159.255
 	{ 0xca41a200, 0xca41f7ff, REGISTRY_APNIC      }, // 202.65.162.0    - 202.65.247.255
-	{ 0xca420000, 0xca4477ff, REGISTRY_APNIC      }, // 202.66.0.0      - 202.68.119.255
+	{ 0xca420000, 0xca445fff, REGISTRY_APNIC      }, // 202.66.0.0      - 202.68.95.255
+	{ 0xca446000, 0xca4467ff, REGISTRY_RIPENCC    }, // 202.68.96.0     - 202.68.103.255
+	{ 0xca446800, 0xca4473ff, REGISTRY_ARIN       }, // 202.68.104.0    - 202.68.115.255
+	{ 0xca447400, 0xca4477ff, REGISTRY_APNIC      }, // 202.68.116.0    - 202.68.119.255
 	{ 0xca447800, 0xca447bff, REGISTRY_ARIN       }, // 202.68.120.0    - 202.68.123.255
 	{ 0xca447c00, 0xca44ffff, REGISTRY_APNIC      }, // 202.68.124.0    - 202.68.255.255
 	{ 0xca450400, 0xca457fff, REGISTRY_APNIC      }, // 202.69.4.0      - 202.69.127.255
-	{ 0xca458400, 0xca458fff, REGISTRY_APNIC      }, // 202.69.132.0    - 202.69.143.255
+	{ 0xca458400, 0xca4587ff, REGISTRY_APNIC      }, // 202.69.132.0    - 202.69.135.255
 	{ 0xca459000, 0xca459fff, REGISTRY_ARIN       }, // 202.69.144.0    - 202.69.159.255
 	{ 0xca45a000, 0xca45efff, REGISTRY_APNIC      }, // 202.69.160.0    - 202.69.239.255
 	{ 0xca460000, 0xca467fff, REGISTRY_APNIC      }, // 202.70.0.0      - 202.70.127.255
@@ -26564,8 +27538,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xca51d000, 0xca51dfff, REGISTRY_RIPENCC    }, // 202.81.208.0    - 202.81.223.255
 	{ 0xca51e000, 0xca536fff, REGISTRY_APNIC      }, // 202.81.224.0    - 202.83.111.255
 	{ 0xca537000, 0xca5377ff, REGISTRY_ARIN       }, // 202.83.112.0    - 202.83.119.255
-	{ 0xca537800, 0xca5416ff, REGISTRY_APNIC      }, // 202.83.120.0    - 202.84.22.255
-	{ 0xca541800, 0xca543fff, REGISTRY_APNIC      }, // 202.84.24.0     - 202.84.63.255
+	{ 0xca537800, 0xca543fff, REGISTRY_APNIC      }, // 202.83.120.0    - 202.84.63.255
 	{ 0xca544800, 0xca55ffff, REGISTRY_APNIC      }, // 202.84.72.0     - 202.85.255.255
 	{ 0xca560400, 0xca571bff, REGISTRY_APNIC      }, // 202.86.4.0      - 202.87.27.255
 	{ 0xca571c00, 0xca571fff, REGISTRY_ARIN       }, // 202.87.28.0     - 202.87.31.255
@@ -26579,7 +27552,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xca59a000, 0xca59ffff, REGISTRY_APNIC      }, // 202.89.160.0    - 202.89.255.255
 	{ 0xca5a0400, 0xca5a21ff, REGISTRY_APNIC      }, // 202.90.4.0      - 202.90.33.255
 	{ 0xca5a2200, 0xca5a23ff, REGISTRY_ARIN       }, // 202.90.34.0     - 202.90.35.255
-	{ 0xca5a2400, 0xca5b7fff, REGISTRY_APNIC      }, // 202.90.36.0     - 202.91.127.255
+	{ 0xca5a2400, 0xca5aafff, REGISTRY_APNIC      }, // 202.90.36.0     - 202.90.175.255
+	{ 0xca5ac000, 0xca5b7fff, REGISTRY_APNIC      }, // 202.90.192.0    - 202.91.127.255
 	{ 0xca5b8400, 0xca5bffff, REGISTRY_APNIC      }, // 202.91.132.0    - 202.91.255.255
 	{ 0xca5c0400, 0xca5cd3ff, REGISTRY_APNIC      }, // 202.92.4.0      - 202.92.211.255
 	{ 0xca5cd400, 0xca5cd4ff, REGISTRY_RIPENCC    }, // 202.92.212.0    - 202.92.212.255
@@ -26634,7 +27608,10 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xcaa4d000, 0xcaa547ff, REGISTRY_APNIC      }, // 202.164.208.0   - 202.165.71.255
 	{ 0xcaa54800, 0xcaa54fff, REGISTRY_ARIN       }, // 202.165.72.0    - 202.165.79.255
 	{ 0xcaa55000, 0xcaa5dfff, REGISTRY_APNIC      }, // 202.165.80.0    - 202.165.223.255
-	{ 0xcaa5e100, 0xcaaa4fff, REGISTRY_APNIC      }, // 202.165.225.0   - 202.170.79.255
+	{ 0xcaa5e100, 0xcaaa49ff, REGISTRY_APNIC      }, // 202.165.225.0   - 202.170.73.255
+	{ 0xcaaa4a00, 0xcaaa4aff, REGISTRY_ARIN       }, // 202.170.74.0    - 202.170.74.255
+	{ 0xcaaa4b00, 0xcaaa4bff, REGISTRY_RIPENCC    }, // 202.170.75.0    - 202.170.75.255
+	{ 0xcaaa4c00, 0xcaaa4fff, REGISTRY_APNIC      }, // 202.170.76.0    - 202.170.79.255
 	{ 0xcaaa5000, 0xcaaa57ff, REGISTRY_RIPENCC    }, // 202.170.80.0    - 202.170.87.255
 	{ 0xcaaa5800, 0xcaaabfff, REGISTRY_APNIC      }, // 202.170.88.0    - 202.170.191.255
 	{ 0xcaaac000, 0xcaaac3ff, REGISTRY_ARIN       }, // 202.170.192.0   - 202.170.195.255
@@ -26693,8 +27670,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xcb006700, 0xcb006fff, REGISTRY_APNIC      }, // 203.0.103.0     - 203.0.111.255
 	{ 0xcb007200, 0xcb0080ff, REGISTRY_APNIC      }, // 203.0.114.0     - 203.0.128.255
 	{ 0xcb008200, 0xcb0087ff, REGISTRY_APNIC      }, // 203.0.130.0     - 203.0.135.255
-	{ 0xcb008900, 0xcb008bff, REGISTRY_APNIC      }, // 203.0.137.0     - 203.0.139.255
-	{ 0xcb008d00, 0xcb008eff, REGISTRY_APNIC      }, // 203.0.141.0     - 203.0.142.255
+	{ 0xcb008900, 0xcb008eff, REGISTRY_APNIC      }, // 203.0.137.0     - 203.0.142.255
 	{ 0xcb009000, 0xcb0090ff, REGISTRY_APNIC      }, // 203.0.144.0     - 203.0.144.255
 	{ 0xcb009200, 0xcb0092ff, REGISTRY_APNIC      }, // 203.0.146.0     - 203.0.146.255
 	{ 0xcb009400, 0xcb0099ff, REGISTRY_APNIC      }, // 203.0.148.0     - 203.0.153.255
@@ -26703,16 +27679,14 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xcb00b100, 0xcb00b2ff, REGISTRY_APNIC      }, // 203.0.177.0     - 203.0.178.255
 	{ 0xcb00b800, 0xcb00e0ff, REGISTRY_APNIC      }, // 203.0.184.0     - 203.0.224.255
 	{ 0xcb00e400, 0xcb00ffff, REGISTRY_APNIC      }, // 203.0.228.0     - 203.0.255.255
-	{ 0xcb010300, 0xcb0110ff, REGISTRY_APNIC      }, // 203.1.3.0       - 203.1.16.255
+	{ 0xcb010200, 0xcb0110ff, REGISTRY_APNIC      }, // 203.1.2.0       - 203.1.16.255
 	{ 0xcb011200, 0xcb0112ff, REGISTRY_APNIC      }, // 203.1.18.0      - 203.1.18.255
 	{ 0xcb011300, 0xcb0113ff, REGISTRY_RIPENCC    }, // 203.1.19.0      - 203.1.19.255
 	{ 0xcb011600, 0xcb011eff, REGISTRY_APNIC      }, // 203.1.22.0      - 203.1.30.255
-	{ 0xcb012000, 0xcb0147ff, REGISTRY_APNIC      }, // 203.1.32.0      - 203.1.71.255
-	{ 0xcb014c00, 0xcb014dff, REGISTRY_APNIC      }, // 203.1.76.0      - 203.1.77.255
+	{ 0xcb012000, 0xcb014dff, REGISTRY_APNIC      }, // 203.1.32.0      - 203.1.77.255
 	{ 0xcb015000, 0xcb0157ff, REGISTRY_APNIC      }, // 203.1.80.0      - 203.1.87.255
 	{ 0xcb015a00, 0xcb015bff, REGISTRY_APNIC      }, // 203.1.90.0      - 203.1.91.255
-	{ 0xcb016100, 0xcb016cff, REGISTRY_APNIC      }, // 203.1.97.0      - 203.1.108.255
-	{ 0xcb016e00, 0xcb016fff, REGISTRY_APNIC      }, // 203.1.110.0     - 203.1.111.255
+	{ 0xcb016100, 0xcb016fff, REGISTRY_APNIC      }, // 203.1.97.0      - 203.1.111.255
 	{ 0xcb018000, 0xcb01feff, REGISTRY_APNIC      }, // 203.1.128.0     - 203.1.254.255
 	{ 0xcb020000, 0xcb0247ff, REGISTRY_APNIC      }, // 203.2.0.0       - 203.2.71.255
 	{ 0xcb024900, 0xcb0249ff, REGISTRY_APNIC      }, // 203.2.73.0      - 203.2.73.255
@@ -26815,7 +27789,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xcb08a300, 0xcb08a3ff, REGISTRY_APNIC      }, // 203.8.163.0     - 203.8.163.255
 	{ 0xcb08a500, 0xcb08a5ff, REGISTRY_RIPENCC    }, // 203.8.165.0     - 203.8.165.255
 	{ 0xcb08a600, 0xcb08a9ff, REGISTRY_APNIC      }, // 203.8.166.0     - 203.8.169.255
-	{ 0xcb08ac00, 0xcb08adff, REGISTRY_APNIC      }, // 203.8.172.0     - 203.8.173.255
+	{ 0xcb08ac00, 0xcb08aeff, REGISTRY_APNIC      }, // 203.8.172.0     - 203.8.174.255
 	{ 0xcb08b000, 0xcb08b8ff, REGISTRY_APNIC      }, // 203.8.176.0     - 203.8.184.255
 	{ 0xcb08ba00, 0xcb08c0ff, REGISTRY_APNIC      }, // 203.8.186.0     - 203.8.192.255
 	{ 0xcb08c300, 0xcb08c9ff, REGISTRY_APNIC      }, // 203.8.195.0     - 203.8.201.255
@@ -26881,8 +27855,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xcb0c6100, 0xcb0c61ff, REGISTRY_APNIC      }, // 203.12.97.0     - 203.12.97.255
 	{ 0xcb0c6300, 0xcb0c65ff, REGISTRY_APNIC      }, // 203.12.99.0     - 203.12.101.255
 	{ 0xcb0c6700, 0xcb0c6fff, REGISTRY_APNIC      }, // 203.12.103.0    - 203.12.111.255
-	{ 0xcb0c7200, 0xcb0c74ff, REGISTRY_APNIC      }, // 203.12.114.0    - 203.12.116.255
-	{ 0xcb0c7600, 0xcb0c77ff, REGISTRY_APNIC      }, // 203.12.118.0    - 203.12.119.255
+	{ 0xcb0c7200, 0xcb0c77ff, REGISTRY_APNIC      }, // 203.12.114.0    - 203.12.119.255
 	{ 0xcb0c7a00, 0xcb0c7bff, REGISTRY_APNIC      }, // 203.12.122.0    - 203.12.123.255
 	{ 0xcb0c8000, 0xcb0c87ff, REGISTRY_APNIC      }, // 203.12.128.0    - 203.12.135.255
 	{ 0xcb0c8900, 0xcb0c89ff, REGISTRY_APNIC      }, // 203.12.137.0    - 203.12.137.255
@@ -26933,22 +27906,20 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xcb0ea500, 0xcb0ea6ff, REGISTRY_APNIC      }, // 203.14.165.0    - 203.14.166.255
 	{ 0xcb0ea800, 0xcb0eb0ff, REGISTRY_APNIC      }, // 203.14.168.0    - 203.14.176.255
 	{ 0xcb0eb400, 0xcb0eb4ff, REGISTRY_APNIC      }, // 203.14.180.0    - 203.14.180.255
-	{ 0xcb0eb700, 0xcb0ec3ff, REGISTRY_APNIC      }, // 203.14.183.0    - 203.14.195.255
-	{ 0xcb0ec500, 0xcb0ec5ff, REGISTRY_APNIC      }, // 203.14.197.0    - 203.14.197.255
-	{ 0xcb0ec700, 0xcb0ec7ff, REGISTRY_APNIC      }, // 203.14.199.0    - 203.14.199.255
-	{ 0xcb0ec900, 0xcb0ec9ff, REGISTRY_APNIC      }, // 203.14.201.0    - 203.14.201.255
+	{ 0xcb0eb700, 0xcb0ec5ff, REGISTRY_APNIC      }, // 203.14.183.0    - 203.14.197.255
+	{ 0xcb0ec700, 0xcb0ec9ff, REGISTRY_APNIC      }, // 203.14.199.0    - 203.14.201.255
 	{ 0xcb0ecb00, 0xcb0ed0ff, REGISTRY_APNIC      }, // 203.14.203.0    - 203.14.208.255
 	{ 0xcb0ed200, 0xcb0ed6ff, REGISTRY_APNIC      }, // 203.14.210.0    - 203.14.214.255
-	{ 0xcb0ed800, 0xcb0ef3ff, REGISTRY_APNIC      }, // 203.14.216.0    - 203.14.243.255
-	{ 0xcb0ef500, 0xcb0ef6ff, REGISTRY_APNIC      }, // 203.14.245.0    - 203.14.246.255
+	{ 0xcb0ed800, 0xcb0ef6ff, REGISTRY_APNIC      }, // 203.14.216.0    - 203.14.246.255
 	{ 0xcb0f0000, 0xcb0f16ff, REGISTRY_APNIC      }, // 203.15.0.0      - 203.15.22.255
 	{ 0xcb0f2000, 0xcb0f41ff, REGISTRY_APNIC      }, // 203.15.32.0     - 203.15.65.255
-	{ 0xcb0f4400, 0xcb0f59ff, REGISTRY_APNIC      }, // 203.15.68.0     - 203.15.89.255
-	{ 0xcb0f5f00, 0xcb0f6bff, REGISTRY_APNIC      }, // 203.15.95.0     - 203.15.107.255
+	{ 0xcb0f4400, 0xcb0f45ff, REGISTRY_APNIC      }, // 203.15.68.0     - 203.15.69.255
+	{ 0xcb0f4700, 0xcb0f59ff, REGISTRY_APNIC      }, // 203.15.71.0     - 203.15.89.255
+	{ 0xcb0f5f00, 0xcb0f67ff, REGISTRY_APNIC      }, // 203.15.95.0     - 203.15.103.255
+	{ 0xcb0f6900, 0xcb0f6bff, REGISTRY_APNIC      }, // 203.15.105.0    - 203.15.107.255
 	{ 0xcb0f6d00, 0xcb0f6dff, REGISTRY_APNIC      }, // 203.15.109.0    - 203.15.109.255
 	{ 0xcb0f6f00, 0xcb0f7aff, REGISTRY_APNIC      }, // 203.15.111.0    - 203.15.122.255
-	{ 0xcb0f7c00, 0xcb0f7fff, REGISTRY_APNIC      }, // 203.15.124.0    - 203.15.127.255
-	{ 0xcb0f8100, 0xcb0f83ff, REGISTRY_APNIC      }, // 203.15.129.0    - 203.15.131.255
+	{ 0xcb0f7c00, 0xcb0f83ff, REGISTRY_APNIC      }, // 203.15.124.0    - 203.15.131.255
 	{ 0xcb0f8600, 0xcb0f87ff, REGISTRY_APNIC      }, // 203.15.134.0    - 203.15.135.255
 	{ 0xcb0f8b00, 0xcb0f8bff, REGISTRY_APNIC      }, // 203.15.139.0    - 203.15.139.255
 	{ 0xcb0f8d00, 0xcb0f8eff, REGISTRY_APNIC      }, // 203.15.141.0    - 203.15.142.255
@@ -26970,8 +27941,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xcb102600, 0xcb102fff, REGISTRY_APNIC      }, // 203.16.38.0     - 203.16.47.255
 	{ 0xcb103100, 0xcb1033ff, REGISTRY_APNIC      }, // 203.16.49.0     - 203.16.51.255
 	{ 0xcb103800, 0xcb103aff, REGISTRY_APNIC      }, // 203.16.56.0     - 203.16.58.255
-	{ 0xcb103c00, 0xcb103dff, REGISTRY_APNIC      }, // 203.16.60.0     - 203.16.61.255
-	{ 0xcb103f00, 0xcb1085ff, REGISTRY_APNIC      }, // 203.16.63.0     - 203.16.133.255
+	{ 0xcb103c00, 0xcb1085ff, REGISTRY_APNIC      }, // 203.16.60.0     - 203.16.133.255
 	{ 0xcb108700, 0xcb108fff, REGISTRY_APNIC      }, // 203.16.135.0    - 203.16.143.255
 	{ 0xcb10a100, 0xcb10a5ff, REGISTRY_APNIC      }, // 203.16.161.0    - 203.16.165.255
 	{ 0xcb10a800, 0xcb10a8ff, REGISTRY_APNIC      }, // 203.16.168.0    - 203.16.168.255
@@ -26998,7 +27968,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xcb111700, 0xcb1117ff, REGISTRY_APNIC      }, // 203.17.23.0     - 203.17.23.255
 	{ 0xcb111a00, 0xcb111dff, REGISTRY_APNIC      }, // 203.17.26.0     - 203.17.29.255
 	{ 0xcb111f00, 0xcb1124ff, REGISTRY_APNIC      }, // 203.17.31.0     - 203.17.36.255
-	{ 0xcb112700, 0xcb112fff, REGISTRY_APNIC      }, // 203.17.39.0     - 203.17.47.255
+	{ 0xcb112600, 0xcb112fff, REGISTRY_APNIC      }, // 203.17.38.0     - 203.17.47.255
 	{ 0xcb113400, 0xcb1134ff, REGISTRY_APNIC      }, // 203.17.52.0     - 203.17.52.255
 	{ 0xcb113800, 0xcb1138ff, REGISTRY_APNIC      }, // 203.17.56.0     - 203.17.56.255
 	{ 0xcb113a00, 0xcb113fff, REGISTRY_APNIC      }, // 203.17.58.0     - 203.17.63.255
@@ -27044,17 +28014,20 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xcb123800, 0xcb1238ff, REGISTRY_APNIC      }, // 203.18.56.0     - 203.18.56.255
 	{ 0xcb123a00, 0xcb123dff, REGISTRY_APNIC      }, // 203.18.58.0     - 203.18.61.255
 	{ 0xcb123f00, 0xcb1251ff, REGISTRY_APNIC      }, // 203.18.63.0     - 203.18.81.255
-	{ 0xcb125700, 0xcb125bff, REGISTRY_APNIC      }, // 203.18.87.0     - 203.18.91.255
+	{ 0xcb125600, 0xcb125bff, REGISTRY_APNIC      }, // 203.18.86.0     - 203.18.91.255
 	{ 0xcb125e00, 0xcb125eff, REGISTRY_APNIC      }, // 203.18.94.0     - 203.18.94.255
 	{ 0xcb126000, 0xcb1262ff, REGISTRY_APNIC      }, // 203.18.96.0     - 203.18.98.255
 	{ 0xcb126400, 0xcb1265ff, REGISTRY_APNIC      }, // 203.18.100.0    - 203.18.101.255
-	{ 0xcb126800, 0xcb126eff, REGISTRY_APNIC      }, // 203.18.104.0    - 203.18.110.255
+	{ 0xcb126800, 0xcb1269ff, REGISTRY_APNIC      }, // 203.18.104.0    - 203.18.105.255
+	{ 0xcb126a00, 0xcb126aff, REGISTRY_RIPENCC    }, // 203.18.106.0    - 203.18.106.255
+	{ 0xcb126b00, 0xcb126eff, REGISTRY_APNIC      }, // 203.18.107.0    - 203.18.110.255
 	{ 0xcb127000, 0xcb127fff, REGISTRY_APNIC      }, // 203.18.112.0    - 203.18.127.255
 	{ 0xcb128100, 0xcb1281ff, REGISTRY_APNIC      }, // 203.18.129.0    - 203.18.129.255
 	{ 0xcb128300, 0xcb1285ff, REGISTRY_APNIC      }, // 203.18.131.0    - 203.18.133.255
 	{ 0xcb128900, 0xcb1289ff, REGISTRY_APNIC      }, // 203.18.137.0    - 203.18.137.255
 	{ 0xcb129000, 0xcb1290ff, REGISTRY_APNIC      }, // 203.18.144.0    - 203.18.144.255
 	{ 0xcb129200, 0xcb1293ff, REGISTRY_APNIC      }, // 203.18.146.0    - 203.18.147.255
+	{ 0xcb129500, 0xcb1295ff, REGISTRY_APNIC      }, // 203.18.149.0    - 203.18.149.255
 	{ 0xcb129700, 0xcb1297ff, REGISTRY_APNIC      }, // 203.18.151.0    - 203.18.151.255
 	{ 0xcb129900, 0xcb12a0ff, REGISTRY_APNIC      }, // 203.18.153.0    - 203.18.160.255
 	{ 0xcb12a200, 0xcb12c5ff, REGISTRY_APNIC      }, // 203.18.162.0    - 203.18.197.255
@@ -27119,7 +28092,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xcb146400, 0xcb146fff, REGISTRY_APNIC      }, // 203.20.100.0    - 203.20.111.255
 	{ 0xcb147100, 0xcb1477ff, REGISTRY_APNIC      }, // 203.20.113.0    - 203.20.119.255
 	{ 0xcb147a00, 0xcb147aff, REGISTRY_APNIC      }, // 203.20.122.0    - 203.20.122.255
-	{ 0xcb147d00, 0xcb1483ff, REGISTRY_APNIC      }, // 203.20.125.0    - 203.20.131.255
+	{ 0xcb147c00, 0xcb1483ff, REGISTRY_APNIC      }, // 203.20.124.0    - 203.20.131.255
 	{ 0xcb148700, 0xcb148fff, REGISTRY_APNIC      }, // 203.20.135.0    - 203.20.143.255
 	{ 0xcb149400, 0xcb1494ff, REGISTRY_APNIC      }, // 203.20.148.0    - 203.20.148.255
 	{ 0xcb149600, 0xcb1496ff, REGISTRY_APNIC      }, // 203.20.150.0    - 203.20.150.255
@@ -27157,7 +28130,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xcb158000, 0xcb1583ff, REGISTRY_APNIC      }, // 203.21.128.0    - 203.21.131.255
 	{ 0xcb158600, 0xcb1586ff, REGISTRY_APNIC      }, // 203.21.134.0    - 203.21.134.255
 	{ 0xcb158800, 0xcb1589ff, REGISTRY_APNIC      }, // 203.21.136.0    - 203.21.137.255
-	{ 0xcb158c00, 0xcb158fff, REGISTRY_APNIC      }, // 203.21.140.0    - 203.21.143.255
+	{ 0xcb158b00, 0xcb158fff, REGISTRY_APNIC      }, // 203.21.139.0    - 203.21.143.255
 	{ 0xcb159100, 0xcb1591ff, REGISTRY_APNIC      }, // 203.21.145.0    - 203.21.145.255
 	{ 0xcb159600, 0xcb15cbff, REGISTRY_APNIC      }, // 203.21.150.0    - 203.21.203.255
 	{ 0xcb15ce00, 0xcb15cfff, REGISTRY_APNIC      }, // 203.21.206.0    - 203.21.207.255
@@ -27249,7 +28222,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xcb182300, 0xcb1823ff, REGISTRY_APNIC      }, // 203.24.35.0     - 203.24.35.255
 	{ 0xcb182600, 0xcb1826ff, REGISTRY_APNIC      }, // 203.24.38.0     - 203.24.38.255
 	{ 0xcb182800, 0xcb1828ff, REGISTRY_APNIC      }, // 203.24.40.0     - 203.24.40.255
-	{ 0xcb182b00, 0xcb182bff, REGISTRY_APNIC      }, // 203.24.43.0     - 203.24.43.255
+	{ 0xcb182a00, 0xcb182bff, REGISTRY_APNIC      }, // 203.24.42.0     - 203.24.43.255
 	{ 0xcb183000, 0xcb1838ff, REGISTRY_APNIC      }, // 203.24.48.0     - 203.24.56.255
 	{ 0xcb183a00, 0xcb183bff, REGISTRY_APNIC      }, // 203.24.58.0     - 203.24.59.255
 	{ 0xcb183d00, 0xcb183fff, REGISTRY_APNIC      }, // 203.24.61.0     - 203.24.63.255
@@ -27265,7 +28238,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xcb186c00, 0xcb186cff, REGISTRY_RIPENCC    }, // 203.24.108.0    - 203.24.108.255
 	{ 0xcb186d00, 0xcb186dff, REGISTRY_RIPENCC    }, // 203.24.109.0    - 203.24.109.255
 	{ 0xcb186f00, 0xcb1871ff, REGISTRY_APNIC      }, // 203.24.111.0    - 203.24.113.255
-	{ 0xcb187400, 0xcb1875ff, REGISTRY_APNIC      }, // 203.24.116.0    - 203.24.117.255
+	{ 0xcb187400, 0xcb1874ff, REGISTRY_APNIC      }, // 203.24.116.0    - 203.24.116.255
+	{ 0xcb187500, 0xcb1875ff, REGISTRY_RIPENCC    }, // 203.24.117.0    - 203.24.117.255
 	{ 0xcb187800, 0xcb1878ff, REGISTRY_ARIN       }, // 203.24.120.0    - 203.24.120.255
 	{ 0xcb187a00, 0xcb187bff, REGISTRY_APNIC      }, // 203.24.122.0    - 203.24.123.255
 	{ 0xcb187c00, 0xcb187cff, REGISTRY_RIPENCC    }, // 203.24.124.0    - 203.24.124.255
@@ -27300,7 +28274,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xcb192800, 0xcb192bff, REGISTRY_APNIC      }, // 203.25.40.0     - 203.25.43.255
 	{ 0xcb192e00, 0xcb1937ff, REGISTRY_APNIC      }, // 203.25.46.0     - 203.25.55.255
 	{ 0xcb194000, 0xcb1947ff, REGISTRY_APNIC      }, // 203.25.64.0     - 203.25.71.255
-	{ 0xcb194b00, 0xcb194bff, REGISTRY_APNIC      }, // 203.25.75.0     - 203.25.75.255
+	{ 0xcb194a00, 0xcb194bff, REGISTRY_APNIC      }, // 203.25.74.0     - 203.25.75.255
 	{ 0xcb194d00, 0xcb194eff, REGISTRY_APNIC      }, // 203.25.77.0     - 203.25.78.255
 	{ 0xcb195200, 0xcb1952ff, REGISTRY_APNIC      }, // 203.25.82.0     - 203.25.82.255
 	{ 0xcb195400, 0xcb1955ff, REGISTRY_APNIC      }, // 203.25.84.0     - 203.25.85.255
@@ -27344,7 +28318,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xcb19f200, 0xcb19f2ff, REGISTRY_APNIC      }, // 203.25.242.0    - 203.25.242.255
 	{ 0xcb19f500, 0xcb19f5ff, REGISTRY_APNIC      }, // 203.25.245.0    - 203.25.245.255
 	{ 0xcb19f700, 0xcb19ffff, REGISTRY_APNIC      }, // 203.25.247.0    - 203.25.255.255
-	{ 0xcb1a0200, 0xcb1a02ff, REGISTRY_APNIC      }, // 203.26.2.0      - 203.26.2.255
+	{ 0xcb1a0100, 0xcb1a02ff, REGISTRY_APNIC      }, // 203.26.1.0      - 203.26.2.255
 	{ 0xcb1a0600, 0xcb1a06ff, REGISTRY_APNIC      }, // 203.26.6.0      - 203.26.6.255
 	{ 0xcb1a0800, 0xcb1a0eff, REGISTRY_APNIC      }, // 203.26.8.0      - 203.26.14.255
 	{ 0xcb1a1000, 0xcb1a20ff, REGISTRY_APNIC      }, // 203.26.16.0     - 203.26.32.255
@@ -27353,7 +28327,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xcb1a2f00, 0xcb1a2fff, REGISTRY_APNIC      }, // 203.26.47.0     - 203.26.47.255
 	{ 0xcb1a3100, 0xcb1a33ff, REGISTRY_APNIC      }, // 203.26.49.0     - 203.26.51.255
 	{ 0xcb1a3500, 0xcb1a35ff, REGISTRY_ARIN       }, // 203.26.53.0     - 203.26.53.255
-	{ 0xcb1a3700, 0xcb1a39ff, REGISTRY_APNIC      }, // 203.26.55.0     - 203.26.57.255
+	{ 0xcb1a3700, 0xcb1a3aff, REGISTRY_APNIC      }, // 203.26.55.0     - 203.26.58.255
 	{ 0xcb1a3c00, 0xcb1a3cff, REGISTRY_APNIC      }, // 203.26.60.0     - 203.26.60.255
 	{ 0xcb1a4100, 0xcb1a44ff, REGISTRY_APNIC      }, // 203.26.65.0     - 203.26.68.255
 	{ 0xcb1a4600, 0xcb1a46ff, REGISTRY_APNIC      }, // 203.26.70.0     - 203.26.70.255
@@ -27432,8 +28406,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xcb1bd000, 0xcb1bd7ff, REGISTRY_APNIC      }, // 203.27.208.0    - 203.27.215.255
 	{ 0xcb1bdb00, 0xcb1bdfff, REGISTRY_APNIC      }, // 203.27.219.0    - 203.27.223.255
 	{ 0xcb1be100, 0xcb1be4ff, REGISTRY_APNIC      }, // 203.27.225.0    - 203.27.228.255
-	{ 0xcb1be700, 0xcb1be7ff, REGISTRY_APNIC      }, // 203.27.231.0    - 203.27.231.255
-	{ 0xcb1be900, 0xcb1be9ff, REGISTRY_APNIC      }, // 203.27.233.0    - 203.27.233.255
+	{ 0xcb1be700, 0xcb1be9ff, REGISTRY_APNIC      }, // 203.27.231.0    - 203.27.233.255
 	{ 0xcb1beb00, 0xcb1bebff, REGISTRY_APNIC      }, // 203.27.235.0    - 203.27.235.255
 	{ 0xcb1bed00, 0xcb1befff, REGISTRY_APNIC      }, // 203.27.237.0    - 203.27.239.255
 	{ 0xcb1bf100, 0xcb1bf1ff, REGISTRY_APNIC      }, // 203.27.241.0    - 203.27.241.255
@@ -27484,9 +28457,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xcb1cbf00, 0xcb1cbfff, REGISTRY_APNIC      }, // 203.28.191.0    - 203.28.191.255
 	{ 0xcb1cc100, 0xcb1cc1ff, REGISTRY_APNIC      }, // 203.28.193.0    - 203.28.193.255
 	{ 0xcb1cc300, 0xcb1cc4ff, REGISTRY_APNIC      }, // 203.28.195.0    - 203.28.196.255
-	{ 0xcb1cc800, 0xcb1cc8ff, REGISTRY_APNIC      }, // 203.28.200.0    - 203.28.200.255
+	{ 0xcb1cc700, 0xcb1cc8ff, REGISTRY_APNIC      }, // 203.28.199.0    - 203.28.200.255
 	{ 0xcb1cca00, 0xcb1ccbff, REGISTRY_APNIC      }, // 203.28.202.0    - 203.28.203.255
-	{ 0xcb1cce00, 0xcb1cceff, REGISTRY_APNIC      }, // 203.28.206.0    - 203.28.206.255
+	{ 0xcb1ccd00, 0xcb1cceff, REGISTRY_APNIC      }, // 203.28.205.0    - 203.28.206.255
 	{ 0xcb1cd000, 0xcb1cd4ff, REGISTRY_APNIC      }, // 203.28.208.0    - 203.28.212.255
 	{ 0xcb1cd600, 0xcb1cdbff, REGISTRY_APNIC      }, // 203.28.214.0    - 203.28.219.255
 	{ 0xcb1ce000, 0xcb1ce0ff, REGISTRY_APNIC      }, // 203.28.224.0    - 203.28.224.255
@@ -27548,7 +28521,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xcb1e3b00, 0xcb1e3cff, REGISTRY_APNIC      }, // 203.30.59.0     - 203.30.60.255
 	{ 0xcb1e4000, 0xcb1e42ff, REGISTRY_APNIC      }, // 203.30.64.0     - 203.30.66.255
 	{ 0xcb1e4400, 0xcb1e44ff, REGISTRY_APNIC      }, // 203.30.68.0     - 203.30.68.255
-	{ 0xcb1e4b00, 0xcb1e4bff, REGISTRY_APNIC      }, // 203.30.75.0     - 203.30.75.255
+	{ 0xcb1e4b00, 0xcb1e4cff, REGISTRY_APNIC      }, // 203.30.75.0     - 203.30.76.255
 	{ 0xcb1e4e00, 0xcb1e4fff, REGISTRY_APNIC      }, // 203.30.78.0     - 203.30.79.255
 	{ 0xcb1e5100, 0xcb1e53ff, REGISTRY_APNIC      }, // 203.30.81.0     - 203.30.83.255
 	{ 0xcb1e5500, 0xcb1e55ff, REGISTRY_APNIC      }, // 203.30.85.0     - 203.30.85.255
@@ -27614,7 +28587,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xcb1f6900, 0xcb1f6aff, REGISTRY_APNIC      }, // 203.31.105.0    - 203.31.106.255
 	{ 0xcb1f6c00, 0xcb1f6fff, REGISTRY_APNIC      }, // 203.31.108.0    - 203.31.111.255
 	{ 0xcb1f7200, 0xcb1f77ff, REGISTRY_APNIC      }, // 203.31.114.0    - 203.31.119.255
-	{ 0xcb1f7900, 0xcb1f7cff, REGISTRY_APNIC      }, // 203.31.121.0    - 203.31.124.255
+	{ 0xcb1f7900, 0xcb1f7dff, REGISTRY_APNIC      }, // 203.31.121.0    - 203.31.125.255
 	{ 0xcb1fa000, 0xcb1fa0ff, REGISTRY_ARIN       }, // 203.31.160.0    - 203.31.160.255
 	{ 0xcb1fa100, 0xcb1fa2ff, REGISTRY_APNIC      }, // 203.31.161.0    - 203.31.162.255
 	{ 0xcb1fa400, 0xcb1fa5ff, REGISTRY_APNIC      }, // 203.31.164.0    - 203.31.165.255
@@ -27701,8 +28674,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xcb214600, 0xcb2146ff, REGISTRY_RIPENCC    }, // 203.33.70.0     - 203.33.70.255
 	{ 0xcb214700, 0xcb2149ff, REGISTRY_APNIC      }, // 203.33.71.0     - 203.33.73.255
 	{ 0xcb214d00, 0xcb214dff, REGISTRY_APNIC      }, // 203.33.77.0     - 203.33.77.255
-	{ 0xcb214f00, 0xcb215fff, REGISTRY_APNIC      }, // 203.33.79.0     - 203.33.95.255
-	{ 0xcb216400, 0xcb2164ff, REGISTRY_APNIC      }, // 203.33.100.0    - 203.33.100.255
+	{ 0xcb214f00, 0xcb2164ff, REGISTRY_APNIC      }, // 203.33.79.0     - 203.33.100.255
 	{ 0xcb216600, 0xcb2167ff, REGISTRY_APNIC      }, // 203.33.102.0    - 203.33.103.255
 	{ 0xcb216b00, 0xcb216dff, REGISTRY_APNIC      }, // 203.33.107.0    - 203.33.109.255
 	{ 0xcb216f00, 0xcb2177ff, REGISTRY_APNIC      }, // 203.33.111.0    - 203.33.119.255
@@ -27761,8 +28733,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xcb228d00, 0xcb228dff, REGISTRY_APNIC      }, // 203.34.141.0    - 203.34.141.255
 	{ 0xcb229000, 0xcb2290ff, REGISTRY_APNIC      }, // 203.34.144.0    - 203.34.144.255
 	{ 0xcb229300, 0xcb2294ff, REGISTRY_APNIC      }, // 203.34.147.0    - 203.34.148.255
-	{ 0xcb229600, 0xcb2296ff, REGISTRY_APNIC      }, // 203.34.150.0    - 203.34.150.255
-	{ 0xcb229800, 0xcb22a2ff, REGISTRY_APNIC      }, // 203.34.152.0    - 203.34.162.255
+	{ 0xcb229600, 0xcb22a2ff, REGISTRY_APNIC      }, // 203.34.150.0    - 203.34.162.255
 	{ 0xcb22a400, 0xcb22a5ff, REGISTRY_APNIC      }, // 203.34.164.0    - 203.34.165.255
 	{ 0xcb22a700, 0xcb22afff, REGISTRY_APNIC      }, // 203.34.167.0    - 203.34.175.255
 	{ 0xcb22b100, 0xcb22b1ff, REGISTRY_APNIC      }, // 203.34.177.0    - 203.34.177.255
@@ -27892,7 +28863,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xcb391c00, 0xcb391dff, REGISTRY_APNIC      }, // 203.57.28.0     - 203.57.29.255
 	{ 0xcb392200, 0xcb3927ff, REGISTRY_APNIC      }, // 203.57.34.0     - 203.57.39.255
 	{ 0xcb392800, 0xcb3929ff, REGISTRY_ARIN       }, // 203.57.40.0     - 203.57.41.255
-	{ 0xcb392c00, 0xcb392eff, REGISTRY_APNIC      }, // 203.57.44.0     - 203.57.46.255
+	{ 0xcb392b00, 0xcb392eff, REGISTRY_APNIC      }, // 203.57.43.0     - 203.57.46.255
 	{ 0xcb393000, 0xcb3933ff, REGISTRY_APNIC      }, // 203.57.48.0     - 203.57.51.255
 	{ 0xcb393800, 0xcb393aff, REGISTRY_APNIC      }, // 203.57.56.0     - 203.57.58.255
 	{ 0xcb393d00, 0xcb393eff, REGISTRY_APNIC      }, // 203.57.61.0     - 203.57.62.255
@@ -27900,8 +28871,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xcb394500, 0xcb3947ff, REGISTRY_APNIC      }, // 203.57.69.0     - 203.57.71.255
 	{ 0xcb394900, 0xcb3949ff, REGISTRY_APNIC      }, // 203.57.73.0     - 203.57.73.255
 	{ 0xcb394c00, 0xcb394cff, REGISTRY_APNIC      }, // 203.57.76.0     - 203.57.76.255
-	{ 0xcb394e00, 0xcb394fff, REGISTRY_APNIC      }, // 203.57.78.0     - 203.57.79.255
-	{ 0xcb395100, 0xcb3953ff, REGISTRY_APNIC      }, // 203.57.81.0     - 203.57.83.255
+	{ 0xcb394e00, 0xcb3953ff, REGISTRY_APNIC      }, // 203.57.78.0     - 203.57.83.255
 	{ 0xcb395500, 0xcb3955ff, REGISTRY_APNIC      }, // 203.57.85.0     - 203.57.85.255
 	{ 0xcb395800, 0xcb3958ff, REGISTRY_ARIN       }, // 203.57.88.0     - 203.57.88.255
 	{ 0xcb395a00, 0xcb395bff, REGISTRY_APNIC      }, // 203.57.90.0     - 203.57.91.255
@@ -27921,7 +28891,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xcb39f600, 0xcb39f7ff, REGISTRY_APNIC      }, // 203.57.246.0    - 203.57.247.255
 	{ 0xcb39f900, 0xcb3e81ff, REGISTRY_APNIC      }, // 203.57.249.0    - 203.62.129.255
 	{ 0xcb3e8300, 0xcb3e87ff, REGISTRY_APNIC      }, // 203.62.131.0    - 203.62.135.255
-	{ 0xcb3e8b00, 0xcb3e8bff, REGISTRY_APNIC      }, // 203.62.139.0    - 203.62.139.255
+	{ 0xcb3e8a00, 0xcb3e8bff, REGISTRY_APNIC      }, // 203.62.138.0    - 203.62.139.255
 	{ 0xcb3e8f00, 0xcb3e8fff, REGISTRY_ARIN       }, // 203.62.143.0    - 203.62.143.255
 	{ 0xcb3e9300, 0xcb3e9bff, REGISTRY_APNIC      }, // 203.62.147.0    - 203.62.155.255
 	{ 0xcb3e9d00, 0xcb3ea2ff, REGISTRY_APNIC      }, // 203.62.157.0    - 203.62.162.255
@@ -27936,9 +28906,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xcb3eca00, 0xcb3ecaff, REGISTRY_APNIC      }, // 203.62.202.0    - 203.62.202.255
 	{ 0xcb3ecd00, 0xcb3ecdff, REGISTRY_APNIC      }, // 203.62.205.0    - 203.62.205.255
 	{ 0xcb3ed000, 0xcb3edfff, REGISTRY_APNIC      }, // 203.62.208.0    - 203.62.223.255
-	{ 0xcb3ee400, 0xcb3eefff, REGISTRY_APNIC      }, // 203.62.228.0    - 203.62.239.255
-	{ 0xcb3ef400, 0xcb3ef6ff, REGISTRY_APNIC      }, // 203.62.244.0    - 203.62.246.255
-	{ 0xcb3ef800, 0xcb4ce3ff, REGISTRY_APNIC      }, // 203.62.248.0    - 203.76.227.255
+	{ 0xcb3ee400, 0xcb4ce3ff, REGISTRY_APNIC      }, // 203.62.228.0    - 203.76.227.255
 	{ 0xcb4ce800, 0xcb4dffff, REGISTRY_APNIC      }, // 203.76.232.0    - 203.77.255.255
 	{ 0xcb4e0400, 0xcb4e9fff, REGISTRY_APNIC      }, // 203.78.4.0      - 203.78.159.255
 	{ 0xcb4ea000, 0xcb4ea1ff, REGISTRY_RIPENCC    }, // 203.78.160.0    - 203.78.161.255
@@ -27961,7 +28929,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xcb585b00, 0xcb585eff, REGISTRY_ARIN       }, // 203.88.91.0     - 203.88.94.255
 	{ 0xcb585f00, 0xcb585fff, REGISTRY_APNIC      }, // 203.88.95.0     - 203.88.95.255
 	{ 0xcb586000, 0xcb5863ff, REGISTRY_RIPENCC    }, // 203.88.96.0     - 203.88.99.255
-	{ 0xcb586800, 0xcb58ffff, REGISTRY_APNIC      }, // 203.88.104.0    - 203.88.255.255
+	{ 0xcb586400, 0xcb58ffff, REGISTRY_APNIC      }, // 203.88.100.0    - 203.88.255.255
 	{ 0xcb590400, 0xcb595fff, REGISTRY_APNIC      }, // 203.89.4.0      - 203.89.95.255
 	{ 0xcb596000, 0xcb5963ff, REGISTRY_RIPENCC    }, // 203.89.96.0     - 203.89.99.255
 	{ 0xcb596400, 0xcb5967ff, REGISTRY_APNIC      }, // 203.89.100.0    - 203.89.103.255
@@ -28019,8 +28987,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xcba69e00, 0xcba887ff, REGISTRY_APNIC      }, // 203.166.158.0   - 203.168.135.255
 	{ 0xcba88800, 0xcba89fff, REGISTRY_RIPENCC    }, // 203.168.136.0   - 203.168.159.255
 	{ 0xcba8a000, 0xcba8ffff, REGISTRY_APNIC      }, // 203.168.160.0   - 203.168.255.255
-	{ 0xcba90400, 0xcbaa18ff, REGISTRY_APNIC      }, // 203.169.4.0     - 203.170.24.255
-	{ 0xcbaa1a00, 0xcbab3fff, REGISTRY_APNIC      }, // 203.170.26.0    - 203.171.63.255
+	{ 0xcba90400, 0xcbab3fff, REGISTRY_APNIC      }, // 203.169.4.0     - 203.171.63.255
 	{ 0xcbab4000, 0xcbab5fff, REGISTRY_RIPENCC    }, // 203.171.64.0    - 203.171.95.255
 	{ 0xcbab6000, 0xcbabf7ff, REGISTRY_APNIC      }, // 203.171.96.0    - 203.171.247.255
 	{ 0xcbabf800, 0xcbabfbff, REGISTRY_ARIN       }, // 203.171.248.0   - 203.171.251.255
@@ -28029,7 +28996,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xcbaf6400, 0xcbaf6eff, REGISTRY_APNIC      }, // 203.175.100.0   - 203.175.110.255
 	{ 0xcbaf7000, 0xcbbc9fff, REGISTRY_APNIC      }, // 203.175.112.0   - 203.188.159.255
 	{ 0xcbbca000, 0xcbbcbfff, REGISTRY_RIPENCC    }, // 203.188.160.0   - 203.188.191.255
-	{ 0xcbbcc000, 0xcbbd59ff, REGISTRY_APNIC      }, // 203.188.192.0   - 203.189.89.255
+	{ 0xcbbcc000, 0xcbbd07ff, REGISTRY_APNIC      }, // 203.188.192.0   - 203.189.7.255
+	{ 0xcbbd1000, 0xcbbd59ff, REGISTRY_APNIC      }, // 203.189.16.0    - 203.189.89.255
 	{ 0xcbbd5b00, 0xcbbde7ff, REGISTRY_APNIC      }, // 203.189.91.0    - 203.189.231.255
 	{ 0xcbbde800, 0xcbbdefff, REGISTRY_RIPENCC    }, // 203.189.232.0   - 203.189.239.255
 	{ 0xcbbdf000, 0xcbbe25ff, REGISTRY_APNIC      }, // 203.189.240.0   - 203.190.37.255
@@ -28052,7 +29020,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xcc085000, 0xcc0853ff, REGISTRY_RIPENCC    }, // 204.8.80.0      - 204.8.83.255
 	{ 0xcc085400, 0xcc08cbff, REGISTRY_ARIN       }, // 204.8.84.0      - 204.8.203.255
 	{ 0xcc08cc00, 0xcc08cfff, REGISTRY_AFRINIC    }, // 204.8.204.0     - 204.8.207.255
-	{ 0xcc08d000, 0xcc0affff, REGISTRY_ARIN       }, // 204.8.208.0     - 204.10.255.255
+	{ 0xcc08d000, 0xcc0a5fff, REGISTRY_ARIN       }, // 204.8.208.0     - 204.10.95.255
+	{ 0xcc0a6000, 0xcc0a67ff, REGISTRY_RIPENCC    }, // 204.10.96.0     - 204.10.103.255
+	{ 0xcc0a6800, 0xcc0affff, REGISTRY_ARIN       }, // 204.10.104.0    - 204.10.255.255
 	{ 0xcc0b0000, 0xcc0b03ff, REGISTRY_RIPENCC    }, // 204.11.0.0      - 204.11.3.255
 	{ 0xcc0b0400, 0xcc0c7fff, REGISTRY_ARIN       }, // 204.11.4.0      - 204.12.127.255
 	{ 0xcc0c8000, 0xcc0c8fff, REGISTRY_AFRINIC    }, // 204.12.128.0    - 204.12.143.255
@@ -28122,7 +29092,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xcc638c00, 0xcc638cff, REGISTRY_RIPENCC    }, // 204.99.140.0    - 204.99.140.255
 	{ 0xcc638d00, 0xcc6e07ff, REGISTRY_ARIN       }, // 204.99.141.0    - 204.110.7.255
 	{ 0xcc6e0800, 0xcc6e0fff, REGISTRY_APNIC      }, // 204.110.8.0     - 204.110.15.255
-	{ 0xcc6e1000, 0xcc7c67ff, REGISTRY_ARIN       }, // 204.110.16.0    - 204.124.103.255
+	{ 0xcc6e1000, 0xcc73f7ff, REGISTRY_ARIN       }, // 204.110.16.0    - 204.115.247.255
+	{ 0xcc73f800, 0xcc73fbff, REGISTRY_APNIC      }, // 204.115.248.0   - 204.115.251.255
+	{ 0xcc73fc00, 0xcc7c67ff, REGISTRY_ARIN       }, // 204.115.252.0   - 204.124.103.255
 	{ 0xcc7c6800, 0xcc7c6bff, REGISTRY_LACNIC     }, // 204.124.104.0   - 204.124.107.255
 	{ 0xcc7c6c00, 0xcc7e0bff, REGISTRY_ARIN       }, // 204.124.108.0   - 204.126.11.255
 	{ 0xcc7e0c00, 0xcc7e0dff, REGISTRY_LACNIC     }, // 204.126.12.0    - 204.126.13.255
@@ -28170,13 +29142,17 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xccae6400, 0xccae64ff, REGISTRY_RIPENCC    }, // 204.174.100.0   - 204.174.100.255
 	{ 0xccae6500, 0xccbb68ff, REGISTRY_ARIN       }, // 204.174.101.0   - 204.187.104.255
 	{ 0xccbb6900, 0xccbb69ff, REGISTRY_RIPENCC    }, // 204.187.105.0   - 204.187.105.255
-	{ 0xccbb6a00, 0xccc26fff, REGISTRY_ARIN       }, // 204.187.106.0   - 204.194.111.255
+	{ 0xccbb6a00, 0xccbc87ff, REGISTRY_ARIN       }, // 204.187.106.0   - 204.188.135.255
+	{ 0xccbc8800, 0xccbc8fff, REGISTRY_RIPENCC    }, // 204.188.136.0   - 204.188.143.255
+	{ 0xccbc9000, 0xccc26fff, REGISTRY_ARIN       }, // 204.188.144.0   - 204.194.111.255
 	{ 0xccc27000, 0xccc277ff, REGISTRY_LACNIC     }, // 204.194.112.0   - 204.194.119.255
 	{ 0xccc27800, 0xcce129ff, REGISTRY_ARIN       }, // 204.194.120.0   - 204.225.41.255
 	{ 0xcce12a00, 0xcce12bff, REGISTRY_LACNIC     }, // 204.225.42.0    - 204.225.43.255
 	{ 0xcce12c00, 0xcce1d9ff, REGISTRY_ARIN       }, // 204.225.44.0    - 204.225.217.255
 	{ 0xcce1da00, 0xcce1daff, REGISTRY_RIPENCC    }, // 204.225.218.0   - 204.225.218.255
-	{ 0xcce1db00, 0xcceb1fff, REGISTRY_ARIN       }, // 204.225.219.0   - 204.235.31.255
+	{ 0xcce1db00, 0xcce4ffff, REGISTRY_ARIN       }, // 204.225.219.0   - 204.228.255.255
+	{ 0xcce50000, 0xcce51fff, REGISTRY_APNIC      }, // 204.229.0.0     - 204.229.31.255
+	{ 0xcce52000, 0xcceb1fff, REGISTRY_ARIN       }, // 204.229.32.0    - 204.235.31.255
 	{ 0xcceb2000, 0xcceb2bff, REGISTRY_AFRINIC    }, // 204.235.32.0    - 204.235.43.255
 	{ 0xcceb2c00, 0xcceb67ff, REGISTRY_ARIN       }, // 204.235.44.0    - 204.235.103.255
 	{ 0xcceb6800, 0xcceb68ff, REGISTRY_RIPENCC    }, // 204.235.104.0   - 204.235.104.255
@@ -28190,7 +29166,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xcd849000, 0xcd8497ff, REGISTRY_RIPENCC    }, // 205.132.144.0   - 205.132.151.255
 	{ 0xcd849800, 0xcd86f3ff, REGISTRY_ARIN       }, // 205.132.152.0   - 205.134.243.255
 	{ 0xcd86f400, 0xcd86f7ff, REGISTRY_RIPENCC    }, // 205.134.244.0   - 205.134.247.255
-	{ 0xcd86f800, 0xcd930fff, REGISTRY_ARIN       }, // 205.134.248.0   - 205.147.15.255
+	{ 0xcd86f800, 0xcd8cafff, REGISTRY_ARIN       }, // 205.134.248.0   - 205.140.175.255
+	{ 0xcd8cb000, 0xcd8cbfff, REGISTRY_RIPENCC    }, // 205.140.176.0   - 205.140.191.255
+	{ 0xcd8cc000, 0xcd930fff, REGISTRY_ARIN       }, // 205.140.192.0   - 205.147.15.255
 	{ 0xcd931000, 0xcd931fff, REGISTRY_RIPENCC    }, // 205.147.16.0    - 205.147.31.255
 	{ 0xcd932000, 0xcd935fff, REGISTRY_ARIN       }, // 205.147.32.0    - 205.147.95.255
 	{ 0xcd936000, 0xcd936fff, REGISTRY_APNIC      }, // 205.147.96.0    - 205.147.111.255
@@ -28211,8 +29189,10 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xcdb20000, 0xcdb292ff, REGISTRY_ARIN       }, // 205.178.0.0     - 205.178.146.255
 	{ 0xcdb29300, 0xcdb293ff, REGISTRY_LACNIC     }, // 205.178.147.0   - 205.178.147.255
 	{ 0xcdb29400, 0xcdb2afff, REGISTRY_ARIN       }, // 205.178.148.0   - 205.178.175.255
-	{ 0xcdb2b000, 0xcdb2b0ff, REGISTRY_RIPENCC    }, // 205.178.176.0   - 205.178.176.255
-	{ 0xcdb2b100, 0xcdbbffff, REGISTRY_ARIN       }, // 205.178.177.0   - 205.187.255.255
+	{ 0xcdb2b000, 0xcdb2b1ff, REGISTRY_RIPENCC    }, // 205.178.176.0   - 205.178.177.255
+	{ 0xcdb2b200, 0xcdb2b5ff, REGISTRY_ARIN       }, // 205.178.178.0   - 205.178.181.255
+	{ 0xcdb2b600, 0xcdb2b6ff, REGISTRY_RIPENCC    }, // 205.178.182.0   - 205.178.182.255
+	{ 0xcdb2b700, 0xcdbbffff, REGISTRY_ARIN       }, // 205.178.183.0   - 205.187.255.255
 	{ 0xcdbc0000, 0xcdbcffff, REGISTRY_RIPENCC    }, // 205.188.0.0     - 205.188.255.255
 	{ 0xcdbd0000, 0xcdbd9fff, REGISTRY_ARIN       }, // 205.189.0.0     - 205.189.159.255
 	{ 0xcdbda000, 0xcdbda0ff, REGISTRY_APNIC      }, // 205.189.160.0   - 205.189.160.255
@@ -28254,13 +29234,27 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xce0f2000, 0xce0f3fff, REGISTRY_RIPENCC    }, // 206.15.32.0     - 206.15.63.255
 	{ 0xce0f4000, 0xce0f7fff, REGISTRY_ARIN       }, // 206.15.64.0     - 206.15.127.255
 	{ 0xce0f8000, 0xce0f80ff, REGISTRY_LACNIC     }, // 206.15.128.0    - 206.15.128.255
-	{ 0xce0f8100, 0xce34ffff, REGISTRY_ARIN       }, // 206.15.129.0    - 206.52.255.255
+	{ 0xce0f8100, 0xce187fff, REGISTRY_ARIN       }, // 206.15.129.0    - 206.24.127.255
+	{ 0xce188000, 0xce189fff, REGISTRY_RIPENCC    }, // 206.24.128.0    - 206.24.159.255
+	{ 0xce18a000, 0xce1cb7ff, REGISTRY_ARIN       }, // 206.24.160.0    - 206.28.183.255
+	{ 0xce1cb800, 0xce1cbfff, REGISTRY_RIPENCC    }, // 206.28.184.0    - 206.28.191.255
+	{ 0xce1cc000, 0xce1d8fff, REGISTRY_ARIN       }, // 206.28.192.0    - 206.29.143.255
+	{ 0xce1d9000, 0xce1d9fff, REGISTRY_RIPENCC    }, // 206.29.144.0    - 206.29.159.255
+	{ 0xce1da000, 0xce2cbfff, REGISTRY_ARIN       }, // 206.29.160.0    - 206.44.191.255
+	{ 0xce2cc000, 0xce2cdfff, REGISTRY_RIPENCC    }, // 206.44.192.0    - 206.44.223.255
+	{ 0xce2ce000, 0xce34ffff, REGISTRY_ARIN       }, // 206.44.224.0    - 206.52.255.255
 	{ 0xce350000, 0xce3503ff, REGISTRY_RIPENCC    }, // 206.53.0.0      - 206.53.3.255
 	{ 0xce350400, 0xce479eff, REGISTRY_ARIN       }, // 206.53.4.0      - 206.71.158.255
 	{ 0xce479f00, 0xce479fff, REGISTRY_RIPENCC    }, // 206.71.159.0    - 206.71.159.255
 	{ 0xce47a000, 0xce535fff, REGISTRY_ARIN       }, // 206.71.160.0    - 206.83.95.255
 	{ 0xce536000, 0xce537fff, REGISTRY_APNIC      }, // 206.83.96.0     - 206.83.127.255
-	{ 0xce538000, 0xce6d43ff, REGISTRY_ARIN       }, // 206.83.128.0    - 206.109.67.255
+	{ 0xce538000, 0xce603fff, REGISTRY_ARIN       }, // 206.83.128.0    - 206.96.63.255
+	{ 0xce604000, 0xce605fff, REGISTRY_RIPENCC    }, // 206.96.64.0     - 206.96.95.255
+	{ 0xce606000, 0xce6117ff, REGISTRY_ARIN       }, // 206.96.96.0     - 206.97.23.255
+	{ 0xce611800, 0xce611fff, REGISTRY_RIPENCC    }, // 206.97.24.0     - 206.97.31.255
+	{ 0xce612000, 0xce6377ff, REGISTRY_ARIN       }, // 206.97.32.0     - 206.99.119.255
+	{ 0xce637800, 0xce637fff, REGISTRY_RIPENCC    }, // 206.99.120.0    - 206.99.127.255
+	{ 0xce638000, 0xce6d43ff, REGISTRY_ARIN       }, // 206.99.128.0    - 206.109.67.255
 	{ 0xce6d4400, 0xce6d4bff, REGISTRY_APNIC      }, // 206.109.68.0    - 206.109.75.255
 	{ 0xce6d4c00, 0xce6dc5ff, REGISTRY_ARIN       }, // 206.109.76.0    - 206.109.197.255
 	{ 0xce6dc600, 0xce6dc6ff, REGISTRY_RIPENCC    }, // 206.109.198.0   - 206.109.198.255
@@ -28270,9 +29264,23 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xce7c6800, 0xce7c6fff, REGISTRY_RIPENCC    }, // 206.124.104.0   - 206.124.111.255
 	{ 0xce7c7000, 0xce7f8fff, REGISTRY_ARIN       }, // 206.124.112.0   - 206.127.143.255
 	{ 0xce7f9000, 0xce7f9fff, REGISTRY_APNIC      }, // 206.127.144.0   - 206.127.159.255
-	{ 0xce7fa000, 0xce83bfff, REGISTRY_ARIN       }, // 206.127.160.0   - 206.131.191.255
+	{ 0xce7fa000, 0xce801fff, REGISTRY_ARIN       }, // 206.127.160.0   - 206.128.31.255
+	{ 0xce802000, 0xce803fff, REGISTRY_RIPENCC    }, // 206.128.32.0    - 206.128.63.255
+	{ 0xce804000, 0xce806fff, REGISTRY_ARIN       }, // 206.128.64.0    - 206.128.111.255
+	{ 0xce807000, 0xce8077ff, REGISTRY_RIPENCC    }, // 206.128.112.0   - 206.128.119.255
+	{ 0xce807800, 0xce80bfff, REGISTRY_ARIN       }, // 206.128.120.0   - 206.128.191.255
+	{ 0xce80c000, 0xce80cfff, REGISTRY_RIPENCC    }, // 206.128.192.0   - 206.128.207.255
+	{ 0xce80d000, 0xce80d7ff, REGISTRY_ARIN       }, // 206.128.208.0   - 206.128.215.255
+	{ 0xce80d800, 0xce80dbff, REGISTRY_RIPENCC    }, // 206.128.216.0   - 206.128.219.255
+	{ 0xce80dc00, 0xce83bfff, REGISTRY_ARIN       }, // 206.128.220.0   - 206.131.191.255
 	{ 0xce83c000, 0xce83cfff, REGISTRY_APNIC      }, // 206.131.192.0   - 206.131.207.255
-	{ 0xce83d000, 0xcea0ffff, REGISTRY_ARIN       }, // 206.131.208.0   - 206.160.255.255
+	{ 0xce83d000, 0xce972fff, REGISTRY_ARIN       }, // 206.131.208.0   - 206.151.47.255
+	{ 0xce973000, 0xce973fff, REGISTRY_RIPENCC    }, // 206.151.48.0    - 206.151.63.255
+	{ 0xce974000, 0xce995fff, REGISTRY_ARIN       }, // 206.151.64.0    - 206.153.95.255
+	{ 0xce996000, 0xce997fff, REGISTRY_RIPENCC    }, // 206.153.96.0    - 206.153.127.255
+	{ 0xce998000, 0xce9a2fff, REGISTRY_ARIN       }, // 206.153.128.0   - 206.154.47.255
+	{ 0xce9a3000, 0xce9a37ff, REGISTRY_RIPENCC    }, // 206.154.48.0    - 206.154.55.255
+	{ 0xce9a3800, 0xcea0ffff, REGISTRY_ARIN       }, // 206.154.56.0    - 206.160.255.255
 	{ 0xcea10000, 0xcea1ffff, REGISTRY_APNIC      }, // 206.161.0.0     - 206.161.255.255
 	{ 0xcea20000, 0xcea720ff, REGISTRY_ARIN       }, // 206.162.0.0     - 206.167.32.255
 	{ 0xcea72100, 0xcea721ff, REGISTRY_RIPENCC    }, // 206.167.33.0    - 206.167.33.255
@@ -28280,7 +29288,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xcea80400, 0xcea807ff, REGISTRY_LACNIC     }, // 206.168.4.0     - 206.168.7.255
 	{ 0xcea80800, 0xcea847ff, REGISTRY_ARIN       }, // 206.168.8.0     - 206.168.71.255
 	{ 0xcea84800, 0xcea84fff, REGISTRY_RIPENCC    }, // 206.168.72.0    - 206.168.79.255
-	{ 0xcea85000, 0xcebedbff, REGISTRY_ARIN       }, // 206.168.80.0    - 206.190.219.255
+	{ 0xcea85000, 0xcebb7fff, REGISTRY_ARIN       }, // 206.168.80.0    - 206.187.127.255
+	{ 0xcebb8000, 0xcebbbfff, REGISTRY_RIPENCC    }, // 206.187.128.0   - 206.187.191.255
+	{ 0xcebbc000, 0xcebedbff, REGISTRY_ARIN       }, // 206.187.192.0   - 206.190.219.255
 	{ 0xcebedc00, 0xcebedfff, REGISTRY_RIPENCC    }, // 206.190.220.0   - 206.190.223.255
 	{ 0xcebee000, 0xcec31fff, REGISTRY_ARIN       }, // 206.190.224.0   - 206.195.31.255
 	{ 0xcec32000, 0xcec33fff, REGISTRY_RIPENCC    }, // 206.195.32.0    - 206.195.63.255
@@ -28340,7 +29350,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xcf2d0000, 0xcf2d0fff, REGISTRY_RIPENCC    }, // 207.45.0.0      - 207.45.15.255
 	{ 0xcf2d1000, 0xcf2d17ff, REGISTRY_ARIN       }, // 207.45.16.0     - 207.45.23.255
 	{ 0xcf2d1800, 0xcf2d1fff, REGISTRY_RIPENCC    }, // 207.45.24.0     - 207.45.31.255
-	{ 0xcf2d2000, 0xcf413bff, REGISTRY_ARIN       }, // 207.45.32.0     - 207.65.59.255
+	{ 0xcf2d2000, 0xcf327fff, REGISTRY_ARIN       }, // 207.45.32.0     - 207.50.127.255
+	{ 0xcf328000, 0xcf328fff, REGISTRY_RIPENCC    }, // 207.50.128.0    - 207.50.143.255
+	{ 0xcf329000, 0xcf413bff, REGISTRY_ARIN       }, // 207.50.144.0    - 207.65.59.255
 	{ 0xcf413c00, 0xcf413fff, REGISTRY_APNIC      }, // 207.65.60.0     - 207.65.63.255
 	{ 0xcf414000, 0xcf417fff, REGISTRY_ARIN       }, // 207.65.64.0     - 207.65.127.255
 	{ 0xcf418000, 0xcf41ffff, REGISTRY_APNIC      }, // 207.65.128.0    - 207.65.255.255
@@ -28381,7 +29393,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xcfbc8000, 0xcfbcbfff, REGISTRY_RIPENCC    }, // 207.188.128.0   - 207.188.191.255
 	{ 0xcfbcc000, 0xcfbcffff, REGISTRY_ARIN       }, // 207.188.192.0   - 207.188.255.255
 	{ 0xcfbd0000, 0xcfbd1fff, REGISTRY_RIPENCC    }, // 207.189.0.0     - 207.189.31.255
-	{ 0xcfbd2000, 0xcfbda7ff, REGISTRY_ARIN       }, // 207.189.32.0    - 207.189.167.255
+	{ 0xcfbd2000, 0xcfbd4fff, REGISTRY_ARIN       }, // 207.189.32.0    - 207.189.79.255
+	{ 0xcfbd5000, 0xcfbd57ff, REGISTRY_RIPENCC    }, // 207.189.80.0    - 207.189.87.255
+	{ 0xcfbd5800, 0xcfbda7ff, REGISTRY_ARIN       }, // 207.189.88.0    - 207.189.167.255
 	{ 0xcfbda800, 0xcfbdabff, REGISTRY_APNIC      }, // 207.189.168.0   - 207.189.171.255
 	{ 0xcfbdac00, 0xcfbdb7ff, REGISTRY_ARIN       }, // 207.189.172.0   - 207.189.183.255
 	{ 0xcfbdb800, 0xcfbdbbff, REGISTRY_APNIC      }, // 207.189.184.0   - 207.189.187.255
@@ -28393,7 +29407,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xcfcfce00, 0xcfcfceff, REGISTRY_RIPENCC    }, // 207.207.206.0   - 207.207.206.255
 	{ 0xcfcfcf00, 0xcfcfddff, REGISTRY_ARIN       }, // 207.207.207.0   - 207.207.221.255
 	{ 0xcfcfde00, 0xcfcfdeff, REGISTRY_RIPENCC    }, // 207.207.222.0   - 207.207.222.255
-	{ 0xcfcfdf00, 0xcfd3cfff, REGISTRY_ARIN       }, // 207.207.223.0   - 207.211.207.255
+	{ 0xcfcfdf00, 0xcfcff7ff, REGISTRY_ARIN       }, // 207.207.223.0   - 207.207.247.255
+	{ 0xcfcff800, 0xcfcff9ff, REGISTRY_RIPENCC    }, // 207.207.248.0   - 207.207.249.255
+	{ 0xcfcffa00, 0xcfd3cfff, REGISTRY_ARIN       }, // 207.207.250.0   - 207.211.207.255
 	{ 0xcfd3d000, 0xcfd3d7ff, REGISTRY_RIPENCC    }, // 207.211.208.0   - 207.211.215.255
 	{ 0xcfd3d800, 0xcfe1ffff, REGISTRY_ARIN       }, // 207.211.216.0   - 207.225.255.255
 	{ 0xcfe20000, 0xcfe2ffff, REGISTRY_APNIC      }, // 207.226.0.0     - 207.226.255.255
@@ -28462,7 +29478,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xd0584400, 0xd05844ff, REGISTRY_LACNIC     }, // 208.88.68.0     - 208.88.68.255
 	{ 0xd0584500, 0xd0587fff, REGISTRY_ARIN       }, // 208.88.69.0     - 208.88.127.255
 	{ 0xd0588000, 0xd05883ff, REGISTRY_RIPENCC    }, // 208.88.128.0    - 208.88.131.255
-	{ 0xd0588400, 0xd05c9fff, REGISTRY_ARIN       }, // 208.88.132.0    - 208.92.159.255
+	{ 0xd0588400, 0xd05afbff, REGISTRY_ARIN       }, // 208.88.132.0    - 208.90.251.255
+	{ 0xd05afc00, 0xd05afdff, REGISTRY_RIPENCC    }, // 208.90.252.0    - 208.90.253.255
+	{ 0xd05afe00, 0xd05c9fff, REGISTRY_ARIN       }, // 208.90.254.0    - 208.92.159.255
 	{ 0xd05ca000, 0xd05ca7ff, REGISTRY_RIPENCC    }, // 208.92.160.0    - 208.92.167.255
 	{ 0xd05ca800, 0xd05cdfff, REGISTRY_ARIN       }, // 208.92.168.0    - 208.92.223.255
 	{ 0xd05ce000, 0xd05ce3ff, REGISTRY_RIPENCC    }, // 208.92.224.0    - 208.92.227.255
@@ -28490,9 +29508,21 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xd07a1c00, 0xd07a1dff, REGISTRY_APNIC      }, // 208.122.28.0    - 208.122.29.255
 	{ 0xd07a1e00, 0xd07bb7ff, REGISTRY_ARIN       }, // 208.122.30.0    - 208.123.183.255
 	{ 0xd07bb800, 0xd07bbfff, REGISTRY_RIPENCC    }, // 208.123.184.0   - 208.123.191.255
-	{ 0xd07bc000, 0xd0a62fff, REGISTRY_ARIN       }, // 208.123.192.0   - 208.166.47.255
-	{ 0xd0a63000, 0xd0a63fff, REGISTRY_RIPENCC    }, // 208.166.48.0    - 208.166.63.255
-	{ 0xd0a64000, 0xd107ffff, REGISTRY_ARIN       }, // 208.166.64.0    - 209.7.255.255
+	{ 0xd07bc000, 0xd0845fff, REGISTRY_ARIN       }, // 208.123.192.0   - 208.132.95.255
+	{ 0xd0846000, 0xd0847fff, REGISTRY_RIPENCC    }, // 208.132.96.0    - 208.132.127.255
+	{ 0xd0848000, 0xd08aa7ff, REGISTRY_ARIN       }, // 208.132.128.0   - 208.138.167.255
+	{ 0xd08aa800, 0xd08aafff, REGISTRY_RIPENCC    }, // 208.138.168.0   - 208.138.175.255
+	{ 0xd08ab000, 0xd0a61fff, REGISTRY_ARIN       }, // 208.138.176.0   - 208.166.31.255
+	{ 0xd0a62000, 0xd0a63fff, REGISTRY_RIPENCC    }, // 208.166.32.0    - 208.166.63.255
+	{ 0xd0a64000, 0xd0a7bfff, REGISTRY_ARIN       }, // 208.166.64.0    - 208.167.191.255
+	{ 0xd0a7c000, 0xd0a7cfff, REGISTRY_RIPENCC    }, // 208.167.192.0   - 208.167.207.255
+	{ 0xd0a7d000, 0xd0adbfff, REGISTRY_ARIN       }, // 208.167.208.0   - 208.173.191.255
+	{ 0xd0adc000, 0xd0adffff, REGISTRY_RIPENCC    }, // 208.173.192.0   - 208.173.255.255
+	{ 0xd0ae0000, 0xd0af8fff, REGISTRY_ARIN       }, // 208.174.0.0     - 208.175.143.255
+	{ 0xd0af9000, 0xd0af9fff, REGISTRY_RIPENCC    }, // 208.175.144.0   - 208.175.159.255
+	{ 0xd0afa000, 0xd0afdfff, REGISTRY_ARIN       }, // 208.175.160.0   - 208.175.223.255
+	{ 0xd0afe000, 0xd0afffff, REGISTRY_RIPENCC    }, // 208.175.224.0   - 208.175.255.255
+	{ 0xd0b00000, 0xd107ffff, REGISTRY_ARIN       }, // 208.176.0.0     - 209.7.255.255
 	{ 0xd1080000, 0xd109ffff, REGISTRY_APNIC      }, // 209.8.0.0       - 209.9.255.255
 	{ 0xd10a0000, 0xd10cffff, REGISTRY_ARIN       }, // 209.10.0.0      - 209.12.255.255
 	{ 0xd10d0000, 0xd10dffff, REGISTRY_LACNIC     }, // 209.13.0.0      - 209.13.255.255
@@ -28575,7 +29605,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xd15c9000, 0xd15c97ff, REGISTRY_RIPENCC    }, // 209.92.144.0    - 209.92.151.255
 	{ 0xd15c9800, 0xd15ebfff, REGISTRY_ARIN       }, // 209.92.152.0    - 209.94.191.255
 	{ 0xd15ec000, 0xd15edfff, REGISTRY_LACNIC     }, // 209.94.192.0    - 209.94.223.255
-	{ 0xd15ee000, 0xd163dfff, REGISTRY_ARIN       }, // 209.94.224.0    - 209.99.223.255
+	{ 0xd15ee000, 0xd1637fff, REGISTRY_ARIN       }, // 209.94.224.0    - 209.99.127.255
+	{ 0xd1638000, 0xd1638fff, REGISTRY_APNIC      }, // 209.99.128.0    - 209.99.143.255
+	{ 0xd1639000, 0xd163dfff, REGISTRY_ARIN       }, // 209.99.144.0    - 209.99.223.255
 	{ 0xd163e000, 0xd163efff, REGISTRY_LACNIC     }, // 209.99.224.0    - 209.99.239.255
 	{ 0xd163f000, 0xd163ffff, REGISTRY_ARIN       }, // 209.99.240.0    - 209.99.255.255
 	{ 0xd1640000, 0xd164ffff, REGISTRY_RIPENCC    }, // 209.100.0.0     - 209.100.255.255
@@ -28593,7 +29625,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xd17fca00, 0xd17fcaff, REGISTRY_RIPENCC    }, // 209.127.202.0   - 209.127.202.255
 	{ 0xd17fcb00, 0xd17fd3ff, REGISTRY_ARIN       }, // 209.127.203.0   - 209.127.211.255
 	{ 0xd17fd400, 0xd17fd4ff, REGISTRY_LACNIC     }, // 209.127.212.0   - 209.127.212.255
-	{ 0xd17fd500, 0xd17fdbff, REGISTRY_ARIN       }, // 209.127.213.0   - 209.127.219.255
+	{ 0xd17fd500, 0xd17fd5ff, REGISTRY_ARIN       }, // 209.127.213.0   - 209.127.213.255
+	{ 0xd17fd600, 0xd17fd6ff, REGISTRY_RIPENCC    }, // 209.127.214.0   - 209.127.214.255
+	{ 0xd17fd700, 0xd17fdbff, REGISTRY_ARIN       }, // 209.127.215.0   - 209.127.219.255
 	{ 0xd17fdc00, 0xd17fdcff, REGISTRY_RIPENCC    }, // 209.127.220.0   - 209.127.220.255
 	{ 0xd17fdd00, 0xd1833fff, REGISTRY_ARIN       }, // 209.127.221.0   - 209.131.63.255
 	{ 0xd1834000, 0xd18347ff, REGISTRY_RIPENCC    }, // 209.131.64.0    - 209.131.71.255
@@ -28606,7 +29640,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xd1837e00, 0xd1837eff, REGISTRY_RIPENCC    }, // 209.131.126.0   - 209.131.126.255
 	{ 0xd1837f00, 0xd18782ff, REGISTRY_ARIN       }, // 209.131.127.0   - 209.135.130.255
 	{ 0xd1878300, 0xd18783ff, REGISTRY_RIPENCC    }, // 209.135.131.0   - 209.135.131.255
-	{ 0xd1878400, 0xd1878dff, REGISTRY_ARIN       }, // 209.135.132.0   - 209.135.141.255
+	{ 0xd1878400, 0xd1878aff, REGISTRY_ARIN       }, // 209.135.132.0   - 209.135.138.255
+	{ 0xd1878b00, 0xd1878bff, REGISTRY_RIPENCC    }, // 209.135.139.0   - 209.135.139.255
+	{ 0xd1878c00, 0xd1878dff, REGISTRY_ARIN       }, // 209.135.140.0   - 209.135.141.255
 	{ 0xd1878e00, 0xd1878eff, REGISTRY_RIPENCC    }, // 209.135.142.0   - 209.135.142.255
 	{ 0xd1878f00, 0xd18796ff, REGISTRY_ARIN       }, // 209.135.143.0   - 209.135.150.255
 	{ 0xd1879700, 0xd18798ff, REGISTRY_RIPENCC    }, // 209.135.151.0   - 209.135.152.255
@@ -28616,7 +29652,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xd1912800, 0xd19128ff, REGISTRY_RIPENCC    }, // 209.145.40.0    - 209.145.40.255
 	{ 0xd1912900, 0xd1968fff, REGISTRY_ARIN       }, // 209.145.41.0    - 209.150.143.255
 	{ 0xd1969000, 0xd1969fff, REGISTRY_APNIC      }, // 209.150.144.0   - 209.150.159.255
-	{ 0xd196a000, 0xd1a27fff, REGISTRY_ARIN       }, // 209.150.160.0   - 209.162.127.255
+	{ 0xd196a000, 0xd1a167ff, REGISTRY_ARIN       }, // 209.150.160.0   - 209.161.103.255
+	{ 0xd1a16800, 0xd1a16bff, REGISTRY_RIPENCC    }, // 209.161.104.0   - 209.161.107.255
+	{ 0xd1a16c00, 0xd1a27fff, REGISTRY_ARIN       }, // 209.161.108.0   - 209.162.127.255
 	{ 0xd1a28000, 0xd1a29aff, REGISTRY_RIPENCC    }, // 209.162.128.0   - 209.162.154.255
 	{ 0xd1a29b00, 0xd1a29bff, REGISTRY_RIPENCC    }, // 209.162.155.0   - 209.162.155.255
 	{ 0xd1a29c00, 0xd1a29cff, REGISTRY_RIPENCC    }, // 209.162.156.0   - 209.162.156.255
@@ -28626,7 +29664,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xd1a2c800, 0xd1a2c8ff, REGISTRY_RIPENCC    }, // 209.162.200.0   - 209.162.200.255
 	{ 0xd1a2c900, 0xd1a2caff, REGISTRY_ARIN       }, // 209.162.201.0   - 209.162.202.255
 	{ 0xd1a2cb00, 0xd1a2cbff, REGISTRY_RIPENCC    }, // 209.162.203.0   - 209.162.203.255
-	{ 0xd1a2cc00, 0xd1ac05ff, REGISTRY_ARIN       }, // 209.162.204.0   - 209.172.5.255
+	{ 0xd1a2cc00, 0xd1a3ffff, REGISTRY_ARIN       }, // 209.162.204.0   - 209.163.255.255
+	{ 0xd1a40000, 0xd1a41fff, REGISTRY_RIPENCC    }, // 209.164.0.0     - 209.164.31.255
+	{ 0xd1a42000, 0xd1ac05ff, REGISTRY_ARIN       }, // 209.164.32.0    - 209.172.5.255
 	{ 0xd1ac0600, 0xd1ac07ff, REGISTRY_LACNIC     }, // 209.172.6.0     - 209.172.7.255
 	{ 0xd1ac0800, 0xd1b1afff, REGISTRY_ARIN       }, // 209.172.8.0     - 209.177.175.255
 	{ 0xd1b1b000, 0xd1b1b1ff, REGISTRY_RIPENCC    }, // 209.177.176.0   - 209.177.177.255
@@ -28643,24 +29683,30 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xd1cc7600, 0xd1cdffff, REGISTRY_ARIN       }, // 209.204.118.0   - 209.205.255.255
 	{ 0xd1ce0000, 0xd1ce1fff, REGISTRY_RIPENCC    }, // 209.206.0.0     - 209.206.31.255
 	{ 0xd1ce2000, 0xd1ce25ff, REGISTRY_ARIN       }, // 209.206.32.0    - 209.206.37.255
-	{ 0xd1ce2600, 0xd1ce27ff, REGISTRY_RIPENCC    }, // 209.206.38.0    - 209.206.39.255
+	{ 0xd1ce2600, 0xd1ce26ff, REGISTRY_RIPENCC    }, // 209.206.38.0    - 209.206.38.255
 	{ 0xd1ce2800, 0xd1d45fff, REGISTRY_ARIN       }, // 209.206.40.0    - 209.212.95.255
 	{ 0xd1d46000, 0xd1d47fff, REGISTRY_AFRINIC    }, // 209.212.96.0    - 209.212.127.255
 	{ 0xd1d48000, 0xd1d4bfff, REGISTRY_ARIN       }, // 209.212.128.0   - 209.212.191.255
 	{ 0xd1d4c000, 0xd1d4dfff, REGISTRY_APNIC      }, // 209.212.192.0   - 209.212.223.255
 	{ 0xd1d4e000, 0xd1d52fff, REGISTRY_ARIN       }, // 209.212.224.0   - 209.213.47.255
 	{ 0xd1d53000, 0xd1d53fff, REGISTRY_RIPENCC    }, // 209.213.48.0    - 209.213.63.255
-	{ 0xd1d54000, 0xd1d81fff, REGISTRY_ARIN       }, // 209.213.64.0    - 209.216.31.255
-	{ 0xd1d82000, 0xd1d827ff, REGISTRY_RIPENCC    }, // 209.216.32.0    - 209.216.39.255
-	{ 0xd1d82800, 0xd1de4cff, REGISTRY_ARIN       }, // 209.216.40.0    - 209.222.76.255
+	{ 0xd1d54000, 0xd1d7ffff, REGISTRY_ARIN       }, // 209.213.64.0    - 209.215.255.255
+	{ 0xd1d80000, 0xd1d827ff, REGISTRY_RIPENCC    }, // 209.216.0.0     - 209.216.39.255
+	{ 0xd1d82800, 0xd1d82fff, REGISTRY_ARIN       }, // 209.216.40.0    - 209.216.47.255
+	{ 0xd1d83000, 0xd1d83fff, REGISTRY_APNIC      }, // 209.216.48.0    - 209.216.63.255
+	{ 0xd1d84000, 0xd1de4cff, REGISTRY_ARIN       }, // 209.216.64.0    - 209.222.76.255
 	{ 0xd1de4d00, 0xd1de4dff, REGISTRY_RIPENCC    }, // 209.222.77.0    - 209.222.77.255
 	{ 0xd1de4e00, 0xd1e3bfff, REGISTRY_ARIN       }, // 209.222.78.0    - 209.227.191.255
 	{ 0xd1e3c000, 0xd1e3ffff, REGISTRY_RIPENCC    }, // 209.227.192.0   - 209.227.255.255
-	{ 0xd1e40000, 0xd1ed93ff, REGISTRY_ARIN       }, // 209.228.0.0     - 209.237.147.255
+	{ 0xd1e40000, 0xd1ed8cff, REGISTRY_ARIN       }, // 209.228.0.0     - 209.237.140.255
+	{ 0xd1ed8d00, 0xd1ed8dff, REGISTRY_RIPENCC    }, // 209.237.141.0   - 209.237.141.255
+	{ 0xd1ed8e00, 0xd1ed93ff, REGISTRY_ARIN       }, // 209.237.142.0   - 209.237.147.255
 	{ 0xd1ed9400, 0xd1ed95ff, REGISTRY_RIPENCC    }, // 209.237.148.0   - 209.237.149.255
 	{ 0xd1ed9600, 0xd1f7ffff, REGISTRY_ARIN       }, // 209.237.150.0   - 209.247.255.255
 	{ 0xd1f80000, 0xd1f83fff, REGISTRY_RIPENCC    }, // 209.248.0.0     - 209.248.63.255
-	{ 0xd1f84000, 0xd1fadfff, REGISTRY_ARIN       }, // 209.248.64.0    - 209.250.223.255
+	{ 0xd1f84000, 0xd1fa07ff, REGISTRY_ARIN       }, // 209.248.64.0    - 209.250.7.255
+	{ 0xd1fa0800, 0xd1fa0fff, REGISTRY_RIPENCC    }, // 209.250.8.0     - 209.250.15.255
+	{ 0xd1fa1000, 0xd1fadfff, REGISTRY_ARIN       }, // 209.250.16.0    - 209.250.223.255
 	{ 0xd1fae000, 0xd1faffff, REGISTRY_RIPENCC    }, // 209.250.224.0   - 209.250.255.255
 	{ 0xd1fb0000, 0xd1fbc2ff, REGISTRY_ARIN       }, // 209.251.0.0     - 209.251.194.255
 	{ 0xd1fbc300, 0xd1fbc5ff, REGISTRY_RIPENCC    }, // 209.251.195.0   - 209.251.197.255
@@ -28692,8 +29738,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xd408f100, 0xd408f1ff, REGISTRY_ARIN       }, // 212.8.241.0     - 212.8.241.255
 	{ 0xd408f200, 0xd408fdff, REGISTRY_RIPENCC    }, // 212.8.242.0     - 212.8.253.255
 	{ 0xd408fe00, 0xd408ffff, REGISTRY_APNIC      }, // 212.8.254.0     - 212.8.255.255
-	{ 0xd4090000, 0xd40b3fff, REGISTRY_RIPENCC    }, // 212.9.0.0       - 212.11.63.255
-	{ 0xd40b4100, 0xd40cdfff, REGISTRY_RIPENCC    }, // 212.11.65.0     - 212.12.223.255
+	{ 0xd4090000, 0xd40cdfff, REGISTRY_RIPENCC    }, // 212.9.0.0       - 212.12.223.255
 	{ 0xd40d0000, 0xd4169fff, REGISTRY_RIPENCC    }, // 212.13.0.0      - 212.22.159.255
 	{ 0xd416a000, 0xd416bfff, REGISTRY_AFRINIC    }, // 212.22.160.0    - 212.22.191.255
 	{ 0xd416c000, 0xd417cfff, REGISTRY_RIPENCC    }, // 212.22.192.0    - 212.23.207.255
@@ -28803,9 +29848,7 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xd56d3000, 0xd56d48ff, REGISTRY_RIPENCC    }, // 213.109.48.0    - 213.109.72.255
 	{ 0xd56d4900, 0xd56d49ff, REGISTRY_RIPENCC    }, // 213.109.73.0    - 213.109.73.255
 	{ 0xd56d4a00, 0xd56d5fff, REGISTRY_RIPENCC    }, // 213.109.74.0    - 213.109.95.255
-	{ 0xd56d6000, 0xd56d67ff, REGISTRY_RIPENCC    }, // 213.109.96.0    - 213.109.103.255
-	{ 0xd56d6800, 0xd56d6bff, REGISTRY_RIPENCC    }, // 213.109.104.0   - 213.109.107.255
-	{ 0xd56d6c00, 0xd56d6fff, REGISTRY_RIPENCC    }, // 213.109.108.0   - 213.109.111.255
+	{ 0xd56d6000, 0xd56d6fff, REGISTRY_RIPENCC    }, // 213.109.96.0    - 213.109.111.255
 	{ 0xd56d7000, 0xd56d8fff, REGISTRY_RIPENCC    }, // 213.109.112.0   - 213.109.143.255
 	{ 0xd56d9000, 0xd56ddfff, REGISTRY_RIPENCC    }, // 213.109.144.0   - 213.109.223.255
 	{ 0xd56de000, 0xd56defff, REGISTRY_RIPENCC    }, // 213.109.224.0   - 213.109.239.255
@@ -28902,16 +29945,23 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xd8197c00, 0xd8197fff, REGISTRY_RIPENCC    }, // 216.25.124.0    - 216.25.127.255
 	{ 0xd8198000, 0xd81adfff, REGISTRY_ARIN       }, // 216.25.128.0    - 216.26.223.255
 	{ 0xd81ae000, 0xd81affff, REGISTRY_RIPENCC    }, // 216.26.224.0    - 216.26.255.255
-	{ 0xd81b0000, 0xd81f3fff, REGISTRY_ARIN       }, // 216.27.0.0      - 216.31.63.255
+	{ 0xd81b0000, 0xd81e9fff, REGISTRY_ARIN       }, // 216.27.0.0      - 216.30.159.255
+	{ 0xd81ea000, 0xd81eadff, REGISTRY_RIPENCC    }, // 216.30.160.0    - 216.30.173.255
+	{ 0xd81eae00, 0xd81f3fff, REGISTRY_ARIN       }, // 216.30.174.0    - 216.31.63.255
 	{ 0xd81f4000, 0xd81f7fff, REGISTRY_RIPENCC    }, // 216.31.64.0     - 216.31.127.255
-	{ 0xd81f8000, 0xd82e79ff, REGISTRY_ARIN       }, // 216.31.128.0    - 216.46.121.255
+	{ 0xd81f8000, 0xd81fbfff, REGISTRY_ARIN       }, // 216.31.128.0    - 216.31.191.255
+	{ 0xd81fc000, 0xd81fcfff, REGISTRY_RIPENCC    }, // 216.31.192.0    - 216.31.207.255
+	{ 0xd81fd000, 0xd8265fff, REGISTRY_ARIN       }, // 216.31.208.0    - 216.38.95.255
+	{ 0xd8266000, 0xd82667ff, REGISTRY_RIPENCC    }, // 216.38.96.0     - 216.38.103.255
+	{ 0xd8266800, 0xd82e79ff, REGISTRY_ARIN       }, // 216.38.104.0    - 216.46.121.255
 	{ 0xd82e7a00, 0xd82e7bff, REGISTRY_APNIC      }, // 216.46.122.0    - 216.46.123.255
 	{ 0xd82e7c00, 0xd82e7dff, REGISTRY_RIPENCC    }, // 216.46.124.0    - 216.46.125.255
 	{ 0xd82e7e00, 0xd830afff, REGISTRY_ARIN       }, // 216.46.126.0    - 216.48.175.255
 	{ 0xd830b000, 0xd830bfff, REGISTRY_APNIC      }, // 216.48.176.0    - 216.48.191.255
 	{ 0xd830c000, 0xd834f4ff, REGISTRY_ARIN       }, // 216.48.192.0    - 216.52.244.255
 	{ 0xd834f500, 0xd834f5ff, REGISTRY_RIPENCC    }, // 216.52.245.0    - 216.52.245.255
-	{ 0xd834f600, 0xd83967ff, REGISTRY_ARIN       }, // 216.52.246.0    - 216.57.103.255
+	{ 0xd834f600, 0xd834f7ff, REGISTRY_APNIC      }, // 216.52.246.0    - 216.52.247.255
+	{ 0xd834f800, 0xd83967ff, REGISTRY_ARIN       }, // 216.52.248.0    - 216.57.103.255
 	{ 0xd8396800, 0xd8396fff, REGISTRY_RIPENCC    }, // 216.57.104.0    - 216.57.111.255
 	{ 0xd8397000, 0xd843e5ff, REGISTRY_ARIN       }, // 216.57.112.0    - 216.67.229.255
 	{ 0xd843e600, 0xd843e6ff, REGISTRY_RIPENCC    }, // 216.67.230.0    - 216.67.230.255
@@ -28953,7 +30003,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xd878ae00, 0xd878afff, REGISTRY_RIPENCC    }, // 216.120.174.0   - 216.120.175.255
 	{ 0xd878b000, 0xd878b3ff, REGISTRY_ARIN       }, // 216.120.176.0   - 216.120.179.255
 	{ 0xd878b400, 0xd878b5ff, REGISTRY_RIPENCC    }, // 216.120.180.0   - 216.120.181.255
-	{ 0xd878b600, 0xd87fffff, REGISTRY_ARIN       }, // 216.120.182.0   - 216.127.255.255
+	{ 0xd878b600, 0xd87eceff, REGISTRY_ARIN       }, // 216.120.182.0   - 216.126.206.255
+	{ 0xd87ecf00, 0xd87ecfff, REGISTRY_RIPENCC    }, // 216.126.207.0   - 216.126.207.255
+	{ 0xd87ed000, 0xd87fffff, REGISTRY_ARIN       }, // 216.126.208.0   - 216.127.255.255
 	{ 0xd8800000, 0xd8801fff, REGISTRY_RIPENCC    }, // 216.128.0.0     - 216.128.31.255
 	{ 0xd8802000, 0xd8912aff, REGISTRY_ARIN       }, // 216.128.32.0    - 216.145.42.255
 	{ 0xd8912b00, 0xd8912bff, REGISTRY_RIPENCC    }, // 216.145.43.0    - 216.145.43.255
@@ -28981,7 +30033,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xd89e6000, 0xd89e6fff, REGISTRY_RIPENCC    }, // 216.158.96.0    - 216.158.111.255
 	{ 0xd89e7000, 0xd8a22bff, REGISTRY_ARIN       }, // 216.158.112.0   - 216.162.43.255
 	{ 0xd8a22c00, 0xd8a22fff, REGISTRY_RIPENCC    }, // 216.162.44.0    - 216.162.47.255
-	{ 0xd8a23000, 0xd8a2c5ff, REGISTRY_ARIN       }, // 216.162.48.0    - 216.162.197.255
+	{ 0xd8a23000, 0xd8a2bfff, REGISTRY_ARIN       }, // 216.162.48.0    - 216.162.191.255
+	{ 0xd8a2c000, 0xd8a2c0ff, REGISTRY_RIPENCC    }, // 216.162.192.0   - 216.162.192.255
+	{ 0xd8a2c100, 0xd8a2c5ff, REGISTRY_ARIN       }, // 216.162.193.0   - 216.162.197.255
 	{ 0xd8a2c600, 0xd8a2c7ff, REGISTRY_RIPENCC    }, // 216.162.198.0   - 216.162.199.255
 	{ 0xd8a2c800, 0xd8a2c8ff, REGISTRY_RIPENCC    }, // 216.162.200.0   - 216.162.200.255
 	{ 0xd8a2c900, 0xd8a2efff, REGISTRY_ARIN       }, // 216.162.201.0   - 216.162.239.255
@@ -28997,7 +30051,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xd8aa7300, 0xd8aa73ff, REGISTRY_RIPENCC    }, // 216.170.115.0   - 216.170.115.255
 	{ 0xd8aa7400, 0xd8ab6fff, REGISTRY_ARIN       }, // 216.170.116.0   - 216.171.111.255
 	{ 0xd8ab7000, 0xd8ab7fff, REGISTRY_APNIC      }, // 216.171.112.0   - 216.171.127.255
-	{ 0xd8ab8000, 0xd8ac3fff, REGISTRY_ARIN       }, // 216.171.128.0   - 216.172.63.255
+	{ 0xd8ab8000, 0xd8aba7ff, REGISTRY_ARIN       }, // 216.171.128.0   - 216.171.167.255
+	{ 0xd8aba800, 0xd8abafff, REGISTRY_RIPENCC    }, // 216.171.168.0   - 216.171.175.255
+	{ 0xd8abb000, 0xd8ac3fff, REGISTRY_ARIN       }, // 216.171.176.0   - 216.172.63.255
 	{ 0xd8ac4000, 0xd8ac4fff, REGISTRY_RIPENCC    }, // 216.172.64.0    - 216.172.79.255
 	{ 0xd8ac5000, 0xd8ad3fff, REGISTRY_ARIN       }, // 216.172.80.0    - 216.173.63.255
 	{ 0xd8ad4000, 0xd8ad7fff, REGISTRY_RIPENCC    }, // 216.173.64.0    - 216.173.127.255
@@ -29061,7 +30117,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xd8ebfc00, 0xd8ebffff, REGISTRY_ARIN       }, // 216.235.252.0   - 216.235.255.255
 	{ 0xd8ec0000, 0xd8ec3fff, REGISTRY_RIPENCC    }, // 216.236.0.0     - 216.236.63.255
 	{ 0xd8ec4000, 0xd8ecafff, REGISTRY_ARIN       }, // 216.236.64.0    - 216.236.175.255
-	{ 0xd8ecc000, 0xd8f0ffff, REGISTRY_ARIN       }, // 216.236.192.0   - 216.240.255.255
+	{ 0xd8ecc000, 0xd8efbfff, REGISTRY_ARIN       }, // 216.236.192.0   - 216.239.191.255
+	{ 0xd8efc000, 0xd8efdfff, REGISTRY_RIPENCC    }, // 216.239.192.0   - 216.239.223.255
+	{ 0xd8efe000, 0xd8f0ffff, REGISTRY_ARIN       }, // 216.239.224.0   - 216.240.255.255
 	{ 0xd8f10000, 0xd8f11fff, REGISTRY_LACNIC     }, // 216.241.0.0     - 216.241.31.255
 	{ 0xd8f12000, 0xd8f17fff, REGISTRY_ARIN       }, // 216.241.32.0    - 216.241.127.255
 	{ 0xd8f18000, 0xd8f19fff, REGISTRY_RIPENCC    }, // 216.241.128.0   - 216.241.159.255
@@ -29107,8 +30165,8 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xd90ae100, 0xd90ae1ff, REGISTRY_RIPENCC    }, // 217.10.225.0    - 217.10.225.255
 	{ 0xd90ae200, 0xd90ae2ff, REGISTRY_APNIC      }, // 217.10.226.0    - 217.10.226.255
 	{ 0xd90ae300, 0xd90ae4ff, REGISTRY_ARIN       }, // 217.10.227.0    - 217.10.228.255
-	{ 0xd90ae500, 0xd90ae7ff, REGISTRY_APNIC      }, // 217.10.229.0    - 217.10.231.255
-	{ 0xd90ae800, 0xd90babff, REGISTRY_RIPENCC    }, // 217.10.232.0    - 217.11.171.255
+	{ 0xd90ae500, 0xd90ae9ff, REGISTRY_APNIC      }, // 217.10.229.0    - 217.10.233.255
+	{ 0xd90aea00, 0xd90babff, REGISTRY_RIPENCC    }, // 217.10.234.0    - 217.11.171.255
 	{ 0xd90bac00, 0xd90badff, REGISTRY_ARIN       }, // 217.11.172.0    - 217.11.173.255
 	{ 0xd90bae00, 0xd90e4fff, REGISTRY_RIPENCC    }, // 217.11.174.0    - 217.14.79.255
 	{ 0xd90e5000, 0xd90e5fff, REGISTRY_AFRINIC    }, // 217.14.80.0     - 217.14.95.255
@@ -29184,7 +30242,9 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xda644500, 0xda6445ff, REGISTRY_APNIC      }, // 218.100.69.0    - 218.100.69.255
 	{ 0xda644700, 0xda644eff, REGISTRY_APNIC      }, // 218.100.71.0    - 218.100.78.255
 	{ 0xda645000, 0xda6455ff, REGISTRY_APNIC      }, // 218.100.80.0    - 218.100.85.255
-	{ 0xda645700, 0xdafdffff, REGISTRY_APNIC      }, // 218.100.87.0    - 218.253.255.255
+	{ 0xda645700, 0xdad5ffff, REGISTRY_APNIC      }, // 218.100.87.0    - 218.213.255.255
+	{ 0xdad60000, 0xdad6ffff, REGISTRY_ARIN       }, // 218.214.0.0     - 218.214.255.255
+	{ 0xdad70000, 0xdafdffff, REGISTRY_APNIC      }, // 218.215.0.0     - 218.253.255.255
 	{ 0xdafe0000, 0xdafeffff, REGISTRY_RIPENCC    }, // 218.254.0.0     - 218.254.255.255
 	{ 0xdaff0000, 0xdc29ffff, REGISTRY_APNIC      }, // 218.255.0.0     - 220.41.255.255
 	{ 0xdc2a0000, 0xdc2bffff, REGISTRY_RIPENCC    }, // 220.42.0.0      - 220.43.255.255
@@ -29205,13 +30265,15 @@ static const s_ipv4addr_assignment dbipv4addr_assignment[] = {
 	{ 0xdc9e5000, 0xdc9ec3ff, REGISTRY_APNIC      }, // 220.158.80.0    - 220.158.195.255
 	{ 0xdc9ec400, 0xdc9ec7ff, REGISTRY_RIPENCC    }, // 220.158.196.0   - 220.158.199.255
 	{ 0xdc9ec800, 0xdc9ed7ff, REGISTRY_APNIC      }, // 220.158.200.0   - 220.158.215.255
-	{ 0xdc9edc00, 0xdea75fff, REGISTRY_APNIC      }, // 220.158.220.0   - 222.167.95.255
+	{ 0xdc9edc00, 0xde7affff, REGISTRY_APNIC      }, // 220.158.220.0   - 222.122.255.255
+	{ 0xde7c0000, 0xdea75fff, REGISTRY_APNIC      }, // 222.124.0.0     - 222.167.95.255
 	{ 0xdea76000, 0xdea77fff, REGISTRY_RIPENCC    }, // 222.167.96.0    - 222.167.127.255
 	{ 0xdea78000, 0xdea7bfff, REGISTRY_APNIC      }, // 222.167.128.0   - 222.167.191.255
 	{ 0xdea7c000, 0xdea7ffff, REGISTRY_RIPENCC    }, // 222.167.192.0   - 222.167.255.255
 	{ 0xdea80000, 0xdf1977ff, REGISTRY_APNIC      }, // 222.168.0.0     - 223.25.119.255
 	{ 0xdf197800, 0xdf197fff, REGISTRY_RIPENCC    }, // 223.25.120.0    - 223.25.127.255
-	{ 0xdf198000, 0xdf1b6fff, REGISTRY_APNIC      }, // 223.25.128.0    - 223.27.111.255
+	{ 0xdf198000, 0xdf19bfff, REGISTRY_APNIC      }, // 223.25.128.0    - 223.25.191.255
+	{ 0xdf19e000, 0xdf1b6fff, REGISTRY_APNIC      }, // 223.25.224.0    - 223.27.111.255
 	{ 0xdf1b7000, 0xdf1b72ff, REGISTRY_RIPENCC    }, // 223.27.112.0    - 223.27.114.255
 	{ 0xdf1b7300, 0xdf1b73ff, REGISTRY_LACNIC     }, // 223.27.115.0    - 223.27.115.255
 	{ 0xdf1b7400, 0xdfa55fff, REGISTRY_APNIC      }, // 223.27.116.0    - 223.165.95.255
