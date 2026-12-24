@@ -39,6 +39,9 @@ case "$OSTYPE" in
     freebsd*|openbsd*)
 	# *BSD has somehow issue with -T, so remove it
 	perl -pi -e "s/perl -w -T/perl -w/" ipv6calcweb.cgi || exit 1
+	if ! grep -q "perl -w -T" ipv6calcweb.cgi; then
+		echo "WARNING: taint mode (-T) was stripped from ipv6calcweb.cgi - not supported on this platform"
+	fi
 	;;
 esac
 

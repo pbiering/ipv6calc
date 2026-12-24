@@ -171,7 +171,6 @@ if ( defined $ENV{'HTTP_IPV6CALCWEB_MODE'} ) {
 
 if ($mode eq "form" || $mode eq "mixed") {
 	use Digest::SHA;
-	use Digest::MD5;
 };
 
 # List of default location of files (first existing one would be choosen)
@@ -1126,7 +1125,7 @@ sub split_store($$) {
 sub print_error ($) {
 	my $message = shift;
 	if (defined $message) {
-		printf STDERR $message . "\n";
+		print STDERR $message . "\n";
 	};
 	goto("OUTPUT_BEGIN_ERROR");
 };
@@ -1486,13 +1485,13 @@ sub print_infohash ($$$;$) {
 						};
 
 						if (defined $ip) {
-							$url = $url_whoisservers{$whois_registry}->{$whois_type} . $ip;
+							$url = $url_whoisservers{$whois_registry}->{$whois_type} . uri_escape($ip);
 						} else {
 							# something strange happend
 							$flag_whoisurl = 0;
 						};
 					} else {
-						$url = $url_whoisservers{$whois_registry}->{$whois_type} . $$phash{$key};
+						$url = $url_whoisservers{$whois_registry}->{$whois_type} . uri_escape($$phash{$key});
 					};
 				} else {
 					$flag_whoisurl = 0;
@@ -1507,8 +1506,8 @@ sub print_infohash ($$$;$) {
 
 		if ($key =~ /GEONAME_ID/o && $key_lookup !~ /_(SOURCE|TYPE)$/o) {
 			$url = $url_geoname_by_id;
-			$url =~ s/#GEONAME_ID#/$$phash{$key}/g;
-			$url =~ s/#USERNAME#/$username_geonamesorg/g;
+			$url =~ s/#GEONAME_ID#/uri_escape($$phash{$key})/ge;
+			$url =~ s/#USERNAME#/uri_escape($username_geonamesorg)/ge;
 			$api_used_geonamesorg = 1;
 		} elsif ($key =~ /(LATITUDE|LONGITUDE)/o) {
 			my $combined_key;
@@ -1516,23 +1515,23 @@ sub print_infohash ($$$;$) {
 			$url = $url_openstreetmap_by_lat_lon;
 
 			if ($key =~ /LATITUDE/o) {
-				$url =~ s/#LATITUDE#/$$phash{$key}/g;
+				$url =~ s/#LATITUDE#/uri_escape($$phash{$key})/ge;
 				$combined_valid++;
 
 				$combined_key = $key;
 				$combined_key =~ s/LATITUDE/LONGITUDE/o;
 				if(defined $$phash{$combined_key}) {
-					$url =~ s/#LONGITUDE#/$$phash{$combined_key}/g;
+					$url =~ s/#LONGITUDE#/uri_escape($$phash{$combined_key})/ge;
 					$combined_valid++;
 				};
 			} elsif ($key =~ /LONGITUDE/o) {
-				$url =~ s/#LONGITUDE#/$$phash{$key}/g;
+				$url =~ s/#LONGITUDE#/uri_escape($$phash{$key})/ge;
 				$combined_valid++;
 
 				$combined_key = $key;
 				$combined_key =~ s/LONGITUDE/LATITUDE/o;
 				if(defined $$phash{$combined_key}) {
-					$url =~ s/#LATITUDE#/$$phash{$combined_key}/g;
+					$url =~ s/#LATITUDE#/uri_escape($$phash{$combined_key})/ge;
 					$combined_valid++;
 				};
 			};
@@ -1542,7 +1541,7 @@ sub print_infohash ($$$;$) {
 			};
 		} elsif ($key_lookup =~ /WEATHERSTATIONCODE/o) {
 			$url = $url_weather_com_by_station;
-			$url =~ s/#WEATHERSTATIONCODE#/$$phash{$key}/g;
+			$url =~ s/#WEATHERSTATIONCODE#/uri_escape($$phash{$key})/ge;
 		};
 		
 		&print_tagoutput ( "<font size=\"-1\">" ) if ($count_key_embedded > 0);
@@ -1559,10 +1558,10 @@ sub print_infohash ($$$;$) {
 			print ")";
 		} elsif (defined $url) {
 			&print_tagoutput ( "<a target=\"_blank\" href=\"" . $url . "\">" );
-			print $chr_quote . $$phash{$key} . $chr_quote;
+			&print_value ($$phash{$key});
 			&print_tagoutput ( "</a>" );
 		} else {
-			print $chr_quote . $$phash{$key} . $chr_quote;
+			&print_value ($$phash{$key});
 		};
 
 		&print_tagoutput ( "</font>" ) if ($count_key_embedded > 0);
@@ -1654,8 +1653,8 @@ sub print_infohash ($$$;$) {
 					my $url;
 					if ($key_lookup =~ /GEONAME_ID/o && $key_lookup !~ /_(SOURCE|TYPE)$/o) {
 						$url = $url_geoname_by_id;
-						$url =~ s/#GEONAME_ID#/$$phash{$key_result}/g;
-						$url =~ s/#USERNAME#/$username_geonamesorg/g;
+						$url =~ s/#GEONAME_ID#/uri_escape($$phash{$key_result})/ge;
+						$url =~ s/#USERNAME#/uri_escape($username_geonamesorg)/ge;
 						$api_used_geonamesorg = 1;
 						&print_tagoutput ( "<a target=\"_blank\" href=\"" . $url . "\">" );
 						$flag = 1;
@@ -1673,7 +1672,7 @@ sub print_infohash ($$$;$) {
 							$combined_key =~ s/LATITUDE/LONGITUDE/o;
 							printf STDERR "DEBUG : search for combination key slave: %s\n", $combined_key if ($debug & 0x2000);
 							if(defined $$phash{$combined_key}) {
-								$url =~ s/#LONGITUDE#/$$phash{$combined_key}/g;
+								$url =~ s/#LONGITUDE#/uri_escape($$phash{$combined_key})/ge;
 								$combined_valid++;
 							};
 						} elsif ($key_lookup =~ /LONGITUDE/o) {
@@ -1683,7 +1682,7 @@ sub print_infohash ($$$;$) {
 							$combined_key = $key_result;
 							$combined_key =~ s/LONGITUDE/LATITUDE/o;
 							if(defined $$phash{$combined_key}) {
-								$url =~ s/#LATITUDE#/$$phash{$combined_key}/g;
+								$url =~ s/#LATITUDE#/uri_escape($$phash{$combined_key})/ge;
 								$combined_valid++;
 							};
 						};
@@ -1768,6 +1767,30 @@ sub salt_generate() {
 }
 
 
+## Return secret for Anti-DoS token generation
+#  Prefers a dedicated secret file (recommended: mode 0600, e.g. "openssl rand -hex 32")
+#  Falls back to the derived salt (weak, only for backwards compatibility)
+sub token_secret() {
+	foreach my $file ("/etc/ipv6calcweb/token.secret", "/etc/sysconfig/ipv6calcweb-token.secret", "/etc/httpd/conf.d/ipv6calcweb-token.secret") {
+		if (-r $file) {
+			open(my $h, "<", $file) || next;
+			my $secret = <$h>;
+			close($h);
+			if (defined $secret) {
+				chomp($secret);
+				if (length($secret) >= 16) {
+					return($secret);
+				};
+			};
+		};
+	};
+
+	logging("NOTICE", "no token secret file found (/etc/ipv6calcweb/token.secret or /etc/sysconfig/ipv6calcweb-token.secret or /etc/httpd/conf.d/ipv6calcweb-token.secret), falling back to derived salt (weak) - please install a secret file (mode 0600)");
+
+	return(salt_generate());
+};
+
+
 sub token_generate($$$) {
 	my $remote = $_[2] || "127.0.0.1";
 
@@ -1794,16 +1817,13 @@ sub token_generate($$$) {
 
 	logging("DEBUG", "token: $token") if ($debug & 0x0100);
 
-	my $token_sha1 = Digest::SHA::sha1_hex($token);
-	my $token_md5  = Digest::MD5::md5_hex($token);
+	# Use HMAC-SHA256 with a server-side secret instead of plain (unsalted) MD5+SHA1
+	my $secret = token_secret();
+	my $token_hmac = Digest::SHA::hmac_sha256_hex($token, $secret);
 
-	chomp $token_sha1;
-	chomp $token_md5;
+	logging("DEBUG", "token/hmac-sha256: $token_hmac") if ($debug & 0x0100);
 
-	logging("DEBUG", "token/md5 : $token_md5")  if ($debug & 0x0100);
-	logging("DEBUG", "token/sha1: $token_sha1") if ($debug & 0x0100);
-
-	return($token_md5 . $token_sha1);
+	return($token_hmac);
 };
 
 ####################
@@ -1849,6 +1869,10 @@ if ( defined $ENV{'QUERY_STRING'} ) {
 				logging("ERROR", "problem with data in query_stringlet (input has unexpected chars)");
 				&print_error();
 			};
+			if ($input =~ /^\-/) {
+				logging("ERROR", "problem with data in query_stringlet (input must not begin with '-')");
+				&print_error();
+			};
 			logging("DEBUG", "QUERY_STRING contains: input=" . $input) if ($debug & 0x40);
 		} elsif ($name eq "tokenhash") {
 			if (length($value) >  $maxenvlength) {
@@ -1856,8 +1880,8 @@ if ( defined $ENV{'QUERY_STRING'} ) {
 				&print_error();
 				next;
 			};
-			if (length($value) > 32 + 40) {
-				logging("ERROR", "problem with tokenhash: " . length($value) . " chars, more than 72 chars");
+			if (length($value) > 64) {
+				logging("ERROR", "problem with tokenhash: " . length($value) . " chars, more than 64 chars");
 				&print_error();
 				next;
 			};
@@ -1947,7 +1971,11 @@ if (($debug & 0x4000) == 0) {
 
 	if ($proc_max != 0) {
 		if ((defined $bin_ps) && (-x $bin_ps)) {
-			my @proc_table = `$bin_ps -eo args`;
+			my @proc_table;
+			if (open(my $fh_ps, "-|", $bin_ps, "-eo", "args")) {
+				@proc_table = <$fh_ps>;
+				close($fh_ps);
+			};
 			@proc_list = grep /perl .*( |\/)$proc_pattern/, @proc_table;
 
 			$proc_count = scalar(@proc_list);
@@ -1972,8 +2000,8 @@ if (($debug & 0x4000) == 0) {
 if ( defined $ENV{'REMOTE_ADDR'} ) {
 	logging("DEBUG", "found environment: REMOTE_ADDR") if ($debug & 0x80);
 
-	$ENV{'REMOTE_ADDR'} =~ /^([[:xdigit:]\.\:]+)$/o;
-	if ( ! defined $1 || (length($1) > $maxenvlength)) {
+	my $matched = ($ENV{'REMOTE_ADDR'} =~ /^([[:xdigit:]\.\:]+)$/) ? $1 : undef;
+	if ( ! defined $matched || (length($matched) > $maxenvlength)) {
 		logging("ERROR", "problem with data (REMOTE_ADDR)");
 		&print_error();
 	};
@@ -1984,8 +2012,8 @@ if ( defined $ENV{'REMOTE_ADDR'} ) {
 		&print_error();
 	};
 
-	$addr_remote = $1;
-	logging("DEBUG", "environment: REMOTE_ADDR=$1") if ($debug & 0x80);
+	$addr_remote = $matched;
+	logging("DEBUG", "environment: REMOTE_ADDR=$matched") if ($debug & 0x80);
 } else {
 	$addr_remote = "127.0.0.1";
 };
@@ -2050,65 +2078,65 @@ if ($mode eq "form" || $mode eq "mixed") {
 };
 
 if ( defined $ENV{'REMOTE_HOST'} ) {
-	$ENV{'REMOTE_HOST'} =~ /^([[:alnum:]\.\-_]*)$/;
-	if ( ! defined $1 || (length($1) > $maxenvlength)) {
+	my $matched = ($ENV{'REMOTE_HOST'} =~ /^([[:alnum:]\.\-_]*)$/) ? $1 : undef;
+	if ( ! defined $matched || (length($matched) > $maxenvlength)) {
 		logging("ERROR", "problem with data (REMOTE_HOST)");
 		&print_error();
 	};
-	$name_remote = $1;
+	$name_remote = $matched;
 };
 
 if ( defined $ENV{'HTTP_USER_AGENT'} ) {
-	$ENV{'HTTP_USER_AGENT'} =~ /^([[:alnum:]\[\]\/\(\)\\\.\-+\;\: ]*)$/;
-	if ( ! defined $1 || (length($1) > $maxenvlength)) {
+	my $matched = ($ENV{'HTTP_USER_AGENT'} =~ /^([[:alnum:]\[\]\/\(\)\\\.\-+\;\: ]*)$/) ? $1 : undef;
+	if ( ! defined $matched || (length($matched) > $maxenvlength)) {
 		# not a problem, skip it
 	} else {
-		$user_agent = $1;
+		$user_agent = $matched;
 	};
 };
 
 if ( defined $ENV{'HTTP_X_FORWARDED_FOR'} ) {
-	$ENV{'HTTP_X_FORWARDED_FOR'} =~ /^([[:alnum:]\[\]\/\(\)\\\.\-+\,\: ]*)$/;
-	if ( ! defined $1 || (length($1) > $maxenvlength)) {
+	my $matched = ($ENV{'HTTP_X_FORWARDED_FOR'} =~ /^([[:alnum:]\[\]\/\(\)\\\.\-+\,\: ]*)$/) ? $1 : undef;
+	if ( ! defined $matched || (length($matched) > $maxenvlength)) {
 		# not a problem, skip it
 	} else {
-		$x_forwarded_for = $1;
+		$x_forwarded_for = $matched;
 	};
 };
 
 if ( defined $ENV{'HTTP_VIA'} ) {
-	$ENV{'HTTP_VIA'} =~ /^([[:alnum:]\[\]\/\(\)\\\.\-+\;\,\: ]*)$/;
-	if ( ! defined $1 || (length($1) > $maxenvlength)) {
+	my $matched = ($ENV{'HTTP_VIA'} =~ /^([[:alnum:]\[\]\/\(\)\\\.\-+\;\,\: ]*)$/) ? $1 : undef;
+	if ( ! defined $matched || (length($matched) > $maxenvlength)) {
 		# not a problem, skip it
 	} else {
-		$via = $1;
+		$via = $matched;
 	};
 };
 if ( defined $ENV{'SERVER_ADDR'} ) {
-	$ENV{'SERVER_ADDR'} =~ /^([[:xdigit:]\.\:]*)$/;
-	if ( ! defined $1 || (length($1) > $maxenvlength)) {
+	my $matched = ($ENV{'SERVER_ADDR'} =~ /^([[:xdigit:]\.\:]*)$/) ? $1 : undef;
+	if ( ! defined $matched || (length($matched) > $maxenvlength)) {
 		logging("ERROR", "problem with data (SERVER_ADDR)");
 		&print_error();
 	};
-	$addr_server = $1;
+	$addr_server = $matched;
 };
 
 if ( defined $ENV{'SERVER_NAME'} ) {
-	$ENV{'SERVER_NAME'} =~ /^([[:alnum:]\[\]\.\-\:_]*)$/;
-	if ( ! defined $1 || (length($1) > $maxenvlength)) {
+	my $matched = ($ENV{'SERVER_NAME'} =~ /^([[:alnum:]\[\]\.\-\:_]*)$/) ? $1 : undef;
+	if ( ! defined $matched || (length($matched) > $maxenvlength)) {
 		logging("ERROR", "problem with data (SERVER_NAME)");
 		&print_error();
 	};
-	$name_server = $1;
+	$name_server = $matched;
 };
 
 if ( defined $ENV{'SCRIPT_NAME'} ) {
-	$ENV{'SCRIPT_NAME'} =~ /^([[:alnum:]\?\%\&=\.\-\:_\/]*)$/;
-	if ( ! defined $1 || (length($1) > $maxenvlength)) {
+	my $matched = ($ENV{'SCRIPT_NAME'} =~ /^([[:alnum:]\?\%\&=\.\-\:_\/]*)$/) ? $1 : undef;
+	if ( ! defined $matched || (length($matched) > $maxenvlength)) {
 		logging("ERROR", "problem with data (SCRIPT_NAME)");
 		&print_error();
 	};
-	$script_name = $1;
+	$script_name = $matched;
 } else {
 	$script_name = "";
 };
@@ -2197,13 +2225,27 @@ sub ipv6calc_exec($$$$) {
 		return 1;
 	};
 
+	# Execute in list form (no shell involved) to prevent shell metacharacter issues
+	my @cmd = ($bin_ipv6calc, split(/\s+/, $options_ipv6calc), $addr);
+
 	if (defined $lib_ipv6calc) {
-		$option_preload = "LD_LIBRARY_PATH=$lib_ipv6calc";
+		$ENV{'LD_LIBRARY_PATH'} = $lib_ipv6calc;
 	};
 
-	logging("DEBUG", "execute: $option_preload $bin_ipv6calc $options_ipv6calc $addr") if ($debug & 0x1);
+	logging("DEBUG", "execute: " . join(" ", @cmd)) if ($debug & 0x1);
 
-	my @info = `$option_preload $bin_ipv6calc $options_ipv6calc $addr`;
+	my $fh;
+	if (! open($fh, "-|", @cmd)) {
+		logging("ERROR", "cannot execute ipv6calc ($!)");
+		if (defined $lib_ipv6calc) { delete $ENV{'LD_LIBRARY_PATH'}; };
+		return 1;
+	};
+	my @info = <$fh>;
+	close($fh);
+
+	if (defined $lib_ipv6calc) {
+		delete $ENV{'LD_LIBRARY_PATH'};
+	};
 
 	if ( $? != 0 ) {
 		logging("ERROR", "ipv6calc did not proper return ($addr)");
@@ -2625,7 +2667,7 @@ if ($mode eq "form" || $mode eq "mixed") {
 		$input = "::1";
 		$input_default = 1;
 	};
-	&print_tagoutput ( "            <input name=\"input\" type=\"text\" size=\"64\" maxlength=\" $maxenvlength\" value=\"$input\">\n" );
+	&print_tagoutput ( "            <input name=\"input\" type=\"text\" size=\"64\" maxlength=\" $maxenvlength\" value=\"" . encode_entities($input) . "\">\n" );
 	&print_tagoutput ( "            <input type=\"text\" size=\"128\" maxlength=\"128\" name=\"tokenhash\" value=\"" . $tokenhash . "\" hidden>\n" );
 	&print_tagoutput ( "            <input type=\"text\" size=\"128\" maxlength=\"128\" name=\"tokentime\" value=\"" . $tokentime . "\" hidden>\n" );
 	&print_tagoutput ( "            <input name=\"lang\" type=\"text\" size=\"128\" maxlength=\"128\" value=\"$lang\" hidden>\n" );
@@ -2642,7 +2684,11 @@ if ($mode eq "form" || $mode eq "mixed") {
 	if (defined $input && !defined $input_default) {
 		&print_tagoutput ( "      <tr>\n" );
 		&print_tagoutput ( "        <th style=\"background-color:#44DD44;\" align=\"center\" colspan=\"" . ($db_columns + 3) . "\">" );
-		print $text{'INPUT'}->{$lang} . " " . $input;
+		if ($outputformat =~ /^html/) {
+			print $text{'INPUT'}->{$lang} . " " . encode_entities($input);
+		} else {
+			print $text{'INPUT'}->{$lang} . " " . $input;
+		};
 		&print_textonly ("\n");
 		&print_tagoutput ( "</th>\n" ); # same line
 		&print_tagoutput ( "      </tr>\n" );
@@ -2709,6 +2755,15 @@ if ($mode eq "info" || $mode eq "mixed") {
 		&print_tagoutput ( "      </tr>\n" );
 		&print_infohash (\%infoh_server, \@sort_server, 'server');
 	};
+};
+
+## Print a value, HTML-escaped in HTML output modes (defense in depth against XSS)
+sub print_value($) {
+       my $value = $_[0];
+       if (defined $value && $outputformat =~ /^html/) {
+               $value = encode_entities($value);
+       };
+       print $chr_quote . $value . $chr_quote;
 };
 
 ## create uri

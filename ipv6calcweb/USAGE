@@ -1,14 +1,25 @@
-$Id$
-
 File: ipv6calcweb/ipv6calcweb.cgi
 
-1) Enable SSI on your web server
+0) create a secrets file (since 4.5.0), e.g.
+
+openssl rand -hex 32 > /etc/ipv6calcweb/token.secret && chmod 0600 /etc/ipv6calcweb/token.secret
+
+Supported locations are
+- /etc/ipv6calcweb/token.secret
+- /etc/sysconfig/ipv6calcweb-token.secret
+- /etc/httpd/conf.d/ipv6calcweb-token.secret
+
+1) use provided ipv6calcweb.conf for webserver configuration and adjust if necessary
 
 2) Copy file to /cgi-bin directory
 
-3) Adjust file settings
+3) Adjust file permisisions
 
-4) Include the CGI script like 
+In case embedding into web page:
+
+4) Enable SSI on your web server
+
+5) Include the CGI script like
 
 <!--#include virtual="/cgi-bin/ipv6calcweb.cgi" -->
 

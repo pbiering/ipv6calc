@@ -2,8 +2,7 @@
 #
 # Project    : ipv6calc/ipv6calcweb
 # File       : test_ipv6calcweb_form.sh
-# Version    : $Id$
-# Copyright  : 2012-2021 by Peter Bieringer <pb (at) bieringer.de>
+# Copyright  : 2012-2026 by Peter Bieringer <pb (at) bieringer.de>
 #
 # Information:
 #  Test script for form mode of ipv6calcweb
@@ -64,7 +63,7 @@ fi
 
 tokenhash="`echo "$OUTPUT" | grep 'name="tokenhash"' | sed 's/.* name="tokenhash" value="\([0-9a-f]*\)" .*/\1/'`"
 tokentime="`echo "$OUTPUT" | grep 'name="tokentime"' | sed 's/.* name="tokentime" value="\([0-9]*\)" .*/\1/'`"
-if [ ${#tokenhash} -ne 72 ]; then
+if [ ${#tokenhash} -ne 64 ]; then
 	echo "TEST FAILED (tokenhash extraction)"
 	echo "$OUTPUT"
 	exit 1
