@@ -1,7 +1,7 @@
 /*
  * Project    : ipv6calc
  * File       : ipv6calc/ipv6calc.c
- * Copyright  : 2001-2023 by Peter Bieringer <pb (at) bieringer.de>
+ * Copyright  : 2001-2026 by Peter Bieringer <pb (at) bieringer.de>
  * 
  * Information:
  *  Central program (main)

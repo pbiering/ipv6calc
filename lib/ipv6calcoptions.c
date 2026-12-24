@@ -1,7 +1,7 @@
 /*
  * Project    : ipv6calc
  * File       : ipv6calcoptions.c
- * Copyright  : 2013-2025 by Peter Bieringer <pb (at) bieringer.de>
+ * Copyright  : 2013-2026 by Peter Bieringer <pb (at) bieringer.de>
  *
  * Information:
  *  supporting common options
