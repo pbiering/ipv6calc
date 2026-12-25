@@ -1,7 +1,6 @@
 /*
  * Project    : ipv6calc
  * File       : librfc5569.c
- * Version    : $Id$
  * Copyright  : 2011 by Raphaël Assénat <raph (at) raphnet.net>
  *  Extensions: 2014-2015 by Peter Bieringer <pb (at) bieringer.de>
  *

@@ -1,7 +1,6 @@
 /*
  * Project    : ipv6calc
  * File       : libipv6calc_filter.h
- * Version    : $Id$
  * Copyright  : 2021-2021 by Peter Bieringer <pb (at) bieringer.de>
  * License    : GPLv2
  *

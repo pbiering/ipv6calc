@@ -2,7 +2,6 @@
 #
 # Project    : ipv6calc/databases/ipv4-assignment
 # File       : create-registry-list.pl
-# Version    : $Id$
 # Copyright  : 2002-2017 by Peter Bieringer <pb (at) bieringer.de>
 # License    : GNU GPL v2
 #
@@ -501,8 +500,6 @@ if (defined $opt_H) {
  * Project       : ipv6calc
  * File          : dbipv4_assignment.h
 |;
-	print $OUT " * Version       : \$I";
-	print $OUT "d:\$\n";
 	print $OUT qq| * Generated     : $now_string
  * Data copyright: RIPE NCC, APNIC, ARIN, LACNIC, AFRINIC, LISP
  *

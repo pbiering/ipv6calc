@@ -546,8 +546,6 @@ if (defined $opt_H) {
  * Project       : ipv6calc
  * File          : dbipv6_assignment.h
 |;
-	print $OUT " * Version       : \$I";
-	print $OUT "d:\$\n";
 	print $OUT qq| * Generated     : $now_string
  * Data copyright: IANA ARIN RIPENCC APNIC LACNIC AFRINIC
  *

@@ -2,7 +2,6 @@
 #
 # Project    : ipv6calc
 # File       : ipv6calc-create-update-ipset.sh
-# Version    : $Id$
 # Copyright  : 2021-2021 by Peter Bieringer <pb (at) bieringer.de>
 #
 # Information:

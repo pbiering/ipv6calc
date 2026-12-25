@@ -1,7 +1,6 @@
 /*
  * Project    : ipv6calc
  * File       : librfc6052.c
- * Version    : $Id$
  * Copyright  : 2015-2019 by Peter Bieringer <pb (at) bieringer.de>
  *
  * Information:

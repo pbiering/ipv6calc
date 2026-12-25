@@ -1,7 +1,6 @@
 /*
  * Project    : ipv6calc
  * File       : librfc1924.c
- * Version    : $Id$
  * Copyright  : 2001-2019 by Peter Bieringer <pb (at) bieringer.de>
  *              and 2006 by Niko Tyni <ntyni (at) iki.fi>
  *

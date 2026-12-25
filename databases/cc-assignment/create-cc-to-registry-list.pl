@@ -2,7 +2,6 @@
 #
 # Project    : ipv6calc/databases/cc-assignment
 # File       : create-cc-to-registry-list.pl
-# Version    : $Id$
 # Copyright  : 2013-2016 by Peter Bieringer <pb (at) bieringer.de>
 # License    : GNU GPL v2
 #
@@ -128,8 +127,6 @@ print OUT qq| /*
  * Project       : ipv6calc
  * File          : db_cc_reg_assignment.h
 |;
-print OUT " * Version       : \$I";
-print OUT "d:\$\n";
 print OUT qq| * Generated     : $now_string
  * Data copyright: RIPE NCC, APNIC, ARIN, LACNIC, AFRINIC
  *

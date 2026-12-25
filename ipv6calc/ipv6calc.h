@@ -1,7 +1,6 @@
 /*
  * Project    : ipv6calc
  * File       : ipv6calc.h
- * Version    : $Id$
  * Copyright  : 2001-2019 by Peter Bieringer <pb (at) bieringer.de>
  *
  * Information:

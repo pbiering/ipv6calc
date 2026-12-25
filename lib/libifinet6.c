@@ -1,7 +1,6 @@
 /*
  * Project    : ipv6calc
  * File       : libifinet6.c
- * Version    : $Id$
  * Copyright  : 2001-2017 by Peter Bieringer <pb (at) bieringer.de>
  *
  * Information:

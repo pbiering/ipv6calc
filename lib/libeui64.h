@@ -1,7 +1,6 @@
 /*
  * Project    : ipv6calc
  * File       : libeui64.h
- * Version    : $Id$
  * Copyright  : 2001-2013 by Peter Bieringer <pb (at) bieringer.de>
  *
  * Information:

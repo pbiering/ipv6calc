@@ -1,7 +1,6 @@
 /*
  * Project    : ipv6calc
  * File       : ipv6loganon.h
- * Version    : $Id$
  * Copyright  : 2007-2019 by Peter Bieringer <pb (at) bieringer.de>
  * License    : GNU GPL v2
  *

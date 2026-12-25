@@ -1,7 +1,6 @@
 /*
  * Project    : ipv6calc
  * File       : librfc2874.c
- * Version    : $Id$
  * Copyright  : 2002-2014 by Peter Bieringer <pb (at) bieringer.de>
  *
  * Information:

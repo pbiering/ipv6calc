@@ -1,7 +1,6 @@
 /*
  * Project    : ipv6calc
  * File       : libipv6addr.h
- * Version    : $Id$
  * Copyright  : 2001-2021 by Peter Bieringer <pb (at) bieringer.de> except the parts taken from kernel source
  * License    : GNU GPL v2
  *

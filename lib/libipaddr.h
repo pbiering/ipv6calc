@@ -1,7 +1,6 @@
 /*
  * Project    : ipv6calc
  * File       : libipaddr.h
- * Version    : $Id$
  * Copyright  : 2014-2021 by Peter Bieringer <pb (at) bieringer.de>
  *
  * Information:

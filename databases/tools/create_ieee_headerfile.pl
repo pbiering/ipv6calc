@@ -70,8 +70,6 @@ print OUT qq|/*
  * Project       : ipv6calc
  * File          : $OUTFILE
 |;
-print OUT " * Version       : \$Id";
-print OUT ":\$\n";
 print OUT qq| * Generated     : $now_string
  * Data copyright: IEEE
  *

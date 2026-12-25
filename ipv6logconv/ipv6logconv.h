@@ -1,7 +1,6 @@
 /*
  * Project    : ipv6calc
  * File       : ipv6logconv.h
- * Version    : $Id$
  * Copyright  : 2002-2020 by Peter Bieringer <pb (at) bieringer.de>
  * License    : GNU GPL v2
  *

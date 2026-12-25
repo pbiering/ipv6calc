@@ -2,7 +2,6 @@
 #
 # Project    : ipv6calc/databases/as-assignment
 # File       : create-registry-list.pl
-# Version    : $Id$
 # Copyright  : 2013-2013 by Peter Bieringer <pb (at) bieringer.de>
 # License    : GNU GPL v2
 #
@@ -96,8 +95,6 @@ print OUT qq| /*
  * Project       : ipv6calc
  * File          : dbasn_assignment.h
 |;
-print OUT " * Version       : \$I";
-print OUT "d:\$\n";
 print OUT qq| * Generated     : $now_string
  * Data copyright: IANA
  *

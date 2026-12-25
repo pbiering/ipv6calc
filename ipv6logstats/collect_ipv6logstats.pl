@@ -2,7 +2,6 @@
 #
 # Project    : ipv6calc/logstats
 # File       : collect_ipv6logstats.pl
-# Version    : $Id$
 # Copyright  : 2003 by Peter Bieringer <pb (at) bieringer.de>
 #
 # Collect ipv6logstats data
