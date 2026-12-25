@@ -1,15 +1,14 @@
 /*
  * Project       : ipv6calc
  * File          : dbieee_oui28.h
- * Version       : $Id$
- * Generated     : Thu Dec 24 08:38:56 2026
+ * Generated     : Fri Dec 25 17:49:35 2026
  * Data copyright: IEEE
  *
  * Information:
  *  Additional header file for libipv6calc_db_wrapper_BuiltIn.c
  */
 
-/*@unused@*/ static const char* libieee_oui28_status __attribute__ ((__unused__)) = "OUI28/20261224";
+/*@unused@*/ static const char* libieee_oui28_status __attribute__ ((__unused__)) = "OUI28/20261225";
 
 
 static const s_ieee_oui28 libieee_oui28[] = {
@@ -3171,6 +3170,8 @@ static const s_ieee_oui28 libieee_oui28[] = {
 	{ 0x743336, 0xC00000, 0xCFFFFF, "Shenzhen Handheld-Wireless Technology Co., Ltd.", "SHENZHEN-HANDHELD-WIRELESS" },
 	{ 0x743336, 0xD00000, 0xDFFFFF, "ACTECK TECHNOLOGY Co., Ltd", "ACTECK" },
 	{ 0x743336, 0xE00000, 0xEFFFFF, "Ramon Space", "RAMON-SPACE" },
+	{ 0x74546A, 0x500000, 0x5FFFFF, "Logic S.r.l.", "LOGIC" },
+	{ 0x74546A, 0xC00000, 0xCFFFFF, "Bonsai Enterprises Private Limited", "BONSAI-ENTERPRISES-PRIVATE" },
 	{ 0x745BC5, 0x000000, 0x0FFFFF, "IRS Systementwicklung GmbH", "IRS-SYSTEMENTWICKLUNG" },
 	{ 0x745BC5, 0x100000, 0x1FFFFF, "Beijing Inspiry Technology Co., Ltd.", "BEIJING-INSPIRY" },
 	{ 0x745BC5, 0x200000, 0x2FFFFF, "SIGLENT TECHNOLOGIES CO., LTD.", "SIGLENT-TECHNOLOGIES" },
@@ -5942,6 +5943,7 @@ static const s_ieee_oui28 libieee_oui28[] = {
 	{ 0xDC3918, 0xB00000, 0xBFFFFF, "SHENZHEN CHUANGWEI ELECTRONIC APPLIANCE TECH CO., LTD.", "SHENZHEN-CHUANGWEI-APPLIANCE-TECH" },
 	{ 0xDC3918, 0xC00000, 0xCFFFFF, "Yancheng Ruisuan Electronic Technology Co.,Ltd.", "YANCHENG-RUISUAN" },
 	{ 0xDC3918, 0xD00000, 0xDFFFFF, "IOSS GmbH", "IOSS" },
+	{ 0xDC3918, 0xE00000, 0xEFFFFF, "Shanghai Quality Intelligence Technology Co., Ltd.", "SHANGHAI-QUALITY-INTELLIGENCE" },
 	{ 0xDC4427, 0x000000, 0x0FFFFF, "Suritel", "SURITEL" },
 	{ 0xDC4427, 0x100000, 0x1FFFFF, "Tesla,Inc.", "TESLA" },
 	{ 0xDC4427, 0x200000, 0x2FFFFF, "Skywave Technology Co,.Ltd.", "SKYWAVE" },

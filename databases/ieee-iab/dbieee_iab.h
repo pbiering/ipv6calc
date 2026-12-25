@@ -1,15 +1,14 @@
 /*
  * Project       : ipv6calc
  * File          : dbieee_iab.h
- * Version       : $Id$
- * Generated     : Thu Dec 24 08:38:59 2026
+ * Generated     : Fri Dec 25 17:49:38 2026
  * Data copyright: IEEE
  *
  * Information:
  *  Additional header file for libipv6calc_db_wrapper_BuiltIn.c
  */
 
-/*@unused@*/ static const char* libieee_iab_status __attribute__ ((__unused__)) = "IAB/20261224";
+/*@unused@*/ static const char* libieee_iab_status __attribute__ ((__unused__)) = "IAB/20261225";
 
 
 static const s_ieee_iab libieee_iab[] = {

@@ -1,15 +1,14 @@
 /*
  * Project       : ipv6calc
  * File          : dbieee_oui36.h
- * Version       : $Id$
- * Generated     : Thu Dec 24 08:38:58 2026
+ * Generated     : Fri Dec 25 17:49:37 2026
  * Data copyright: IEEE
  *
  * Information:
  *  Additional header file for libipv6calc_db_wrapper_BuiltIn.c
  */
 
-/*@unused@*/ static const char* libieee_oui36_status __attribute__ ((__unused__)) = "OUI36/20261224";
+/*@unused@*/ static const char* libieee_oui36_status __attribute__ ((__unused__)) = "OUI36/20261225";
 
 
 static const s_ieee_oui36 libieee_oui36[] = {
@@ -5156,6 +5155,7 @@ static const s_ieee_oui36 libieee_oui36[] = {
 	{ 0x8C1F64, 0x466000, 0x466FFF, "Intamsys Technology Co.Ltd", "INTAMSYS" },
 	{ 0x8C1F64, 0x46A000, 0x46AFFF, "Pharsighted LLC", "PHARSIGHTED" },
 	{ 0x8C1F64, 0x46B000, 0x46BFFF, "PERSOL EXCEL HR PARTNERS CO., LTD.", "PERSOL-EXCEL-HR-PARTNERS" },
+	{ 0x8C1F64, 0x46C000, 0x46CFFF, "Motsumi IOT", "MOTSUMI-IOT" },
 	{ 0x8C1F64, 0x46D000, 0x46DFFF, "MB connect line GmbH", "MB-CONNECT-LINE" },
 	{ 0x8C1F64, 0x46E000, 0x46EFFF, "Optima Engineering INC.", "OPTIMA-ENGINEERING" },
 	{ 0x8C1F64, 0x46F000, 0x46FFFF, "inomatic GmbH", "INOMATIC" },

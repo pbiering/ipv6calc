@@ -1,15 +1,14 @@
 /*
  * Project       : ipv6calc
  * File          : dbieee_oui.h
- * Version       : $Id$
- * Generated     : Thu Dec 24 08:38:55 2026
+ * Generated     : Fri Dec 25 17:49:33 2026
  * Data copyright: IEEE
  *
  * Information:
  *  Additional header file for libipv6calc_db_wrapper_BuiltIn.c
  */
 
-/*@unused@*/ static const char* libieee_oui_status __attribute__ ((__unused__)) = "OUI/20261224";
+/*@unused@*/ static const char* libieee_oui_status __attribute__ ((__unused__)) = "OUI/20261225";
 
 
 static const s_ieee_oui libieee_oui[] = {
@@ -15040,6 +15039,7 @@ static const s_ieee_oui libieee_oui[] = {
 	{ 0x141BA0, "Apple, Inc.", "APPLE" },
 	{ 0x141BBD, "Volex Inc.", "VOLEX" },
 	{ 0x141BF0, "Intellimedia Systems Ltd", "INTELLIMEDIA" },
+	{ 0x141D51, "OLANIX Inc.", "OLANIX" },
 	{ 0x141F78, "Samsung Electronics Co.,Ltd", "SAMSUNG-ELECTRONICS" },
 	{ 0x141FBA, "IEEE Registration Authority", "IEEE-REGISTRATION-AUTHORITY" },
 	{ 0x142004, "zte corporation", "ZTE" },
@@ -15571,6 +15571,7 @@ static const s_ieee_oui libieee_oui[] = {
 	{ 0x1861C7, "lemonbeat GmbH", "LEMONBEAT" },
 	{ 0x18622C, "Sagemcom Broadband SAS", "SAGEMCOM-BROADBAND-SAS" },
 	{ 0x1862E4, "Texas Instruments", "TEXAS-INSTRUMENTS" },
+	{ 0x186352, "Arista Networks", "ARISTA-NETWORKS" },
 	{ 0x186472, "Hewlett Packard Enterprise", "HEWLETT-PACKARD" },
 	{ 0x186571, "Top Victory Electronics (Taiwan) Co., Ltd.", "TOP-VICTORY-ELECTRONICS-TAIWAN" },
 	{ 0x186590, "Apple, Inc.", "APPLE" },
@@ -17161,6 +17162,7 @@ static const s_ieee_oui libieee_oui[] = {
 	{ 0x28221E, "HUAWEI TECHNOLOGIES CO.,LTD", "HUAWEI-TECHNOLOGIES" },
 	{ 0x282246, "Beijing Sinoix Communication Co., LTD", "BEIJING-SINOIX-COMMUNICATION" },
 	{ 0x282373, "Digita", "DIGITA" },
+	{ 0x282399, "Zyxel Communications Corporation", "ZYXEL-COMMUNICATION" },
 	{ 0x2823E2, "Feitian Technologies Co., Ltd", "FEITIAN-TECHNOLOGIES" },
 	{ 0x2823F5, "China Mobile (Hangzhou) Information Technology Co., Ltd.", "CHINA-MOBILE-HANGZHOU-INFORMATION" },
 	{ 0x2824C9, "Amazon Technologies Inc.", "AMAZON-TECHNOLOGIES" },
@@ -22247,6 +22249,7 @@ static const s_ieee_oui libieee_oui[] = {
 	{ 0x549359, "SHENZHEN TWOWING TECHNOLOGIES CO.,LTD.", "SHENZHEN-TWOWING-TECHNOLOGIES" },
 	{ 0x549478, "Silvershore Technology Partners", "SILVERSHORE-PARTNERS" },
 	{ 0x5496CB, "AMPAK Technology Inc.", "AMPAK" },
+	{ 0x549729, "MOZ-SOURCE,SA", "MOZ-SOURCE" },
 	{ 0x549963, "Apple, Inc.", "APPLE" },
 	{ 0x549A11, "IEEE Registration Authority", "IEEE-REGISTRATION-AUTHORITY" },
 	{ 0x549A16, "Uzushio Electric Co.,Ltd.", "UZUSHIO-ELECTRIC" },
@@ -25598,6 +25601,7 @@ static const s_ieee_oui libieee_oui[] = {
 	{ 0x745327, "COMMSEN CO., LIMITED", "COMMSEN" },
 	{ 0x7453A8, "ACL Airshop BV", "ACL-AIRSHOP" },
 	{ 0x745427, "SHENZHEN FAST TECHNOLOGIES CO.,LTD", "SHENZHEN-FAST-TECHNOLOGIES" },
+	{ 0x74546A, "IEEE Registration Authority", "IEEE-REGISTRATION-AUTHORITY" },
 	{ 0x74546B, "hangzhou zhiyi communication co., ltd", "HANGZHOU-ZHIYI-COMMUNICATION" },
 	{ 0x74547D, "Cisco SPVTG", "CISCO-SPVTG" },
 	{ 0x745612, "Commscope", "COMMSCOPE" },
@@ -27946,6 +27950,7 @@ static const s_ieee_oui libieee_oui[] = {
 	{ 0x887033, "Hangzhou Silan Microelectronic Inc", "HANGZHOU-SILAN-MICROELECTRONIC" },
 	{ 0x88708C, "Lenovo Mobile Communication Technology Ltd.", "LENOVO-MOBILE-COMMUNICATION" },
 	{ 0x8870EF, "SC Professional Trading Co., Ltd.", "SC-PROFESSIONAL-TRADING" },
+	{ 0x887170, "Arista Networks", "ARISTA-NETWORKS" },
 	{ 0x8871B1, "Commscope", "COMMSCOPE" },
 	{ 0x8871E5, "Amazon Technologies Inc.", "AMAZON-TECHNOLOGIES" },
 	{ 0x887384, "Toshiba", "TOSHIBA" },
@@ -31188,6 +31193,7 @@ static const s_ieee_oui libieee_oui[] = {
 	{ 0xA4C788, "Xiaomi Communications Co Ltd", "XIAOMI-COMMUNICATION" },
 	{ 0xA4C7DE, "Cambridge Industries(Group) Co.,Ltd.", "CAMBRIDGE-INDUSTRIES-GROUP" },
 	{ 0xA4C7F6, "Extreme Networks, Inc.", "EXTREME-NETWORKS" },
+	{ 0xA4C892, "GD Midea Air-Conditioning Equipment Co.,Ltd.", "GD-MIDEA-AIR-CONDITIONING-EQUIPMENT" },
 	{ 0xA4C939, "GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD", "GUANGDONG-OPPO-MOBILE-TELECOMMUNICATIONS" },
 	{ 0xA4CAA0, "HUAWEI TECHNOLOGIES CO.,LTD", "HUAWEI-TECHNOLOGIES" },
 	{ 0xA4CB8F, "Espressif Inc.", "ESPRESSIF" },
@@ -33513,6 +33519,7 @@ static const s_ieee_oui libieee_oui[] = {
 	{ 0xBC277A, "Samsung Electronics Co.,Ltd", "SAMSUNG-ELECTRONICS" },
 	{ 0xBC282C, "e-Smart Systems Pvt. Ltd", "E-SMART-PVT" },
 	{ 0xBC2846, "NextBIT Computing Pvt. Ltd.", "NEXTBIT-COMPUTING-PVT" },
+	{ 0xBC289B, "Vehere Technologies", "VEHERE-TECHNOLOGIES" },
 	{ 0xBC28D6, "Rowley Associates Limited", "ROWLEY-ASSOCIATES" },
 	{ 0xBC2978, "Prama Hikvision India Private Limited", "PRAMA-HIKVISION-INDIA-PRIVATE" },
 	{ 0xBC2A33, "Quectel Wireless Solutions Co.,Ltd.", "QUECTEL-WIRELESS-SOLUTIONS" },
