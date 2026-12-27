@@ -2,7 +2,7 @@
 #
 # Project    : ipv6calc/ipv6calcweb
 # File       : create_ipv6calcweb.sh
-# Copyright  : 2013-2021 by Peter Bieringer <pb (at) bieringer.de>
+# Copyright  : 2013-2026 by Peter Bieringer <pb (at) bieringer.de>
 #
 # Information:
 #  create ipv6calcweb.cgi from ipv6calcweb.cgi.in
