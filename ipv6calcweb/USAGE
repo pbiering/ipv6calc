@@ -3,12 +3,14 @@ File: ipv6calcweb/ipv6calcweb.cgi
 0) create a secrets file (since 4.5.0), e.g.
 
 IPV6CALCWEB_SECRETS_FILE=/etc/ipv6calcweb/token.secret"
-openssl rand -hex 32 > $IPV6CALCWEB_SECRETS_FILE && chmod 0600 $IPV6CALCWEB_SECRETS_FILE
+openssl rand -hex 32 > $IPV6CALCWEB_SECRETS_FILE
+chmod 0600 $IPV6CALCWEB_SECRETS_FILE
 
 Supported locations are
 - /etc/ipv6calcweb/token.secret
 - /etc/sysconfig/ipv6calcweb-token.secret
-- /etc/httpd/conf/ipv6calcweb-token.secret
+
+In case "suexec" is used, it may require to adjust permission and group to permitted users to read
 
 1) use provided ipv6calcweb.conf for webserver configuration and adjust if necessary
 

@@ -1771,7 +1771,7 @@ sub salt_generate() {
 #  Prefers a dedicated secret file (recommended: mode 0600, e.g. "openssl rand -hex 32")
 #  Falls back to the derived salt (weak, only for backwards compatibility)
 sub token_secret() {
-	foreach my $file ("/etc/ipv6calcweb/token.secret", "/etc/sysconfig/ipv6calcweb-token.secret", "/etc/httpd/conf/ipv6calcweb-token.secret") {
+	foreach my $file ("/etc/ipv6calcweb/token.secret", "/etc/sysconfig/ipv6calcweb-token.secret") {
 		if (-r $file) {
 			open(my $h, "<", $file) || next;
 			my $secret = <$h>;
@@ -1785,7 +1785,7 @@ sub token_secret() {
 		};
 	};
 
-	logging("NOTICE", "no token secret file found (/etc/ipv6calcweb/token.secret or /etc/sysconfig/ipv6calcweb-token.secret or /etc/httpd/conf/ipv6calcweb-token.secret), falling back to derived salt (weak) - please install a secret file (mode 0600)");
+	logging("NOTICE", "no token secret file found (/etc/ipv6calcweb/token.secret or /etc/sysconfig/ipv6calcweb-token.secret), falling back to derived salt (weak) - please install a secret file (mode 0600)");
 
 	return(salt_generate());
 };
