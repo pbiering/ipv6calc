@@ -2,7 +2,6 @@
 #
 # Project    : ipv6calc/databases/tools
 # File       : ipv6calc-db-info.pl
-# Version    : $Id$
 # Copyright  : 2017-2017 by Peter Bieringer <pb (at) bieringer.de>
 # License    : GNU GPL v2
 #

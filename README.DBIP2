@@ -37,5 +37,3 @@ the tool can help you here:
 
 example (<key> is NOT working):
 	$ DBIP-update.sh -U  https://download.db-ip.com/key/0123456789abcdef0123456789abcdef01234567.mmdb
-
-$Id$

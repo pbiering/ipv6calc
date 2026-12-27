@@ -26,7 +26,7 @@
 
 Summary:	IPv6/IPv4 address information, format change, filter and calculation utility
 Name:		ipv6calc
-Version:	4.4.0
+Version:	4.4.1
 Release:	81%{?gittag}%{?dist}
 URL:		http://www.deepspace6.net/projects/%{name}.html
 License:	GPLv2
@@ -191,8 +191,8 @@ Default restricts access to localhost
 %package mod_ipv6calc
 Summary:	Apache module for ipv6calc
 BuildRequires:	httpd-devel psmisc curl
-Requires:	httpd >= 2.4.0
-Requires:	httpd <= 2.4.99999
+Requires:	httpd >= .0
+Requires:	httpd <= .99999
 Requires:	ipv6calc = %{version}-%{release}
 %if %{enable_shared}
 Requires:	ipv6calc-libs = %{version}-%{release}

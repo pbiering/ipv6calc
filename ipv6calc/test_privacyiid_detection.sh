@@ -2,7 +2,6 @@
 #
 # Project    : ipv6calc
 # File       : test_privacyiid_detection.sh
-# Version    : $Id$
 # Copyright  : 2012-2012 by Peter Bieringer <pb (at) bieringer.de>
 #
 # Test script for detection of a privacy IID

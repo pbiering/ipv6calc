@@ -28,5 +28,3 @@ For regular (monthls) updates of the free available databases a download tool is
 
 Commercial databases need a subscription and must be downloaded and softlinked 
 	$ cd /var/local/share/GeoIP
-
-$Id$

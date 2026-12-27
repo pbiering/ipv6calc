@@ -1,6 +1,5 @@
 # Project    : ipv6calc/databases/ipv4-assignment
 # File       : Makefile
-# Version    : $Id$
 # Copyright  : 2005-2015 by Peter Bieringer <pb (at) bieringer.de>
 #
 # Information:

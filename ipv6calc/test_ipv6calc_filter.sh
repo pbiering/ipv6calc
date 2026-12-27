@@ -2,7 +2,6 @@
 #
 # Project    : ipv6calc
 # File       : test_ipv6calc_filter.sh
-# Version    : $Id$
 # Copyright  : 2012-2021 by Peter Bieringer <pb (at) bieringer.de>
 # License    : GPLv2
 #

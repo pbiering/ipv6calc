@@ -6,7 +6,6 @@
 #
 # Project    : ipv6calc/ipv6logconv
 # File       : run_analog.sh
-# Version    : $Id$
 # Copyright  : none
 # Produced   : 2002 by Peter Bieringer <pb (at) bieringer.de>
 

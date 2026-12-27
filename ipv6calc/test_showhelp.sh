@@ -1,7 +1,5 @@
 #!/usr/bin/env bash
 
-# $Id$
-
 echo "==Standard"
 ./ipv6calc -?
 

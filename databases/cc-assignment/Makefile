@@ -1,6 +1,5 @@
 # Project    : ipv6calc/databases/cc-assignment
 # File       : Makefile
-# Version    : $Id$
 # Copyright  : 2013-2013 by Peter Bieringer <pb (at) bieringer.de>
 #
 # Information:
