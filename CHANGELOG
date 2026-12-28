@@ -11,6 +11,9 @@ Info:
 	BL = Boris Lytochkin https://github.com/lytboris/
 
 --------------------------------------------------------------------
+20261228/PB:
+	use https now for all URLs of registries
+
 20261224/PB:
 	fix: Incorrect return-value check for a 'scanf'-like function
 	ipv6calcweb: review, change hash method, optional use of host secret

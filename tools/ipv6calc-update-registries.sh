@@ -15,13 +15,13 @@
 
 get_urls() {
 	cat <<END | grep -v "^#"
-iana	http://www.iana.org/assignments/ipv4-address-space/			ipv4-address-space.xml			xml
-iana	http://www.iana.org/assignments/ipv6-unicast-address-assignments/	ipv6-unicast-address-assignments.xml	xml
-ripencc	http://ftp.ripe.net/pub/stats/ripencc/		delegated-ripencc-latest		txt
-arin	http://ftp.arin.net/pub/stats/arin/		delegated-arin-extended-latest		txt
-apnic	http://ftp.apnic.net/stats/apnic/		delegated-apnic-latest			txt
-lacnic	http://ftp.lacnic.net/pub/stats/lacnic/		delegated-lacnic-latest			txt
-afrinic	http://ftp.afrinic.net/pub/stats/afrinic/	delegated-afrinic-latest		txt
+iana	https://www.iana.org/assignments/ipv4-address-space/			ipv4-address-space.xml			xml
+iana	https://www.iana.org/assignments/ipv6-unicast-address-assignments/	ipv6-unicast-address-assignments.xml	xml
+ripencc	https://ftp.ripe.net/pub/stats/ripencc/		delegated-ripencc-latest		txt
+arin	https://ftp.arin.net/pub/stats/arin/		delegated-arin-extended-latest		txt
+apnic	https://ftp.apnic.net/stats/apnic/		delegated-apnic-latest			txt
+lacnic	https://ftp.lacnic.net/pub/stats/lacnic/		delegated-lacnic-latest			txt
+afrinic	https://ftp.afrinic.net/pub/stats/afrinic/	delegated-afrinic-latest		txt
 iana    https://www.iana.org/assignments/as-numbers/	as-numbers.txt				txt
 #lisp	https://lisp4.net.cba.upc.edu/lisp-site/	site-db					txt
 lisp	file:///usr/share/ipv6calc/db/lisp/		site-db					txt	curl
