@@ -153,15 +153,18 @@ static char     ipv6calc_cache_lri_value_geonameid[2][IPV6CALC_CACHE_LRI_SIZE][A
 static struct in_addr  ipv6calc_cache_lri_ipv4_token[IPV6CALC_CACHE_LRI_SIZE];
 #if APR_HAVE_IPV6
 static struct in6_addr ipv6calc_cache_lri_ipv6_token[IPV6CALC_CACHE_LRI_SIZE];
+#endif
 
 /* Mutex protecting the cache LRI structures against concurrent access by threads
  * (cache structures are process-wide, requests may run in parallel threads) */
 #if APR_HAS_THREADS
 static apr_thread_mutex_t *ipv6calc_cache_mutex = NULL;
-#endif
 
 #define IPV6CALC_CACHE_LOCK()   do { if (ipv6calc_cache_mutex != NULL) { apr_thread_mutex_lock(ipv6calc_cache_mutex); };   } while (0)
 #define IPV6CALC_CACHE_UNLOCK() do { if (ipv6calc_cache_mutex != NULL) { apr_thread_mutex_unlock(ipv6calc_cache_mutex); }; } while (0)
+#else
+#define IPV6CALC_CACHE_LOCK()   do { } while (0)
+#define IPV6CALC_CACHE_UNLOCK() do { } while (0)
 #endif
 
 
