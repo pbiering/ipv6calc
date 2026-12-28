@@ -13,7 +13,7 @@ DBIP_DAT_DIR_DEFAULT="@DBIP2_DB@"
 [ -z "$DBIP_DAT_DIR" -a -n "$IPV6CALC_DB_DBIP2_DIR" ] && DBIP_DAT_DIR="$IPV6CALC_DB_DBIP2_DIR"
 [ -z "$DBIP_DAT_DIR" ] && DBIP_DAT_DIR="$DBIP_DAT_DIR_DEFAULT"
 
-DBIP_DAT_URL_BASE="http://download.db-ip.com/free/"
+DBIP_DAT_URL_BASE="https://download.db-ip.com/free/"
 DBIP_DAT_FILES="dbip-country-lite-%Y-%m.mmdb.gz dbip-city-lite-%Y-%m.mmdb.gz dbip-asn-lite-%Y-%m.mmdb.gz"
 
 # optional ipv6calc-db-update-support.sh
