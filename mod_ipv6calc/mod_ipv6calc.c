@@ -45,6 +45,8 @@
 #include <http_log.h>
 #include <http_protocol.h>
 #include <apr_strings.h>
+#include <apr_thread_mutex.h>
+#include <string.h>
 
 // ipv6calc related includes
 #undef PACKAGE_BUGREPORT
@@ -151,6 +153,15 @@ static char     ipv6calc_cache_lri_value_geonameid[2][IPV6CALC_CACHE_LRI_SIZE][A
 static struct in_addr  ipv6calc_cache_lri_ipv4_token[IPV6CALC_CACHE_LRI_SIZE];
 #if APR_HAVE_IPV6
 static struct in6_addr ipv6calc_cache_lri_ipv6_token[IPV6CALC_CACHE_LRI_SIZE];
+
+/* Mutex protecting the cache LRI structures against concurrent access by threads
+ * (cache structures are process-wide, requests may run in parallel threads) */
+#if APR_HAS_THREADS
+static apr_thread_mutex_t *ipv6calc_cache_mutex = NULL;
+#endif
+
+#define IPV6CALC_CACHE_LOCK()   do { if (ipv6calc_cache_mutex != NULL) { apr_thread_mutex_lock(ipv6calc_cache_mutex); };   } while (0)
+#define IPV6CALC_CACHE_UNLOCK() do { if (ipv6calc_cache_mutex != NULL) { apr_thread_mutex_unlock(ipv6calc_cache_mutex); }; } while (0)
 #endif
 
 
@@ -546,7 +557,11 @@ static int ipv6calc_post_config(apr_pool_t *pconf, apr_pool_t *plog, apr_pool_t 
  * ipv6calc_child_init
  */
 static void ipv6calc_child_init(apr_pool_t *p, server_rec *s) {
+#if APR_HAS_THREADS
+	// (p) is used for cache mutex creation below
+#else
 	UNUSED(p);
+#endif
 
 	ipv6calc_server_config *config = (ipv6calc_server_config*) ap_get_module_config(s->module_config, &ipv6calc_module);
 
@@ -563,6 +578,20 @@ static void ipv6calc_child_init(apr_pool_t *p, server_rec *s) {
 	ap_log_error(APLOG_MARK, mod_ipv6calc_APLOG_DEBUG, 0, s
 		, "ipv6calc_child_init"
 	);
+
+#if APR_HAS_THREADS
+	// create cache protection mutex (per process, cache structures are process-wide)
+	{
+		apr_status_t status_mutex = apr_thread_mutex_create(&ipv6calc_cache_mutex, APR_THREAD_MUTEX_DEFAULT, p);
+
+		if (status_mutex != APR_SUCCESS) {
+			ap_log_error(APLOG_MARK, APLOG_WARNING, 0, s
+				, "cannot create cache mutex (cache protection against concurrent threads disabled)"
+			);
+			ipv6calc_cache_mutex = NULL;
+		};
+	};
+#endif
 
 	return;
 };
@@ -600,7 +629,11 @@ static int ipv6calc_post_read_request(request_rec *r) {
 	char geonameid[APRMAXHOSTLEN];
 	const char *source_env_content;
 	const char *client_ip;
+	const char *result_anon_p = NULL;
+
 	unsigned int data_source;
+
+	int cache_slot = 0;
 
 	int result;
 
@@ -727,6 +760,7 @@ static int ipv6calc_post_read_request(request_rec *r) {
 
 	/* cache lookup */
 	if (config->cache == 1) {
+		IPV6CALC_CACHE_LOCK();
 		hit = -1;
 
 #if APR_HAVE_IPV6
@@ -911,6 +945,7 @@ static int ipv6calc_post_read_request(request_rec *r) {
 					apr_table_set(r->subprocess_env, "IPV6CALC_ANON_METHOD", anon_method_name);
 				};
 
+				IPV6CALC_CACHE_UNLOCK();
 				return OK;
 			};
 
@@ -930,6 +965,30 @@ static int ipv6calc_post_read_request(request_rec *r) {
 				};
 			};
 		};
+
+		/* select cache slot */
+		if (ipv6calc_cache_lri_max[pi] < config->cache_limit) {
+			ipv6calc_cache_lri_last[pi]++;
+			ipv6calc_cache_lri_max[pi]++;
+		} else {
+			if (ipv6calc_cache_lri_last[pi] == config->cache_limit) {
+				ipv6calc_cache_lri_last[pi] = 1;
+			} else {
+				ipv6calc_cache_lri_last[pi]++;
+			};
+		};
+
+		if (config->debuglevel & IPV6CALC_DEBUG_CACHE_STORE) {
+			ap_log_rerror(APLOG_MARK, APLOG_NOTICE, 0, r
+				, "store IPv%s address in cache on position: %d"
+				, (pi == 0) ? "4" : "6"
+				, ipv6calc_cache_lri_last[pi] - 1
+			);
+		};
+
+		cache_slot = ipv6calc_cache_lri_last[pi] - 1;
+
+		IPV6CALC_CACHE_UNLOCK();
 	};
 
 	/* post cache lookup */
@@ -956,42 +1015,6 @@ static int ipv6calc_post_read_request(request_rec *r) {
 
 		CONVERT_IPV6ADDRP_IPADDR(&ipv6addr, ipaddr);
 #endif
-	};
-
-	/* store address in cache */
-	if (config->cache == 1) {
-		if (ipv6calc_cache_lri_max[pi] < config->cache_limit) {
-			ipv6calc_cache_lri_last[pi]++;
-			ipv6calc_cache_lri_max[pi]++;
-		} else {
-			if (ipv6calc_cache_lri_last[pi] == config->cache_limit) {
-				ipv6calc_cache_lri_last[pi] = 1;
-			} else {
-				ipv6calc_cache_lri_last[pi]++;
-			};
-		};
-
-		if (config->debuglevel & IPV6CALC_DEBUG_CACHE_STORE) {
-			ap_log_rerror(APLOG_MARK, APLOG_NOTICE, 0, r
-				, "store IPv%s address in cache on position: %d"
-				, (pi == 0) ? "4" : "6"
-				, ipv6calc_cache_lri_last[pi] - 1
-			);
-		};
-
-		if (pi == mod_ipv6calc_pi_IPV4) {
-			// store token
-			if (p_mapped == 0) {
-				ipv6calc_cache_lri_ipv4_token[ipv6calc_cache_lri_last[pi] - 1] = client_addr_p->sa.sin.sin_addr;
-			} else {
-				ipv6calc_cache_lri_ipv4_token[ipv6calc_cache_lri_last[pi] - 1].s_addr = client_addr_p->sa.sin6.sin6_addr.s6_addr32[3];
-			};
-#if APR_HAVE_IPV6
-		} else if (pi == mod_ipv6calc_pi_IPV6) {
-			// store token
-			ipv6calc_cache_lri_ipv6_token[ipv6calc_cache_lri_last[pi] - 1] = client_addr_p->sa.sin6.sin6_addr;
-#endif
-		};
 	};
 
 	// retrieve data
@@ -1073,20 +1096,6 @@ static int ipv6calc_post_read_request(request_rec *r) {
 			};
 
 			apr_table_set(r->subprocess_env, "IPV6CALC_CLIENT_COUNTRYCODE", cc); 
-
-			if (config->cache == 1) {
-				// store value
-				snprintf(ipv6calc_cache_lri_value_cc[pi][ipv6calc_cache_lri_last[pi] - 1]
-				    , sizeof(ipv6calc_cache_lri_value_cc[pi][ipv6calc_cache_lri_last[pi] - 1])
-				    , "%s", cc);
-				if (config->debuglevel & IPV6CALC_DEBUG_CACHE_STORE) {
-					ap_log_rerror(APLOG_MARK, APLOG_NOTICE, 0, r
-						, "store CountryCode of IPv%s address in cache on position: %d"
-						, (pi == 0) ? "4" : "6"
-						, ipv6calc_cache_lri_last[pi] - 1
-					);
-				};
-			};
 		};
 
 		// set ASN of IP in environment
@@ -1105,20 +1114,6 @@ static int ipv6calc_post_read_request(request_rec *r) {
 			};
 
 			apr_table_set(r->subprocess_env, "IPV6CALC_CLIENT_ASN", asn); 
-
-			if (config->cache == 1) {
-				// store value
-				snprintf(ipv6calc_cache_lri_value_asn[pi][ipv6calc_cache_lri_last[pi] - 1]
-				    , sizeof(ipv6calc_cache_lri_value_asn[pi][ipv6calc_cache_lri_last[pi] - 1])
-				    , "%s", asn);
-				if (config->debuglevel & IPV6CALC_DEBUG_CACHE_STORE) {
-					ap_log_rerror(APLOG_MARK, APLOG_NOTICE, 0, r
-						, "store ASN of IPv%s address in cache on position: %d"
-						, (pi == 0) ? "4" : "6"
-						, ipv6calc_cache_lri_last[pi] - 1
-					);
-				};
-			};
 		};
 
 		// set Registry of IP in environment
@@ -1141,20 +1136,6 @@ static int ipv6calc_post_read_request(request_rec *r) {
 			};
 
 			apr_table_set(r->subprocess_env, "IPV6CALC_CLIENT_REGISTRY", registry); 
-
-			if (config->cache == 1) {
-				// store value
-				snprintf(ipv6calc_cache_lri_value_registry[pi][ipv6calc_cache_lri_last[pi] - 1]
-				    , sizeof(ipv6calc_cache_lri_value_registry[pi][ipv6calc_cache_lri_last[pi] - 1])
-				    , "%s", registry);
-				if (config->debuglevel & IPV6CALC_DEBUG_CACHE_STORE) {
-					ap_log_rerror(APLOG_MARK, APLOG_NOTICE, 0, r
-						, "store Registry of IPv%s address in cache on position: %d"
-						, (pi == 0) ? "4" : "6"
-						, ipv6calc_cache_lri_last[pi] - 1
-					);
-				};
-			};
 		};
 
 		// set GeonameID of IP in environment
@@ -1177,21 +1158,8 @@ static int ipv6calc_post_read_request(request_rec *r) {
 			};
 
 			apr_table_set(r->subprocess_env, "IPV6CALC_CLIENT_GEONAMEID", geonameid); 
-
-			if (config->cache == 1) {
-				// store value
-				snprintf(ipv6calc_cache_lri_value_geonameid[pi][ipv6calc_cache_lri_last[pi] - 1]
-				    , sizeof(ipv6calc_cache_lri_value_geonameid[pi][ipv6calc_cache_lri_last[pi] - 1])
-				    , "%s", geonameid);
-				if (config->debuglevel & IPV6CALC_DEBUG_CACHE_STORE) {
-					ap_log_rerror(APLOG_MARK, APLOG_NOTICE, 0, r
-						, "store GeonameID of IPv%s address in cache on position: %d"
-						, (pi == 0) ? "4" : "6"
-						, ipv6calc_cache_lri_last[pi] - 1
-					);
-				};
-			};
 		};
+
 	};
 
 	// set special value if not enabled
@@ -1232,8 +1200,6 @@ static int ipv6calc_post_read_request(request_rec *r) {
 		// get address string
 		result = libipaddr_ipaddrstruct_to_string(&ipaddr, client_addr_string_anonymized, sizeof(client_addr_string_anonymized), 0); 
 
-		char *result_anon_p;
-
 		if (result == 0) {
 			ap_log_rerror(APLOG_MARK, mod_ipv6calc_APLOG_DEBUG, 0, r
 				, "client IP address anonymized: %s"
@@ -1252,22 +1218,95 @@ static int ipv6calc_post_read_request(request_rec *r) {
 			result_anon_p = r->connection->remote_ip;
 #endif
 		};
+	} else {
+		apr_table_set(r->subprocess_env, "IPV6CALC_CLIENT_IP_ANON", "disabled");
+		apr_table_set(r->subprocess_env, "IPV6CALC_ANON_METHOD", "disabled");
+	};
 
-		if (config->cache == 1) {
-			// store value
-			snprintf(ipv6calc_cache_lri_value_anon[pi][ipv6calc_cache_lri_last[pi] - 1], sizeof(ipv6calc_cache_lri_value_anon[pi][ipv6calc_cache_lri_last[pi] - 1]), "%s", result_anon_p);
+	if (config->cache == 1) {
+		// store values
+		IPV6CALC_CACHE_LOCK();
+
+		if (pi == mod_ipv6calc_pi_IPV4) {
+			// store token
+			if (p_mapped == 0) {
+				ipv6calc_cache_lri_ipv4_token[cache_slot] = client_addr_p->sa.sin.sin_addr;
+			} else {
+				ipv6calc_cache_lri_ipv4_token[cache_slot].s_addr = client_addr_p->sa.sin6.sin6_addr.s6_addr32[3];
+			};
+#if APR_HAVE_IPV6
+		} else if (pi == mod_ipv6calc_pi_IPV6) {
+			// store token
+			ipv6calc_cache_lri_ipv6_token[cache_slot] = client_addr_p->sa.sin6.sin6_addr;
+#endif
+		};
+
+		if (config->action_countrycode == 1) {
+			snprintf(ipv6calc_cache_lri_value_cc[pi][cache_slot]
+			    , sizeof(ipv6calc_cache_lri_value_cc[pi][cache_slot])
+			    , "%s", cc);
+			if (config->debuglevel & IPV6CALC_DEBUG_CACHE_STORE) {
+				ap_log_rerror(APLOG_MARK, APLOG_NOTICE, 0, r
+					, "store CountryCode of IPv%s address in cache on position: %d"
+					, (pi == 0) ? "4" : "6"
+					, cache_slot
+				);
+			};
+		};
+
+		if (config->action_asn == 1) {
+			snprintf(ipv6calc_cache_lri_value_asn[pi][cache_slot]
+			    , sizeof(ipv6calc_cache_lri_value_asn[pi][cache_slot])
+			    , "%s", asn);
+			if (config->debuglevel & IPV6CALC_DEBUG_CACHE_STORE) {
+				ap_log_rerror(APLOG_MARK, APLOG_NOTICE, 0, r
+					, "store ASN of IPv%s address in cache on position: %d"
+					, (pi == 0) ? "4" : "6"
+					, cache_slot
+				);
+			};
+		};
+
+		if (config->action_registry == 1) {
+			snprintf(ipv6calc_cache_lri_value_registry[pi][cache_slot]
+			    , sizeof(ipv6calc_cache_lri_value_registry[pi][cache_slot])
+			    , "%s", registry);
+			if (config->debuglevel & IPV6CALC_DEBUG_CACHE_STORE) {
+				ap_log_rerror(APLOG_MARK, APLOG_NOTICE, 0, r
+					, "store Registry of IPv%s address in cache on position: %d"
+					, (pi == 0) ? "4" : "6"
+					, cache_slot
+				);
+			};
+		};
+
+
+		if (config->action_geonameid == 1) {
+			snprintf(ipv6calc_cache_lri_value_geonameid[pi][cache_slot]
+			    , sizeof(ipv6calc_cache_lri_value_geonameid[pi][cache_slot])
+			    , "%s", geonameid);
+			if (config->debuglevel & IPV6CALC_DEBUG_CACHE_STORE) {
+				ap_log_rerror(APLOG_MARK, APLOG_NOTICE, 0, r
+					, "store GeonameID of IPv%s address in cache on position: %d"
+					, (pi == 0) ? "4" : "6"
+					, cache_slot
+				);
+			};
+		};
+
+		if (config->action_anonymize == 1) {
+			snprintf(ipv6calc_cache_lri_value_anon[pi][cache_slot], sizeof(ipv6calc_cache_lri_value_anon[pi][cache_slot]), "%s", result_anon_p);
 
 			if (config->debuglevel & IPV6CALC_DEBUG_CACHE_STORE) {
 				ap_log_rerror(APLOG_MARK, APLOG_NOTICE, 0, r
 					, "store anonymized IPv%s address in cache on position: %d"
 					, (pi == 0) ? "4" : "6"
-					, ipv6calc_cache_lri_last[pi] - 1
+					, cache_slot
 				);
 			};
 		};
-	} else {
-		apr_table_set(r->subprocess_env, "IPV6CALC_CLIENT_IP_ANON", "disabled"); 
-		apr_table_set(r->subprocess_env, "IPV6CALC_ANON_METHOD", "disabled");
+
+		IPV6CALC_CACHE_UNLOCK();
 	};
 
 	return OK;
