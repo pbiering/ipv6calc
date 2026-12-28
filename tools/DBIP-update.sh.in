@@ -4,7 +4,7 @@
 #
 # Project    : ipv6calc/DBIP
 # File       : DBIP-update.sh
-# Copyright  : 2014-2025 by Peter Bieringer <pb (at) bieringer.de>
+# Copyright  : 2014-2026 by Peter Bieringer <pb (at) bieringer.de>
 # License    : GNU GPL version 2
 
 # 20240124: add optional -R|t support
@@ -149,7 +149,7 @@ if ! $skip_download; then
 
 		if [ -z "$DBIP_URL" ]; then
 			echo "INFO  : try to download file: $file ($file_dest)"
-			wget $options_wget -O "$file_dest" "$DBIP_DAT_URL_BASE$file"
+			wget "$options_wget" -O "$file_dest" "$DBIP_DAT_URL_BASE$file"
 			if [ $? -ne 0 ]; then
 				echo "ERROR : download of file not successful: $file ($file_dest)"
 				download_result=false
@@ -157,7 +157,7 @@ if ! $skip_download; then
 			fi
 		else
 			echo "INFO  : try to download file: $DBIP_URL ($file_dest)"
-			wget $options_wget -O "$file_dest" "$DBIP_URL"
+			wget "$options_wget" -O "$file_dest" "$DBIP_URL"
 			if [ $? -ne 0 ]; then
 				echo "ERROR : download of file not successful: $DBIP_URL ($file_dest)"
 				download_result=false
