@@ -1428,6 +1428,14 @@ static const char *set_ipv6calc_source_env_name(cmd_parms *cmd, void *dummy, con
 		return NULL;
 	};
 
+	if (strncmp(value, "HTTP_", 5) == 0) {
+		ap_log_error(APLOG_MARK, APLOG_WARNING, 0, cmd->server
+			, "config option ipv6calcSourceEnvName: environment variable '%s' is related to a HTTP header, which may be preset by the client (risk of spoofing) - make sure it is unset/overwritten by a trusted proxy (e.g. 'RequestHeader unset %s')"
+			, value
+			, value
+		);
+	};
+
 	if (strlen(value) >= sizeof(config->source_env_name)) {
 		ap_log_error(APLOG_MARK, APLOG_WARNING, 0, cmd->server
 #ifdef __i386__
