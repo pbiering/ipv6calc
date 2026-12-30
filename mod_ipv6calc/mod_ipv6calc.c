@@ -47,6 +47,7 @@
 #include <apr_strings.h>
 #include <apr_thread_mutex.h>
 #include <string.h>
+#include <arpa/inet.h>
 
 // ipv6calc related includes
 #undef PACKAGE_BUGREPORT
@@ -610,6 +611,8 @@ static int ipv6calc_post_read_request(request_rec *r) {
 
 	int mod_ipv6calc_APLOG_DEBUG = APLOG_DEBUG;
 
+	unsigned char buf[sizeof(struct in6_addr)];
+
 	// Apache/APR related includes
 	apr_sockaddr_t *client_addr_p; // structure defined in apr_network_io.h
 	apr_sockaddr_t *client_addr_p_source_env; // structure defined in apr_network_io.h
@@ -707,17 +710,57 @@ static int ipv6calc_post_read_request(request_rec *r) {
 	client_ip = r->connection->remote_ip;
 #endif
 
+	// fix family (seen on dual-stack)
+	if (inet_pton(AF_INET, client_ip, buf) == 1) {
+		if (client_addr_p->family != APR_INET) {
+			ap_log_rerror(APLOG_MARK, (config->debuglevel & IPV6CALC_DEBUG_SHOW_CLIENT_IP) ? APLOG_NOTICE : mod_ipv6calc_APLOG_DEBUG, 0, r
+			, "client IP address: %s  family adjusted: %d -> %d"
+			, client_ip
+			, client_addr_p->family
+			, APR_INET
+			);
+			client_addr_p->family = APR_INET;
+		};
+#if APR_HAVE_IPV6
+	} else if (inet_pton(AF_INET6, client_ip, buf) == 1) {
+		if (client_addr_p->family != APR_INET6) {
+			ap_log_rerror(APLOG_MARK, (config->debuglevel & IPV6CALC_DEBUG_SHOW_CLIENT_IP) ? APLOG_NOTICE : mod_ipv6calc_APLOG_DEBUG, 0, r
+			, "client IP address: %s  family adjusted: %d -> %d"
+			, client_ip
+			, client_addr_p->family
+			, APR_INET6
+			);
+			client_addr_p->family = APR_INET6;
+		};
+#endif
+	};
+
 	if (strlen(config->source_env_name) > 0) {
 		source_env_content = apr_table_get(r->subprocess_env, config->source_env_name);
 		if (source_env_content != NULL) {
 			ap_log_rerror(APLOG_MARK, mod_ipv6calc_APLOG_DEBUG, 0, r, "found in environment for client address source: %s=%s", config->source_env_name, source_env_content);
-			status = apr_sockaddr_info_get(&client_addr_p_source_env, source_env_content, APR_UNSPEC, 0, 0, r->pool);
-			if (status == APR_SUCCESS) {
-				ap_log_rerror(APLOG_MARK, mod_ipv6calc_APLOG_DEBUG, 0, r, "client address found in environment parsed OK: %s=%s", config->source_env_name, source_env_content);
-				client_addr_p = client_addr_p_source_env;
-				client_ip = source_env_content;
+			if (inet_pton(AF_INET, source_env_content, buf) == 1) {
+				status = apr_sockaddr_info_get(&client_addr_p_source_env, source_env_content, APR_INET, 0, 0, r->pool);
+				if (status == APR_SUCCESS) {
+					ap_log_rerror(APLOG_MARK, mod_ipv6calc_APLOG_DEBUG, 0, r, "client IPv4 address found in environment parsed OK: %s=%s", config->source_env_name, source_env_content);
+					client_addr_p = client_addr_p_source_env;
+					client_ip = source_env_content;
+				} else {
+					ap_log_rerror(APLOG_MARK, APLOG_WARNING, 0, r, "cannot parse client IPv4 address found in environment: %s=%s", config->source_env_name, source_env_content);
+				};
+#if APR_HAVE_IPV6
+			} else if (inet_pton(AF_INET6, source_env_content, buf) == 1) {
+				status = apr_sockaddr_info_get(&client_addr_p_source_env, source_env_content, APR_INET6, 0, 0, r->pool);
+				if (status == APR_SUCCESS) {
+					ap_log_rerror(APLOG_MARK, mod_ipv6calc_APLOG_DEBUG, 0, r, "client IPv6 address found in environment parsed OK: %s=%s", config->source_env_name, source_env_content);
+					client_addr_p = client_addr_p_source_env;
+					client_ip = source_env_content;
+				} else {
+					ap_log_rerror(APLOG_MARK, APLOG_WARNING, 0, r, "cannot parse client IPv6 address found in environment: %s=%s", config->source_env_name, source_env_content);
+				};
+#endif
 			} else {
-				ap_log_rerror(APLOG_MARK, APLOG_WARNING, 0, r, "cannot parse client address found in environment: %s=%s", config->source_env_name, source_env_content);
+				ap_log_rerror(APLOG_MARK, APLOG_WARNING, 0, r, "cannot parse client IP address found in environment: %s=%s", config->source_env_name, source_env_content);
 			};
 		} else {
 			ap_log_rerror(APLOG_MARK, mod_ipv6calc_APLOG_DEBUG, 0, r, "NOT found in environment for client address source: %s", config->source_env_name);
