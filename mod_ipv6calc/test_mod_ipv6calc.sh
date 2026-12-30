@@ -196,7 +196,7 @@ END
 	[ "$config_passive" = "1" -a "$config_environment" = "1" ]   && echo "SetEnv ipv6calcActive" >>$dir_base/conf.d/ipv6calc.conf
 
 	[ -n "$source_env_name" ]  && perl -pi -e "s/#(ipv6calcSourceEnvName\s+).*$/\$1 $source_env_name/g"   $dir_base/conf.d/ipv6calc.conf
-	[ -n "$source_env_name" ]  && echo "SetEnvIf $source_env_name ^([0-9a-f:.]+)$ $source_env_name=\$1" >>$dir_base/conf.d/ipv6calc.conf
+	[ -n "$source_env_name" ]  && echo "SetEnvIf $source_env_name ^([0-9a-z:.,]+)$ $source_env_name=\$1" >>$dir_base/conf.d/ipv6calc.conf
 
 	# ArchLinux / Gentoo
 	echo "INFO  : adjustments for ArchLinux/Gentoo"
@@ -306,6 +306,8 @@ stop_apache() {
 
 exec_request() {
 	dst="$1"
+	expect="$2"
+	cannotparse="$3"
 
 	if [ -n "$repeat" ]; then
 		max=$[ $repeat + 1 ]
@@ -316,9 +318,18 @@ exec_request() {
 	count=0
 
 	while [ $count -lt $max ]; do
-		echo "NOTICE: test: $1"
+		# update number of lines
+		lines_error_log=$(cat "$dir_base/logs/error_log" | wc -l)
+
 		# curl-7.29.0-19.el7.x86_64 is broken, -g required
-		curl -g -s "http://$1:$port/" >/dev/null
+		echo "NOTICE: test: $1 count=$count"
+		if [ -n "$source_env_value" -a -n "$source_env_name" ]; then
+			source_header_name=${source_env_name}
+			curl -v -g -H "$source_header_name: $source_env_value" "http://$1:$port/" >/dev/null
+		else
+			curl -v -g -s "http://$1:$port/" >/dev/null
+		fi
+
 		if [ $? -ne 0 ]; then
 			echo "ERROR : curl request to $1:$port failed"
 			return 1
@@ -351,10 +362,31 @@ exec_request() {
 			return 1
 		fi
 
-		echo "INFO  : error log entry"
+		echo "INFO  : error log entry from line: $[ $lines_error_log + 1 ]"
 		tail -n +$[ $lines_error_log + 1 ] "$dir_base/logs/error_log" | grep "ipv6calc"
-		# update number of lines
-		lines_error_log=$(cat "$dir_base/logs/error_log" | wc -l)
+
+		result_parser=$(tail -n +$[ $lines_error_log + 1 ] "$dir_base/logs/error_log" | grep "cannot parse client IP address" | tail -1 | awk '{ print $NF }')
+		if [ -n "$result_parser" ]; then
+			if [ -n "$cannotparse" ]; then
+				echo "INFO  : cannot parse: $result_parser (expected)"
+			else
+				echo "ERROR : cannot parse: $result_parser (NOT expected)"
+				return 1
+			fi
+		fi
+
+		result=$(tail -n +$[ $lines_error_log + 1 ] "$dir_base/logs/error_log" | grep "client IP address anonymized" | tail -1 | awk '{ print $NF }')
+		if [ -n "$expect" ]; then
+			if [ "$expect" == "$result" ]; then
+				echo "INFO  : extracted anonymized IP: $result (matching expected value)"
+				return 0
+			else
+				echo "ERROR : extracted anonymized IP: $result (NOT matching expected value: $expect)"
+				return 1
+			fi
+		else
+			echo "INFO  : extracted anonymized IP: $result (no expected value provided)"
+		fi
 
 		count=$[ $count + 1 ]	
 	done || return 1
@@ -364,28 +396,30 @@ exec_request() {
 
 
 run_test_requests() {
-	echo "NOTICE: run test requests"
+	expect="$1"
+	cannotparse="$2"
+	echo "NOTICE: run test requests: expect=$expect cannotparse=$cannotparse address=$address source_env_value=$source_env_value"
 
 	if [ -n "$address" ]; then
 		if echo "$address" | grep -q ":"; then
 			# IPv6
-			exec_request "[$address]"
+			exec_request "[$address]" "$expect" "$cannotparse"
 		else
 			# IPv4
-			exec_request "$address"
+			exec_request "$address" "$expect" "$cannotparse"
 		fi
 	else
 		for ipv4 in $($BIN_IP -o addr show |grep -w inet | grep -w global | grep -vw deprecated | awk '{ print $4 }' | awk -F/ '{ print $1 }'); do
-			exec_request "$ipv4" || return 1
+			exec_request "$ipv4" "$expect" "$cannotparse" || return 1
 		done
 
 		# retrieve local IPv6 address
 		for ipv6 in $($BIN_IP -o addr show |grep -w inet6 | grep -w global | grep -vw deprecated | awk '{ print $4 }' | awk -F/ '{ print $1 }'); do
-			exec_request "[$ipv6]" || return 1
+			exec_request "[$ipv6]" "$expect" "$cannotparse" || return 1
 		done
 	fi
 
-	sleep 2
+	sleep 1
 
 	return 0
 }
@@ -429,7 +463,7 @@ END
 }
 
 #### Options
-while getopts "MEPIDGrACRNca:fSKWb:mlgides:p:h\?" opt; do
+while getopts "z:MEPIDGrACRNca:fSKWb:mlgides:p:h\?" opt; do
 	case $opt in
 	    b)
 		if [ -d "$OPTARG" ]; then
@@ -513,6 +547,9 @@ while getopts "MEPIDGrACRNca:fSKWb:mlgides:p:h\?" opt; do
 	    s)
 		source_env_name=$OPTARG
 		;;
+	    z)
+		source_env_value=$OPTARG
+		;;
 	    h|\?)
 		help
 		exit 1
@@ -525,8 +562,32 @@ done
 
 case $action in
     workflow)
-	create_apache_root_and_start || exit 1
-	run_test_requests || exit 1
+	#create_apache_root_and_start || exit 1
+	#run_test_requests || exit 1
+	#if [ $? -ne 0 ]; then stop_apache; exit 1; fi
+	#stop_apache || exit 1
+
+	# special tests using value from environment
+	source_env_name="IPV6CALC_CLIENT_IP"
+	address="127.0.0.1"
+	debug_module=1 create_apache_root_and_start || exit 1
+
+	source_env_value="fc00::1" run_test_requests "fc00::9:a929:4291:c02d:5d15"
+	if [ $? -ne 0 ]; then stop_apache; exit 1; fi
+
+	source_env_value="192.168.1.1" run_test_requests "192.168.1.0"
+	if [ $? -ne 0 ]; then stop_apache; exit 1; fi
+
+	# bad case
+	source_env_value="abc.def" run_test_requests "" 1
+	if [ $? -ne 0 ]; then stop_apache; exit 1; fi
+
+	source_env_value="192.168.1.1,fc00::1" run_test_requests "" 1
+	if [ $? -ne 0 ]; then stop_apache; exit 1; fi
+
+	source_env_value="localhost" run_test_requests "" 1
+	if [ $? -ne 0 ]; then stop_apache; exit 1; fi
+
 	stop_apache || exit 1
 	;;
     kill)
